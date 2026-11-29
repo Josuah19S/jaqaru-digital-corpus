@@ -1,0 +1,659 @@
+id,jqr_raw,esp_raw,pos,entry_type
+ll-001,"llutu","perdiz (en Cachuy)",s,lemma
+m-001_a,"-ma","indica segunda persona",suf,lemma
+m-001_b,"-ma","adherido a elementos nominales o verbales: a) posesivo de segunda persona",suf,lemma
+m-001_c,"ishma","tu frazada",,example
+m-001_d,"jallq'ma","tu perro",,example
+m-001_e,"jaynma","tu esposo",,example
+m-001_f,"umma","tu agua. como los otros sufijos de poseedor, -ma determina que caiga la vocal final de las raíz",,example
+m-001_g,"-ma","así",suf,lemma
+m-001_h,"-ma","de ishi (= frazada) sale ishma (no íshima)",suf,lemma
+m-001_i,"-ma","sin embargo",suf,lemma
+m-001_j,"-ma","si a -ma sigue otro sufijo",suf,lemma
+m-001_k,"-ma","reaparece la vocal de la raíz y -ma pierde la suya",suf,lemma
+m-001_l,"ishimtha","de tu frazada",,example
+m-001_m,"umamna","con tu agua",,example
+m-001_n,"-ma","b) con palabras especiales y adverbios",suf,lemma
+m-001_o,"ullma","tú solo(a)",,example
+m-001_p,"awántamna","delante de ti",,example
+m-001_q,"kikma","tú mismo(a)",,example
+m-001_r,"panma","dos de uds., uds. dos",,example
+m-001_s,"ts'inyáqamna","detrás de ti, detrás de uds",,example
+m-001_t,"-ma","c) imperativo de segunda persona",suf,lemma
+m-001_u,"jayrma","baila (tú)",,example
+m-001_v,"jiwma","muere (tú)",,example
+m-001_w,"ikma","duerme (tú)",,example
+m-002_a,"macha","regar",v,lemma
+m-002_b,"macha","regar por segunda vez (después de machpta)",v,lemma
+m-002_c,"macha","riego",s,lemma
+m-003_a,"máchata","regado(a)",adj,lemma
+m-003_b,"máchata yapu","chacra regada",,example
+m-004,"machaya","hacer regar",v,lemma
+m-005_a,"machmaya","sin regar",adj,lemma
+m-005_b,"machmaya","sin riego",adj,lemma
+m-005_c,"machmaya yapu","chacra sin regar, sin riego",,example
+m-006_a,"machpta","dar el primer riego",v,lemma
+m-006_b,"machpta","regar por primera vez (después de aporcar)",v,lemma
+m-007_a,"machshu","regar todo",v,lemma
+m-007_b,"machshu","terminar de regar",v,lemma
+m-008_a,"machaqa","nuevo(a)",adj,lemma
+m-008_b,"machaqa wata","año nuevo",,example
+m-008_c,"machaqa wata uru","día de año nuevo",,example
+m-009,"machaqshu","renovarse",v. i.,lemma
+m-010,"machaq-shuya","renovar",v. t.,lemma
+m-011_a,"machurra","mujer estéril",s,lemma
+m-011_b,"machurra","hembra estéril",s,lemma
+m-012_a,"matya","soga trenzada de tres cuerdas",s,lemma
+m-012_b,"matyna k'ana","trenzar con tres cuerdas",,example
+m-013_a,"matyi","no",p. e.,lemma
+m-013_b,"matyi","sin",p. e.,lemma
+m-013_c,"matyi muskiri katwata","sin que se diera cuenta lo había agarrado",,example
+m-013_d,"kasrawtha matyi tatppsa munkutupna","me casé sin que su padre me quisiera",,example
+m-013_e,"matyikiwa","no está, está ausente",,example
+m-014_a,"matyira","antes que",adv,lemma
+m-014_b,"matyira","antes de que",adv,lemma
+m-014_c,"matyira palu qallaykimna, ámpara jarshumata","antes que empieces a comer, lavarás tus manos",,example
+m-015_a,"-maya","sin. unido a raíces verbales",suf,lemma
+m-015_b,"-maya","forma palabras con significado y función de adjetivos o adverbios",suf,lemma
+m-015_c,"palmaya","sin comer",,example
+m-015_d,"palmaya mawqhi","sin comer se fue",,example
+m-015_e,"jayllatmaya","sin jugar",,example
+m-015_f,"arshmaya jalruwi","sin hablar entró",,example
+m-016_a,"matra","yerba que da frutos parecidos a uvas",s,lemma
+m-016_b,"matra","que son venenosos para el ganado",s,lemma
+m-017_a,"matri","licor de variada mezcla",s,lemma
+m-017_b,"matri","que embriaga rápido",s,lemma
+m-018,"matr'iqi","patalear",v,lemma
+m-019_a,"maja","ir",v,lemma
+m-019_b,"maja","irse",v,lemma
+m-019_c,"ts'inyaqna maja o waqityna maja","ir detrás, seguir",,example
+m-019_d,"matna","vayámonos, vámonos",,example
+m-020_a,"májiri o mákiri","yente",s,lemma
+m-020_b,"májiri o mákiri","el/la que va",s,lemma
+m-021_a,"maqha","regresar",v,lemma
+m-021_b,"maqha","irse de regreso",v,lemma
+m-021_c,"maqha","irse",v,lemma
+m-021_d,"maqhktha","voy de regreso, regreso",,example
+m-021_e,"maqha","mawqhi regresó",v,lemma
+m-021_f,"maqha","se fue de regreso",v,lemma
+m-021_g,"maqhnushuptaki jankht'ki","para irse envuelve en su manta (se prepara para irse, se prepara para viajar)",,example
+m-022,"maqhiri","el/la que va de regreso",s,lemma
+m-023,"mayaya","hacer ir",v,lemma
+m-024,"majama o manjama","así (mostrando cómo hacer)",adv,lemma
+m-025,"majichi","pedir",v,lemma
+m-026_a,"majichqha","reclamar o pedir (lo propio)",v,lemma
+m-026_b,"majichqha","pedir devolución",v,lemma
+m-026_c,"majichqha","pedir nuevamente",v,lemma
+m-027_a,"majunu o majusu","deuda",s,lemma
+m-027_b,"majunu uta","haber deuda, tener deuda",,example
+m-027_c,"majunpha utki","su deuda hay (tiene deuda, debe)",,example
+m-028_a,"majnusana","deudor(a)",adj,lemma
+m-028_b,"majnusana","que tiene deuda(s)",adj,lemma
+m-029,"Makshi","máximo",s,lemma
+m-030_a,"mákuru","testículo(s)",s,lemma
+m-030_b,"mákuru","escroto",s,lemma
+m-030_c,"mákuru jaqshu","capar, castrar",,example
+m-031,"malditu","maldito(a) (persona muy mala)",adj. y s.,lemma
+m-032_a,"malta","mediano(a)",adj,lemma
+m-032_b,"malta","no muy grande",adj,lemma
+m-033_a,"malla","estar de hambre",v,lemma
+m-033_b,"malla","estar sin comer o beber",v,lemma
+m-033_c,"malla","estar sobrio(a) (no borracho(a))",v,lemma
+m-033_d,"upaqa mallkna","ella estaba sobria",,example
+m-034_a,"mallaja","de hambre",adj,lemma
+m-034_b,"mallaja","sin comer",adj,lemma
+m-034_c,"mallaja","sobrio(a)",adj,lemma
+m-034_d,"mallaja lluqllaqa nurawi","el muchacho sobrio lo hizo",,example
+m-035,"mallaya","rosado(a)",adj,lemma
+m-036_a,"malltya","mediano(a)",adj,lemma
+m-036_b,"malltya","no muy grande (en Cachuy)",adj,lemma
+m-037_a,"malli o mallts'a","probar (sabor)",v,lemma
+m-037_b,"malli o mallts'a","catar",v,lemma
+m-038_a,"Malli","marina",s,lemma
+m-038_b,"Malli","marlene",s,lemma
+m-039,"mallki","insultar",v,lemma
+m-040,"mallkiri","el/la que insulta",s,lemma
+m-041_a,"mallki","rama",s,lemma
+m-041_b,"mallki","ramaje",s,lemma
+m-041_c,"mallki","ramas",s,lemma
+m-042,"mallkshu","podar",v,lemma
+m-043_a,"-mama","te (yo a ti, en futuro)",suf,lemma
+m-043_b,"irpmama","te llevaré",,example
+m-043_c,"samama","te diré",,example
+m-043_d,"yanhishmama","te ayudaré",,example
+m-044_a,"mandnaqa","mandar",v,lemma
+m-044_b,"mandnaqa","dar órdenes",v,lemma
+m-045_a,"-manqa","es lo mismo que -panqa",suf,lemma
+m-045_b,"-manqa","aplicado a la segunda persona",suf,lemma
+m-045_c,"-manqa","-panqa",suf,lemma
+m-046,"manq'a","laringe (en Cachuy)",s,lemma
+m-047,"mansu","manso(a)",adj,lemma
+m-048,"mansaya","amansar",v,lemma
+m-049_a,"mantaylla","segundo día de la fiesta de la virgen de la candelaria",s,lemma
+m-049_b,"mantaylla","en que las mayoralas invitan a sus mayordomos",s,lemma
+m-050,"mantishi","deliberar",v,lemma
+m-051_a,"mantisht'a","deliberar",v,lemma
+m-051_b,"mantisht'a","decidir",v,lemma
+m-051_c,"mantisht'a","ponerse de acuerdo",v,lemma
+m-052_a,"mant'a o mants'a","tender",v,lemma
+m-052_b,"katrha mants'ma","tiende la manta",,example
+m-053,"mant'tata o mants'tata","extender (por ej., poner cosas unas junto a otras)",v,lemma
+m-054_a,"manha","abajo",adv,lemma
+m-054_b,"manha","debajo",adv,lemma
+m-054_c,"manha","ese(a) de abajo (señalando con la mano)",adj,lemma
+m-054_d,"manh nuri","debajo de",,example
+m-054_e,"panharan manh nuripna","debajo del batán",,example
+m-055_a,"manharu","para abajo",adv,lemma
+m-055_b,"manharu","hacia abajo",adv,lemma
+m-056_a,"manhatha","de abajo",adv,lemma
+m-056_b,"manhatha","desde abajo",adv,lemma
+m-056_c,"manhatha ariyaru","de abajo arriba",,example
+m-056_d,"manhatha ariyatha","desde abajo y desde arriba",,example
+m-057,"manhna","abajo",adv,lemma
+m-058_a,"manhqa o manhqha","abajo",adv,lemma
+m-058_b,"manhqa o manhqha","debajo",adv,lemma
+m-059,"manhqaru","hacia abajo",adv,lemma
+m-060,"manhqatha","desde abajo",adv,lemma
+m-061,"manqhyaqa","la parte de abajo (por ej., viendo desde lo alto de un precipicio)",s,lemma
+m-062,"manhqhyaqna","en la parte de abajo",adv,lemma
+m-063,"maqlla","adj tímido(a)",,lemma
+m-064,"maqhra","zapallo",s,lemma
+m-065_a,"mariyamacha","marimacha",s,lemma
+m-065_b,"mariyamacha","lesbiana",s,lemma
+m-066_a,"marka","pueblo",s,lemma
+m-066_b,"marka","ciudad",s,lemma
+m-066_c,"marka","Tupe",s,lemma
+m-066_d,"marka","región",s,lemma
+m-066_e,"marka","país",s,lemma
+m-066_f,"markaru makthwa","voy a Tupe",,example
+m-067_a,"marku","artemisa",s,lemma
+m-067_b,"marku","planta de hojas de color entre plomo y verde. crecen varias muy juntas",s,lemma
+m-068,"marma","salir brote o raíz (a papa guardada)",v,lemma
+m-069,"marmllaya o marmñaya","yerba cuyas hojas sirven para hacer cicatrizar heridas",s,lemma
+m-070_a,"marqa","llevar en brazos",v,lemma
+m-070_b,"marqa","tener en brazos",v,lemma
+m-071,"mártisi","martes",s,lemma
+m-072_a,"masa","más",adv,lemma
+m-072_b,"masa kimsa kutyi yakma","dale tres veces más",,example
+m-073_a,"masara","masa de queso",s,lemma
+m-073_b,"masara","requesón",s,lemma
+m-073_c,"masara","cuajada",s,lemma
+m-074,"másunu","cuñado",s,lemma
+m-075,"masuru","ayer",,lemma
+m-076_a,"-mashi","congénere",suf,lemma
+m-076_b,"-mashi","compañero(a)",suf,lemma
+m-076_c,"-mashi","copartícipe. indica que se comparte alguna cualidad",suf,lemma
+m-076_d,"-mashi","condición o actividad",suf,lemma
+m-076_e,"markmashi","coterráneo(a), paisano(a)",,example
+m-076_f,"jaqmashi","prójimo, persona como uno(a) mismo(a)",,example
+m-076_g,"warmmashi","congénere mujer",,example
+m-077_a,"-mashi","indica ubicación o tiempo",suf,lemma
+m-077_b,"jilki markatha ariyarmashna watqa manharmashna antsa atrhiwa","crece del pueblo hacia arriba pero hacia abajo [también] hay bastante",,example
+m-077_c,"waytapqa tardirmashja puptr'ishki","su flor al atardecer se contrae",,example
+m-077_d,"akarmashipha","por este lado",,example
+m-077_e,"kawkirmashitawtanasa","¿de dónde somos?",,example
+m-078_a,"mashqi","nadar",v,lemma
+m-078_b,"mashqi","bañarse",v,lemma
+m-079,"máshqiri","nadador(a)",s,lemma
+m-080,"mashquna","yerba parecida al tunshu. se usa para el lavado de cabeza",s,lemma
+m-081_a,"mashwa","masua",s,lemma
+m-081_b,"mashwa","planta enredadera pequeña que da fruto subte-rráneo",s,lemma
+m-081_c,"mashwa","semejante por su forma a la pera y algo menos dulce que el camote",s,lemma
+m-082_a,"mata","matadura",s,lemma
+m-082_b,"mata","llaga que aparece en el lomo de las bestias de carga por frotadura o fricción de soga o correa del aparejo",s,lemma
+m-082_c,"mata","huella irritada o herida que deja en la piel la apretadura de cuerda",s,lemma
+m-083_a,"mataya","causar matadura o llaga en el lomo de bestia de carga",v,lemma
+m-083_b,"mataya","causar huella o herida en cualquier parte del cuerpo por apretadura de cuerda",v,lemma
+m-084_a,"matpta","formarse matadura",v,lemma
+m-084_b,"matpta","formarse herida por apretadura de cuerda",v,lemma
+m-085_a,"matptata","con matadura",adj,lemma
+m-085_b,"matptata","con herida por apretadura de cuerda",adj,lemma
+m-086,"matptaya","causar muchas heridas en el lomo con sogas o correas con que se sujeta la carga",v,lemma
+m-087_a,"mata","demente",s,lemma
+m-087_b,"mata","loco(a)",s,lemma
+m-088_a,"-mata","futuro de segunda persona",suf,lemma
+m-088_b,"ikmata","dormirás, vas a dormir",,example
+m-088_c,"tharmata","ararás, vas a arar",,example
+m-089,"mátara","yerba de aprox. 0.6 m de alto. el ganado come sus hojas",s,lemma
+m-090,"matiku","yerba medicinal que se usa para curar infecciones",s,lemma
+m-091_a,"mawllu","barro (de la cara)",s,lemma
+m-091_b,"mawllu","espinilla",s,lemma
+m-092,"mawruru","riñón",s,lemma
+m-093_a,"maya","uno",adj. y s.,lemma
+m-093_b,"maya","uno(a)",adj. y s.,lemma
+m-093_c,"maya","otro(a)",adj. y s.,lemma
+m-093_d,"mayapsa jakiri jarwqaski","ni uno(a) ha quedado vivo(a)",,example
+m-093_e,"may warmini","con otra mujer, que tiene otra mujer",,example
+m-093_f,"may warminicha","que tiene sólo una mujer, monógamo",,example
+m-093_g,"may kutyi","una vez",,example
+m-093_h,"may maya","de uno(a) en uno(a)",,example
+m-093_i,"may mishuru ampta","uno de estos días",,example
+m-093_j,"may ukha","a veces, de vez en cuando",,example
+m-093_k,"maya","algunos(as)",adj. y s.,lemma
+m-093_l,"may ukhacha","rara vez, muy rara vez",,example
+m-093_m,"maya","uno(as) cuantos(as)",adj. y s.,lemma
+m-093_n,"maya","unos(as) pocos(as)",adj. y s.,lemma
+m-093_o,"may ullpha","solo(a), único(a)",,example
+m-093_p,"may washa aru","hablar de otra cosa",,example
+m-094_a,"mayacha","súbitamente",adv,lemma
+m-094_b,"mayacha","de pronto",adv,lemma
+m-094_c,"mayacha","de repente",adv,lemma
+m-095_a,"maychatha","súbiamente",adv,lemma
+m-095_b,"maychatha","de casualidad",adv,lemma
+m-096_a,"mayantsa","unificar",v,lemma
+m-096_b,"mayantsa","unir",v,lemma
+m-097_a,"mayankiri","primero(a)",adj,lemma
+m-097_b,"mayankiri","que está en primer lugar",adj,lemma
+m-098_a,"mayanqa","en una ocasión",adv,lemma
+m-098_b,"mayanqa","una vez",adv,lemma
+m-098_c,"mayanqa","en una de esas",adv,lemma
+m-098_d,"mayanqa","otra vez",adv,lemma
+m-099_a,"mayapa","de nuevo",adv,lemma
+m-099_b,"mayapa","otra vez",adv,lemma
+m-099_c,"mayapa","nuevamente (en Cachuy)",adv,lemma
+m-100_a,"mayapqa","a veces",adv,lemma
+m-100_b,"mayapqa","en una ocasión",adv,lemma
+m-101_a,"mayasana","uno(a) cada uno(a)",adv,lemma
+m-101_b,"mayasana","uno(a) para cada uno(a)",adv,lemma
+m-102_a,"mayatha","de otro sitio",adv,lemma
+m-102_b,"mayatha","de otro lugar",adv,lemma
+m-102_c,"mayatha","nuevamente",adv,lemma
+m-102_d,"mayatha","una vez más",adv,lemma
+m-103_a,"mayni","otro(a)",pron,lemma
+m-103_b,"mayni","uno(a)",pron,lemma
+m-103_c,"mayni","reemplazante",s,lemma
+m-103_d,"mayni","sustituto(a)",s,lemma
+m-103_e,"mayni","lugarteniente",s,lemma
+m-103_f,"mayniwashqa","con otro(a), con otra persona",,example
+m-103_g,"maynma","uno(a) de ustedes",,example
+m-103_h,"maynpha","uno(a) de ellos(as)",,example
+m-103_i,"maynsa","uno(a) de nosotros(as)",,example
+m-103_j,"inkan maynpha","lugarteniente del inca",,example
+m-103_k,"maynsa","nuestro(a) reemplazante",,example
+m-104_a,"maynshu","ser otro(a)",v. i.,lemma
+m-104_b,"maynshu","ser diferente",v. i.,lemma
+m-105_a,"maynshuya","hacer que sea otro(a)",v. t.,lemma
+m-105_b,"maynshuya","hacer que sea(n) diferente(s)",v. t.,lemma
+m-106_a,"majichu","una cosa",s,lemma
+m-106_b,"majichu","un secreto",s,lemma
+m-106_c,"majichu","uno(a)",adj,lemma
+m-106_d,"majichu","cierto(a)",adj,lemma
+m-106_e,"majichu samama","te voy a decir una cosa, te voy a decir un secreto",,example
+m-106_f,"majichu pasawi","pasó una cosa",,example
+m-106_g,"majichu umawa jawshki","extraen gotas de cierto líquido",,example
+m-107_a,"mayu","río",s,lemma
+m-107_b,"q'iña mayu","río lodoso (torrentoso), río de agua turbia",,example
+m-107_c,"mayu jawkpa","desbordarse el río",,example
+m-107_d,"mayu jawkpawi","se desbordó el río",,example
+m-107_e,"mayu waski","el río fluye, el río corre",,example
+m-108,"mayuña","riachuelo",s,lemma
+m-109,"mayu","mayo",s,lemma
+m-110_a,"mayurala","muchacha",s,lemma
+m-110_b,"mayurala","joven soltera que participa en la organización de fiestas como la virgen de la candelaria",s,lemma
+m-111_a,"michiku","perro guardián",s,lemma
+m-111_b,"michiku","policía de seguridad (de empresa particular)",s,lemma
+m-111_c,"michiku","""guachimán"" (col.)",s,lemma
+m-112_a,"mitr'a o mitr'asiki","tacaño(a)",adj. y s.,lemma
+m-112_b,"mitr'a o mitr'asiki","miserable",adj. y s.,lemma
+m-113,"midi","medir",v. t.,lemma
+m-114,"mídiku","médico(a)",s,lemma
+m-115_a,"mídiya","media",s,lemma
+m-115_b,"mídiya","calcetín",s,lemma
+m-115_c,"mídiya","media",s,lemma
+m-115_d,"mídiya","educación secundaria",s,lemma
+m-116_a,"mila","miel",s,lemma
+m-116_b,"mila","dulce",adj,lemma
+m-117,"milshu","ponerse muy dulce",v. i.,lemma
+m-118,"milshuya","poner muy dulce",v. t.,lemma
+m-119_a,"milaku","rojo(a) oscuro(a)",adj,lemma
+m-119_b,"milaku","milagro",s,lemma
+m-119_c,"milak katrha","manta de colores rojo y negro, de lana de alpaca, que las mujeres usan en las fiestas",,example
+m-120,"milakshu","ponerse rojo(a) oscuro(a)",v,lemma
+m-121_a,"milakshuya","poner rojo(a) oscuro(a)",v. t.,lemma
+m-121_b,"milakshuya","teñir rojo(a) oscuro(a)",v. t.,lemma
+m-122_a,"milli","tener asco",v,lemma
+m-122_b,"milli","sentir asco",v,lemma
+m-123,"millkha","sentir asco repentinamente",v,lemma
+m-124_a,"millkiri","variedad",s,lemma
+m-124_b,"millkiri","clase",s,lemma
+m-124_c,"millkiri","especie. es variante de illkiri",s,lemma
+m-125,"millk'i","torcer",v,lemma
+m-126,"millk'kha","torcer súbitamente",v,lemma
+m-127_a,"millk'- shishi","retorcerse",v,lemma
+m-127_b,"millk'- shishi","torcerse",v,lemma
+m-128_a,"millk'shu","retorcer comple-tamente",v,lemma
+m-128_b,"millk'shu","retorcer todo",v,lemma
+m-128_c,"millk'shu","en chaaki",v,lemma
+m-129_a,"millunha","millón",s,lemma
+m-129_b,"Piru markna utki paj trunka millunha jaqi","en el perú hay veinte millones de personas",,example
+m-130_a,"millwi","enrollar",v,lemma
+m-130_b,"millwi","envolver",v,lemma
+m-131_a,"millwtr'a","enrollar",v,lemma
+m-131_b,"millwtr'a","enroscar",v,lemma
+m-132_a,"millwtr'ishi","enroscarse (culebra)",v,lemma
+m-132_b,"millwtr'ishi","enrollarse",v,lemma
+m-133_a,"millwshu","enrollar todo",v,lemma
+m-133_b,"millwshu","envolver todo",v,lemma
+m-134_a,"-mina","con",suf,lemma
+m-134_b,"nanmina ts'ukma","con lo mío cose (tú)",,example
+m-135,"minga","persona que se contrata por dinero para determinados trabajos",s,lemma
+m-136,"mini","trama (hilos transversales en el tejido)",s,lemma
+m-137_a,"mink'a","peón(na) (en Cachuy)",s,lemma
+m-137_b,"mink'a","minga",s,lemma
+m-138_a,"minuru","menor",adj,lemma
+m-138_b,"minuru najatha","menor que yo",,example
+m-139,"miña","sin cría(s) (animal que se ordeña)",adj,lemma
+m-140_a,"miq'ara","tierra o terreno que absorbe mucha agua",s,lemma
+m-140_b,"miq'ara","que muy poco retiene el agua (por ej., si hay un fondo pedregoso)",s,lemma
+m-141_a,"miri","reproducirse",v,lemma
+m-141_b,"miri","multiplicarse",v,lemma
+m-142_a,"miraya","hacer reproducirse",v,lemma
+m-142_b,"miraya","hacer aumentar o multiplicarse",v,lemma
+m-143_a,"mirnuqu","proliferar",v,lemma
+m-143_b,"mirnuqu","multiplicarse en exceso",v,lemma
+m-144,"mirnuquya","hacer proliferar",v,lemma
+m-145_a,"mirpta","tener muchas crías",v,lemma
+m-145_b,"mirpta","aumentar o reproducirse mucho",v,lemma
+m-146,"mirkulisi","miércoles",s,lemma
+m-147,"mirk'i o mirki","mancha oscura que sale en la cara a la mujer gestante o a quien está mal del hígado",s,lemma
+m-148,"Misqala","topónimo",s,lemma
+m-149,"mishi","gato (doméstico)",s,lemma
+m-150,"mishti","blanco(a) (animales o personas)",adj,lemma
+m-151,"mishtshuya","blanquear (por ej., la ropa)",v. t.,lemma
+m-152,"mishuru","un día",adv,lemma
+m-153,"misharuma","una noche",adv,lemma
+m-154,"mita","turno",s,lemma
+m-155_a,"mitu","árbol frondoso de unos tres metros de alto",s,lemma
+m-155_b,"mitu","de hojas anchas",s,lemma
+m-155_c,"mitu","con fruto de color verde",s,lemma
+m-155_d,"mitu","parecido a la papaya",s,lemma
+m-156_a,"miyu","alimento malo",s,lemma
+m-156_b,"miyupha munki","quiere su alimento malo",,example
+m-157_a,"-mna","dicen",suf,lemma
+m-157_b,"-mna","dice. indica que a uno(a) no le consta aquello de lo que se habla",suf,lemma
+m-157_c,"urqumna","dicen que es macho",,example
+m-157_d,"apstakimna","dicen que es para mañana",,example
+m-158,"mubilisabli","movilizable",s,lemma
+m-159_a,"muchu","beso",s,lemma
+m-159_b,"muchu","besar",v,lemma
+m-160_a,"muchuya","hacer besar",v,lemma
+m-160_b,"muchuya","hacerse besar",v,lemma
+m-160_c,"muchuya","dejarse besar",v,lemma
+m-161,"muchmuchara","dar besos por aquí y por allá",v,lemma
+m-162,"muchpta","besar varias veces (a una sola persona)",v,lemma
+m-163,"muchqhasa","besar prolongadamente",v,lemma
+m-164_a,"mucht'a","besar",v,lemma
+m-164_b,"mucht'a","dar un beso",v,lemma
+m-164_c,"mucht'a","adorar",v,lemma
+m-164_d,"mucht'a","venerar (imágenes, a dios, etc.)",v,lemma
+m-165_a,"mucht'aya","hacer besar",v,lemma
+m-165_b,"mucht'aya","hacer adorar",v,lemma
+m-165_c,"mucht'aya","hacer venerar",v,lemma
+m-166,"muchu","carnero (macho, con o sin cuernos)",s,lemma
+m-167_a,"muchu","sin filo",adj,lemma
+m-167_b,"muchu","romo(a)",adj,lemma
+m-168,"muty'i","sombrero de ala angosta",s,lemma
+m-169_a,"mutrka","mortero (piedra con concavidad, para moler)",s,lemma
+m-169_b,"mutrka","mutrca",s,lemma
+m-170_a,"mutrmutru","de ruido que se produce al comer maíz tostado",onom,lemma
+m-170_b,"mutrmutru","o del que se oye cuando los animales comen pasto",onom,lemma
+m-171,"mutrmutrta","producirse ruido al comer maíz tostado o pasto",v,lemma
+m-172_a,"mutrhu","castigo",s,lemma
+m-172_b,"mutrhu","sufrir castigo",v,lemma
+m-172_c,"mutrhu","recibir castigo",v,lemma
+m-172_d,"mutrhu","sufrir",v,lemma
+m-173_a,"mujchatha","despacio",adv,lemma
+m-173_b,"mujchatha","lentamente",adv,lemma
+m-173_c,"mujchatha","en voz baja",adv,lemma
+m-173_d,"mujchatha arki","hablan en voz baja",,example
+m-174,"mujtri","basura",s,lemma
+m-175,"mujiyi","lavar la papa recién cultivada (para cocinarla)",v,lemma
+m-176_a,"mujsa","dulce",adj,lemma
+m-176_b,"mujsa","dulce",s,lemma
+m-176_c,"mujsa","golosina",s,lemma
+m-177,"mujsatsa","endulzar",v. t.,lemma
+m-178_a,"muju o muji","oler",v,lemma
+m-178_b,"muju o muji","olfatear",v,lemma
+m-179,"mujkata","oler (una sola vez)",v. t.,lemma
+m-180_a,"mujnaqa","husmear",v. t.,lemma
+m-180_b,"mujnaqa","olfatear aquí y allá (perro)",v. t.,lemma
+m-181_a,"muju","animal jefe o padre de la manada",s,lemma
+m-181_b,"muju","padrillo",s,lemma
+m-181_c,"muju","semental (carnero, chivo, toro; no caballo ni burro)",s,lemma
+m-182_a,"-muku","de pasada",suf,lemma
+m-182_b,"-muku","rápidamente",suf,lemma
+m-182_c,"phusmukmata uk qajlla","lávate esa cara a la pasada",,example
+m-183,"mula","mula",s,lemma
+m-184,"mulli","molle",s,lemma
+m-185_a,"mullmi","masticar despacio",v,lemma
+m-185_b,"mullmi","masticar con dificultad (por ej., por falta de dientes)",v,lemma
+m-186_a,"muna","querer",v,lemma
+m-186_b,"muna","desear",v,lemma
+m-186_c,"muna","amar",v,lemma
+m-186_d,"munktatyi","¿quieres?",,example
+m-187_a,"múnata","querido(a)",adj,lemma
+m-187_b,"múnata","amado(a)",adj,lemma
+m-187_c,"munatnha o muntanha","lo querido por mí, lo que quiero o amo, alguien a quien quiero o he querido",,example
+m-187_d,"munkiripsa isha munkiripsa","quiera(s) o no quiera(s)",,example
+m-188_a,"munaya","hacer querer",v,lemma
+m-188_b,"munaya","hacer desear (y no invitar o convidar)",v,lemma
+m-189_a,"munmuncha","con gusto",adv,lemma
+m-189_b,"munmuncha","con ganas",adv,lemma
+m-190_a,"munpta","querer de pronto",v,lemma
+m-190_b,"munpta","empezar a querer",v,lemma
+m-191_a,"munishi","quererse",v,lemma
+m-191_b,"munishi","amarse",v,lemma
+m-191_c,"munshirqayktatyi","¿se quieren uds.?",,example
+m-192_a,"munshu","querer",v,lemma
+m-192_b,"munshu","desear",v,lemma
+m-193_a,"munti","yerba",s,lemma
+m-193_b,"munti","planta",s,lemma
+m-193_c,"munti","árbol",s,lemma
+m-193_d,"munti","matorral",s,lemma
+m-193_e,"munti","monte",s,lemma
+m-193_f,"munti","bosque",s,lemma
+m-194_a,"muntimunti","lleno(a) de monte o matorrales",adj,lemma
+m-194_b,"muntimunti","boscoso(a)",adj,lemma
+m-195_a,"muntisana","con monte",adj,lemma
+m-195_b,"muntisana","maleza o matorrales",adj,lemma
+m-195_c,"muntisana","lleno(a) de maleza o matorrales",adj,lemma
+m-196_a,"muqu","nudosidad",s,lemma
+m-196_b,"muqu","protuberancia (por ej., de las articulaciones de los huesos)",s,lemma
+m-197,"muq'i","marrón",adj,lemma
+m-198_a,"muq'ra","llaga",s,lemma
+m-198_b,"muq'ra","grano (de la piel)",s,lemma
+m-199_a,"muq'u","podrirse",v,lemma
+m-199_b,"muq'u","oxidarse",v,lemma
+m-199_c,"muq'u","podrido(a)",adj,lemma
+m-199_d,"muq'u","oxidado(a)",adj,lemma
+m-200_a,"muq'shu","podrirse",v,lemma
+m-200_b,"muq'shu","oxidarse",v,lemma
+m-201_a,"muq'shuta","podrido(a)",adj,lemma
+m-201_b,"muq'shuta","oxidado(a)",adj,lemma
+m-201_c,"muq'shuta","huero (huevo)",adj,lemma
+m-202,"murishi","(maíz) blanco con pintas o manchas azuladas",s. y adj.,lemma
+m-203,"murk'u","grumo (bultito de sustancia mal disuelta en líquido)",s,lemma
+m-204,"murtaja","mortaja",s,lemma
+m-205,"murtajt'a","amortajar",v,lemma
+m-206,"murtajt'ishi","ponerse mortaja (por ej., para asustar)",v,lemma
+m-207_a,"muru","usado(a)",adj,lemma
+m-207_b,"aka urkunhqa murkaswa","este mi urku ya está usado",,example
+m-208_a,"musa","darse cuenta",v,lemma
+m-208_b,"musa","presentir",v,lemma
+m-208_c,"musa","adivinar",v,lemma
+m-208_d,"musa","tener interés amoroso o sexual",v,lemma
+m-208_e,"musa","""poder"" (hablando sexualmente)",v,lemma
+m-208_f,"musktartyi","¿puedes todavía?, ¿te interesas todavía? (col.)",,example
+m-209,"musaya","hacer señas (para que otro guarde silencio)",v,lemma
+m-210_a,"muspa","hablar o caminar estando dormido(a)",v,lemma
+m-210_b,"muspa","desvariar",v,lemma
+m-211,"musqha","acordarse",v,lemma
+m-212_a,"musa","dulce",adj,lemma
+m-212_b,"musa","dulce",s,lemma
+m-212_c,"musa","golosina (en Cachuy)",s,lemma
+m-213,"músika","música",s,lemma
+m-214,"músiku","músico(a) (la persona)",s,lemma
+m-215_a,"musu","mozo",s,lemma
+m-215_b,"musu","muchacho",s,lemma
+m-215_c,"musu","hombre joven",s,lemma
+m-215_d,"musu","enamorado",s,lemma
+m-215_e,"musu","amante (de mujer)",s,lemma
+m-215_f,"musu","joven soltero",s,lemma
+m-215_g,"musu","hombre soltero",s,lemma
+m-215_h,"musu","soltero",adj,lemma
+m-215_i,"musu","joven (varón)",adj,lemma
+m-216_a,"musshu","entrar a la adolescencia (varón)",v,lemma
+m-216_b,"musshu","hacerse jovencito",v,lemma
+m-216_c,"musshu","ser jovencito",v,lemma
+m-216_d,"musshu","ser muchacho",v,lemma
+m-217_a,"musshqha","reju-venecer (varón)",v. i.,lemma
+m-217_b,"musshqha","recobrar condición de hombre libre (después de divorcio o separación)",v. i.,lemma
+m-218,"mushi","cuidar",v,lemma
+m-219_a,"mushiri o mushkiri","guardián(na)",s,lemma
+m-219_b,"mushiri o mushkiri","cuidante",s,lemma
+m-220_a,"múshuku","guardar",v,lemma
+m-220_b,"múshuku","conservar",v,lemma
+m-221_a,"mut'i","maíz cocido",s,lemma
+m-221_b,"mut'i","mote",s,lemma
+m-221_c,"mut' alsa","caldo de maíz pelado cocido (que en otros lugares llaman ""patasca"")",,example
+m-222_a,"muya","terreno con pasto natural",s,lemma
+m-222_b,"muya","cercado con empalizada al inicio del tiempo de lluvia. allí meten el ganado",s,lemma
+m-223_a,"muyu","dar vuelta(s)",v,lemma
+m-223_b,"muyu","girar",v,lemma
+m-223_c,"muyu","caminar sin rumbo fijo",v,lemma
+m-223_d,"muyu","vagar",v,lemma
+m-223_e,"muyu","flotar (con cierto movimiento)",v,lemma
+m-224_a,"muyiri o muykiri","vagabundo(a)",s,lemma
+m-224_b,"muyiri o muykiri","el/la que deambula",s,lemma
+m-225_a,"muykipa","dar(se) media vuelta",v. i.,lemma
+m-225_b,"muykipa","voltear",v. i.,lemma
+m-225_c,"muykipa","desviarse",v. i.,lemma
+m-225_d,"muykipa","cambiar de rumbo o dirección",v. i.,lemma
+m-225_e,"muykipa","voltear la esquina",v. i.,lemma
+m-226_a,"muykipaya","hacer dar media vuelta",v. t.,lemma
+m-226_b,"muykipaya","hacer voltear la esquina",v. t.,lemma
+m-226_c,"muykipaya","desviar",v. t.,lemma
+m-226_d,"muykipaya","hacer cambiar de dirección (a personas o ganado)",v. t.,lemma
+m-226_e,"muykipaya","prolongar (conversación)",v. t.,lemma
+m-226_f,"muykipayawi arishi","prolongaron la conversación",,example
+m-227,"muynatsa","ponerse (el sol)",v,lemma
+m-228_a,"muynaqa","deambular",v,lemma
+m-228_b,"muynaqa","andar por aquí y por allá",v,lemma
+m-228_c,"muynaqa","merodear",v,lemma
+m-229_a,"muyt'a","dar vuelta(s)",v,lemma
+m-229_b,"muyt'a","aglomerarse",v,lemma
+m-229_c,"muyt'a","reunirse (personas o animales)",v,lemma
+m-229_d,"muyt'a","aglomeración (de personas o animales)",s,lemma
+m-230_a,"muyt'aya","hacer dar vueltas",v,lemma
+m-230_b,"muyt'aya","hacer aglomerarse o amontonarse (a personas o ganado)",v,lemma
+m-230_c,"muyt'aya","detener",v,lemma
+m-230_d,"muyt'aya","hacer parar (a tropa de gente o ganado)",v,lemma
+m-231_a,"múyuku","variedad de papa semidomesticada de planta más grande que la común",s,lemma
+m-231_b,"múyuku","y que da menos frutos",s,lemma
+n-001_a,"na","yo",pron,lemma
+n-001_b,"nacha","solamente yo",,example
+n-001_c,"¡nacha qusa jaqchawajtha","¡ay de mí, qué [clase de] gente he sido!",,example
+n-001_d,"naja","a mí (objeto directo), dame",,example
+n-001_e,"tuntaptha jushtkutu naja","por la rotura [de la acequia] me reprocha a mí",,example
+n-001_f,"najama","como yo",,example
+n-001_g,"najilli","dame, pues",,example
+n-001_h,"najaru","hacia mí, a mí",,example
+n-001_i,"najatha","de mí, desde mí",,example
+n-001_j,"nanhtaki","para mí",,example
+n-001_k,"nawshqa","conmigo",,example
+n-002,"nakuna","nosotros(as) (excluye oyente(s))",pron,lemma
+n-003_a,"-na","en",suf,lemma
+n-003_b,"yapna","en la chacra",,example
+n-003_c,"yapupna","en su chacra",,example
+n-003_d,"markna","en el pueblo",,example
+n-003_e,"markasna","en nuestro pueblo",,example
+n-004_a,"-na","con (instrumental)",suf,lemma
+n-004_b,"jakishna","con aguja",,example
+n-004_c,"jakshimna","con tu aguja",,example
+n-004_d,"aqhunwa amuru jarwaqki","con arena queda bien",,example
+n-005_a,"-na","a",suf,lemma
+n-005_b,"Watyuqna aliri mawqhtha","regresé a catahuasi a comprar",,example
+n-006_a,"-na","de (posesivo)",suf,lemma
+n-006_b,"qachina","¿de quién?",,example
+n-006_c,"qachinasa","¿de quién es?",,example
+n-006_d,"Carlunwa","es de carlos",,example
+n-006_e,"nanwa","es de mí, es mío(a)",,example
+n-006_f,"akaqa jumanwa","esto es tuyo",,example
+n-006_g,"warmina utpha","de la mujer su casa",,example
+n-006_h,"kuntirna trhappha","del cóndor su nido",,example
+n-007_a,"-na","aparece indicando tiempo pasado imperfecto",suf,lemma
+n-007_b,"-na","precedido de -ka (2) o -wa- (3) (que pueden perder sus vocales)",suf,lemma
+n-007_c,"munkna","[él/ella] quería",,example
+n-007_d,"nurkna","[él/ella] trabajaba",,example
+n-007_e,"qawinkana","¿dónde estaba?",,example
+n-007_f,"yatrhiwana o yatrhiwna","era duro(a)",,example
+n-007_g,"qawinwana","¿dónde era?",,example
+n-007_h,"ch'arwana","era caballo",,example
+n-007_i,"ch'arwanwa","era caballo (aquí se ha añadido al final el validador -wa (2))",,example
+n-008_a,"-na","a) cuando",suf,lemma
+n-008_b,"-na","si",suf,lemma
+n-008_c,"-na","mientras . los verbos subordinados con -na (6) valen para el presente",suf,lemma
+n-008_d,"-na","pasado o futuro",suf,lemma
+n-008_e,"-na","según el contexto de la oración",suf,lemma
+n-008_f,"arinhna mama","cuando [yo] hable, vete",,example
+n-008_g,"jiwimna jatsani","cuando mueras llorará",,example
+n-008_h,"qamma ak urku ty'ikisna","lava este urku mientras molemos",,example
+n-008_i,"mapna qayllpha jaychshiniwa","cuando se vaya sus hijos pelearán",,example
+n-008_j,"-na","b) -ando",suf,lemma
+n-008_k,"-na","-iendo",suf,lemma
+n-008_l,"gitarranh ayshunhna ujts'apa kalli jajkipriwaja","sacando mi guitarra volteaba las esquinas de todas las calles . ). así, de palu (= comer) tenemos palipna (= cuando come o coma, si come, mientras come), palkipna (= cuando está comiendo, si está comiendo), palkatapna . el sufijo -qa frecuentemente acompaña a -na (6), y aplicado a nuestros ejemplos da arnhanqa mama, jiwmanqa jatsani, qamma ak urku ty'iksanqa, mapanqa qayllpha jaychshiniwa. los cambios de -na (6) y el morfema precedente, con vocales que caen y reaparecen, son semejantes a los que ocurren con -na (1). añadiendo -qa los ejemplos de -na (1) son yappanqa y marksanqa.)",,example
+n-009_a,"-natsa","abajo",suf,lemma
+n-009_b,"-natsa","hacia abajo",suf,lemma
+n-009_c,"-natsa","bajar",suf,lemma
+n-009_d,"aynatsa","bajar palo(s)",,example
+n-009_e,"illnatsa","mirar hacia abajo",,example
+n-009_f,"punatsa","llegar abajo",,example
+n-009_g,"wayrnatsa","descolgar",,example
+n-010,"najtru","grueso(a)",adj,lemma
+n-011_a,"najtr'i","patear",v,lemma
+n-011_b,"najtr'i","patada",s,lemma
+n-012_a,"najtr'pta","cocear",v,lemma
+n-012_b,"najtr'pta","coz",s,lemma
+n-013_a,"najra","lengua",s,lemma
+n-013_b,"najra ayshu","sacar la lengua (mostrarla)",,example
+n-014_a,"naki","arder",v. i.,lemma
+n-014_b,"naki","quemarse",v. i.,lemma
+n-015_a,"nakiya","hacer arder (fuego)",v. t.,lemma
+n-015_b,"nakiya","quemar",v. t.,lemma
+n-015_c,"nakiya","hacer quemar",v. t.,lemma
+n-015_d,"nakiya","incendiar",v. t.,lemma
+n-016_a,"nakyiri o nakáykiri","incendiario(a)",s,lemma
+n-016_b,"nakyiri o nakáykiri","el/la que manda quemar",s,lemma
+n-016_c,"nakyiri o nakáykiri","que hace incendiar",s,lemma
+n-017_a,"nakkata","extenderse",v,lemma
+n-017_b,"nakkata","propagarse (fuego)",v,lemma
+n-017_c,"nakkata","arder",v,lemma
+n-017_d,"nakkata","inflamarse (fuego)",v,lemma
+n-018_a,"nakshuta","totalmente quemado(a)",adj,lemma
+n-018_b,"nakshuta","carbonizado(a)",adj,lemma
+n-019,"nak-shuya","incendiar",v,lemma
+n-020,"nakts'a","tropezar",v,lemma
+n-021,"naktr'ishi o nakts'ishi","tropezarse",v,lemma
+n-022_a,"naktr'ishpta o nakts'ishpta","desafinar",v,lemma
+n-022_b,"naktr'ishpta o nakts'ishpta","equivocarse de nota (música)",v,lemma
+n-022_c,"naktr'ishpta o nakts'ishpta","tropezarse",v,lemma
+n-023_a,"nak'a","pegajoso(a)",adj,lemma
+n-023_b,"nak'a","viscoso(a)",adj,lemma
+n-023_c,"nak'a","meloso(a)",adj,lemma
+n-024_a,"nak'tr'a","ponerse pegajoso(a)",v,lemma
+n-024_b,"nak'tr'a","ponerse viscoso(a)",v,lemma
+n-025_a,"nampa","pala",s,lemma
+n-025_b,"nampa","lampa",s,lemma
+n-026,"nampa, namkipa o nankpa","vaciar de un recipiente a otro",v,lemma
+n-027_a,"namp'a","cabeza",,lemma
+n-027_b,"namp'a","norte",,lemma
+n-027_c,"namp'na yaka","dar en la cabeza (golpe)",,example
+n-027_d,"Tupi markaqa namp'phru kiñkhishki pampinna yappshqawa","el pueblo de Tupe por el norte colinda con el territorio de pampas",,example
+n-027_e,"namp'a paqu","de pelo largo y abundante (varón)",,example
+n-027_f,"namp'a qumpa","cabezón(na)",,example
+n-027_g,"namp'a q'alla","calvo(a)",,example
+n-027_h,"namp'a umlla","fontanela",,example
+n-027_i,"namp'a usu","dolor de cabeza, doler la cabeza",,example
+n-027_j,"namp'a uski","te duele la cabeza",,example
+n-027_k,"namp'atha saynuqu","pararse de cabeza",,example
+n-028,"namurishi","enamorarse",v,lemma

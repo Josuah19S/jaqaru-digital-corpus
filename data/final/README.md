@@ -1,40 +1,15 @@
-# Datasets finales
+# data/final
 
-## Ortografía Jaqaru
+Datasets finales listos para uso/entrega.
 
-Archivo: [Jaqaru Ortography](./jaqaru-ortography.csv)
+## `jaqaru-ortography.csv` — `phoneme,description`
+Fonemas del jaqaru y su descripción.
 
-Características:
-- phoneme: fonema identificado
-- description: descripción del fonema
+## `jaqaru-vocabulary.csv` — `jqr,esp,gram_cat`
+Pares jaqaru→español con categoría gramatical. Abreviaturas: `adj.` adjetivo,
+`adv.` adverbio, `col.` coloquial, `conj.` conjunción, `intj.` interjección,
+`onom.` onomatopeya, `p. e.` palabra especial, `pref.` prefijo, `pron.` pronombre,
+`pron. rel.` pronombre relativo, `Forma rec.` forma reconstituida.
 
-## Vocabulario Jaqaru
-
-Archivo: [Jaqaru Vocabulary](./jaqaru-vocabulary.csv)
-
-Características:
-- jqr: par en Jaqaru, origen (source language)
-- esp: par en español, destino (target language)
-- gram_cat: categoría gramatical
-
-Dentro de las categorías gramaticales, se utilizan las siguientes abreviaturas.
-- adj.: adjetivo.
-- adv.: adverbio.
-- col.: lenguaje coloquial, informal o familiar.
-- conj.: conjunción.
-- Forma rec.: forma reconstituida (posible pronunciación original de la palabra, deducida comparándola con 
-voces del quechua y del aimara altiplánico).
-- intj.: interjección.
-- onom.: onomatopeya.
-- p. e.: palabra especial (no es adjetivo, sustantivo ni verbo, ni pertenece a clases bien determinadas de palabras).
-- pref.: prefijo.
-- pron.: pronombre.
-- pron.: rel. pronombre relativo.
-
-## Corpus digital Jaqaru
-
-Archivo: [Jaqaru Digital Corpus](./jaqaru-digital-corpus.csv)
-
-Características:
-- jqr: par en Jaqaru, origen
-- esp: par en español, destino
+## `jaqaru-digital-corpus.csv` — `jqr,esp`
+Corpus paralelo jaqaru→español (textos y oraciones).

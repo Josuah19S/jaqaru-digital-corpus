@@ -16,25 +16,102 @@ POS_LIST = ['v. i.', 'v. t.', 'pron. rel.', 'p. e.', 'adj. y s.', 's. y adj.',
   's. o adj.', 'adj. o s.', 's.', 'v.', 'adj.', 'adv.', 'intj.',
   'pron.', 'suf.', 'pref.', 'conj.', 'onom.']
 POS_ALT = '|'.join(re.escape(p) for p in POS_LIST)
-POS_RE = re.compile(r'(?<!' + L + r')(?:' + POS_ALT + r')', re.UNICODE)
+POS_TOKEN = '(?:' + POS_ALT + ')'
+# Una o varias categorias encadenadas por "y"/"o"/"," ("v. i. y v. t.", "adj. y s.")
+POS_RE = re.compile(r'(?<!' + L + r')' + POS_TOKEN + r'(?:\s*(?:y|o|,)\s*' + POS_TOKEN + r')*', re.UNICODE)
 
-# lema al inicio de linea: palabra (con variantes "o"/"y"/","), homografo opcional,
-# luego pos o V. El punto puede ir antes o despues del homografo ("arpa. (2) s.").
-WORD = (r'-?' + L + r"(?:[\w’'-]*)(?:(?:\s*,\s*|\s+(?:o|y)\s+)" + L
-  + r"[\w’'-]*)*")
+# lema al inicio de linea: palabra (con variantes "o"/"y"/","), homografo opcional
+# en cualquier variante ("chushu (2) o chushchushu"), luego pos o V. El punto puede
+# ir antes o despues del homografo ("arpa. (2) s."). Las variantes pueden empezar con
+# guion ("-imna, -inhna, -isna").
+WORDUNIT = r'-?' + L + r"[\w’'-]*(?:\s*\((?:\d+|[a-záéíóúñ]{1,3})\))?"
+WORD = WORDUNIT + r'(?:(?:\s*,\s*|\s+(?:o|y)\s+)' + WORDUNIT + r')*'
 HEAD_POS_RE = re.compile(r'^(?P<word>' + WORD + r')\s*\.?\s*(?:\((?P<hom>\d+)\))?\.?\s*(?=' + POS_ALT + r')', re.UNICODE)
 HEAD_REF_RE = re.compile(r'^(?P<word>' + WORD + r')\s*\.?\s*(?:\((?P<hom>\d+)\))?\.?\s*V\.', re.UNICODE)
 
-PROPER = ["Llanura de Ayza", "Ayza Alta", "Arqa Aysha", "Aysha Pampa", "Asarpatsa",
-  "Añtyiqi", "Ariychushu", "César Sanabria", "Aysha", "Ayza", "Yauyos",
-  "Tupe", "Vichca", "Colca", "Cachuy", "Sanabria"]
+PROPER = ["Llanura de Ayza", "Ayza Alta", "Arqa Aysha", "Aysha Pampa", "Guardia Civil",
+  "Toribio Mejía Xesspe", "Valerio Luciani", "Brígido Varillas",
+  "Asarpatsa", "Añtyiqi", "Ariychushu", "César Sanabria", "Chinchaya", "Chiwri",
+  "Gumercinda", "Guma", "Lluqalluñ", "Kausay", "Wiracocha", "Chincha", "Yauyos",
+  "Gainesville", "Florida", "Hardman", "Martha", "Sibili", "Chiure", "Guwardiya",
+  "Toribio", "Mejía", "Xesspe", "Valerio", "Luciani", "Brígido", "Varillas",
+  "Apuntes", "Folklore", "Lima", "Ica", "Jaqaru", "Aysha", "Ayza", "Tupe",
+  "Vichca", "Colca", "Cachuy", "Sanabria"]
+
+# Etiquetas de seccion del diccionario -> prefijo de id (ASCII, sin apostrofos).
+SECTION_LABELS = {'A', 'B', 'CH', "CH'", 'TS', "TS'", 'TY', 'TYH', "TY'", 'TR',
+  'TRH', "TR'", 'D', 'F', 'G', 'I', 'J', 'K', "K'", 'KH', 'L', 'LL', 'M', 'N',
+  'Ñ', 'NH', 'P', "P'", 'PH', 'Q', "Q'", 'QH', 'R', 'S', 'SH', 'T', "T'", 'TH',
+  'U', 'W', 'Y'}
+GLOTTAL_PREFIX = {"CH'": 'chx', "TS'": 'tsx', "TY'": 'tyx', "TR'": 'trx',
+  "K'": 'kx', "P'": 'px', "Q'": 'qx', "T'": 'tx'}
 
 
-def cut_header(lines):
-  """Descarta lo anterior al encabezado de la seccion A (linea que es solo 'A')."""
-  for i, ln in enumerate(lines):
-    if ln.strip() == 'A':
-      return lines[i + 1:]
+def _norm_label(s):
+  return s.strip().upper().replace('’', "'").replace('‘', "'").replace('ʼ', "'").replace('´', "'")
+
+
+def prefix_for(label):
+  lab = _norm_label(label)
+  return GLOTTAL_PREFIX.get(lab, lab.lower())
+
+
+def is_section_header(line):
+  return _norm_label(line) in SECTION_LABELS
+
+
+LEADING_START = [
+  ("ch'", 'chx'), ("ts'", 'tsx'), ("ty'", 'tyx'), ("tr'", 'trx'), ("k'", 'kx'),
+  ("p'", 'px'), ("q'", 'qx'), ("t'", 'tx'), ("tyh", 'tyh'), ("trh", 'trh'),
+  ("kh", 'kh'), ("qh", 'qh'), ("ph", 'ph'), ("nh", 'nh'), ("sh", 'sh'), ("ll", 'll'),
+  ("ch", 'ch'), ("ts", 'ts'), ("ty", 'ty'), ("tr", 'tr'),
+  ('a', 'a'), ('b', 'b'), ('d', 'd'), ('f', 'f'), ('g', 'g'), ('i', 'i'), ('j', 'j'),
+  ('k', 'k'), ('l', 'l'), ('m', 'm'), ('n', 'n'), ('ñ', 'ñ'), ('p', 'p'), ('q', 'q'),
+  ('r', 'r'), ('s', 's'), ('t', 't'), ('u', 'u'), ('w', 'w'), ('y', 'y')]
+LEADING_START.sort(key=lambda x: -len(x[0]))
+
+
+def infer_leading_prefix(lines):
+  """Prefijo de una seccion en curso cuyo encabezado quedo en el fragmento anterior."""
+  for ln in lines:
+    s = ln.strip().lstrip('-').strip().lower().replace('’', "'").replace('‘', "'").replace('ʼ', "'")
+    if not s or re.match(r'^\d', s):
+      continue
+    for start, pref in LEADING_START:
+      if s.startswith(start):
+        return pref
+    return 'a'
+  return None
+
+
+def split_sections(lines):
+  """Parte por encabezados de seccion. Lo previo al primer encabezado es una
+  seccion en curso (el fragmento empezo a media seccion): se le infiere el prefijo
+  por su primer lema, salvo si el primer encabezado es 'A' (ahi es front-matter)."""
+  idx = [(i, lines[i].strip()) for i in range(len(lines)) if is_section_header(lines[i])]
+  if not idx:
+    return [(infer_leading_prefix(lines) or 'A', lines)]
+  out = []
+  first_i, first_lab = idx[0]
+  if _norm_label(first_lab) != 'A':
+    lead = lines[:first_i]
+    if any(x.strip() for x in lead):
+      pref = infer_leading_prefix(lead)
+      if pref:
+        out.append((pref, lead))
+  for k, (i, lab) in enumerate(idx):
+    end = idx[k + 1][0] if k + 1 < len(idx) else len(lines)
+    out.append((lab, lines[i + 1:end]))
+  return out
+
+
+def strip_footnote(lines):
+  """Corta una nota al pie al final de la seccion (linea '1' + cita bibliografica)."""
+  for i, l in enumerate(lines):
+    if re.fullmatch(r'\s*\d+\s*', l):
+      nxt = ' '.join(lines[i + 1:i + 3])
+      if re.search(r'pp\.|\b(19|20)\d\d\b|Lima|Universidad', nxt):
+        return lines[:i]
   return lines
 
 
@@ -144,10 +221,11 @@ def finalize_esp(s):
 def finalize_jqr(s):
   s = clean_markup(s)
   s = re.sub(r'\.\s*(?:o|y)\s*', ' o ', s)      # "aktraqt'a. o aktraqts'a"
-  s = re.sub(r'\s*\(\d+\)\s*$', '', s)          # homografo final "(1)"/"(2)"
+  s = re.sub(r'\s*\(\d+\)', '', s)              # homografo "(1)"/"(2)" (inicio o medio)
   s = s.replace('.', ' ')
-  s = s.strip(' ,;.')
-  s = lower_keep_proper(s)
+  s = s.strip(' ,;.?!')
+  # se conserva la capitalizacion de origen: los lemas normales ya vienen en
+  # minuscula y los nombres propios/toponimos ("Chinchaya", "Guma") en mayuscula.
   s = re.sub(r'\s+', ' ', s).strip()
   return s
 
@@ -180,6 +258,19 @@ def find_top_eq(s):
   return -1
 
 
+def last_top_colon(s, limit):
+  depth = 0
+  idx = -1
+  for i, ch in enumerate(s[:limit]):
+    if ch == '(':
+      depth += 1
+    elif ch == ')':
+      depth = max(0, depth - 1)
+    elif ch == ':' and depth == 0:
+      idx = i
+  return idx
+
+
 def senses_and_examples(deftext):
   """Divide por ';' en clausulas. Una clausula con '=' es ejemplo(s):
   la frase jaqaru va a la izquierda del '=', las comas dentro de la frase
@@ -199,12 +290,22 @@ def senses_and_examples(deftext):
         if seg:
           out.append({'kind': 'sense', 'text': seg})
       clause = clause[m.end():]
-    if find_top_eq(clause) < 0:
+    eq0 = find_top_eq(clause)
+    if eq0 < 0:
       for seg in split_top(clause, ','):
         seg = seg.strip()
         if seg:
           out.append({'kind': 'sense', 'text': seg})
       continue
+    # "definición: frase jaqaru = glosa" -> los dos puntos introducen el/los ejemplos
+    c = last_top_colon(clause, eq0)
+    if c >= 0:
+      prem = clause[:c].strip(' ,;.')
+      for seg in split_top(prem, ','):
+        seg = seg.strip()
+        if seg:
+          out.append({'kind': 'sense', 'text': seg})
+      clause = clause[c + 1:]
     prefix = ''
     seen_eq = False
     for seg in split_top(clause, ','):
@@ -231,7 +332,7 @@ SIMPLE_POS = {'s.': 's', 'v.': 'v', 'adj.': 'adj', 'adv.': 'adv', 'intj.': 'intj
 
 
 def norm_pos(p):
-  p = p.strip()
+  p = re.sub(r'\s+', ' ', p).strip()
   if p in SIMPLE_POS:
     return SIMPLE_POS[p]
   # multi-token y compuestas conservan su forma canonica ("v. i.", "p. e.", "adj. y s.")
@@ -293,7 +394,11 @@ def build_blocks(lines):
       line = line.replace('@@ENTRY@@', '').strip()
       blocks.append(line)
       continue
-    is_head = bool(HEAD_POS_RE.match(line) or HEAD_REF_RE.match(line))
+    mhead = HEAD_POS_RE.match(line) or HEAD_REF_RE.match(line)
+    is_head = bool(mhead)
+    if is_head and mhead.group('word').strip().lstrip('-').lower() in ('y', 'o', 'a', 'e', 'u'):
+      # "y"/"o"/"a" sueltos no son lema (continuacion de categoria compuesta "adj. y s.")
+      is_head = False
     # toponimo sin pos: "Aysha. Ayza (...)"
     if not is_head and re.match(r'^(Aysha|Añtyiqi|Asarpatsa)\.\s', line):
       is_head = True
@@ -301,6 +406,14 @@ def build_blocks(lines):
     # Si la linea anterior quedo cortada ("... atymiri o"), la linea que sigue
     # con "palabra. s." es continuacion del lema, no una entrada nueva.
     prev_done = bool(blocks) and blocks[-1].rstrip().endswith(('.', '!', '?', ')', ']', '"'))
+    # Entrada cuya categoria se perdio en el PDF ("gaylu. alto(a) ..."): tras una
+    # entrada cerrada con punto, una linea "palabra. definicion" abre lema sin pos.
+    # Se excluyen lineas que empiezan con una abreviatura gramatical (continuaciones
+    # tipo "v. hacer cargar ...", "adj. viejo ...").
+    if (not is_head and prev_done
+        and re.match(r"^[a-záéíóúñ][a-záéíóúñ’'-]+\.\s+[a-záéíóúñ(¿¡]", line)
+        and not re.match(r'^(?:' + POS_ALT + r')', line)):
+      is_head = True
     if not blocks or (is_head and prev_done):
       blocks.append(line)
     else:
@@ -316,9 +429,10 @@ def parse_block(block):
   for sub in block.split('║'):
     groups = split_wordgroups(sub)
     if not groups:
-      # toponimo sin categoria gramatical ("Aysha. Ayza (...); Arqa Aysha = ...")
+      # lema sin categoria gramatical: toponimo ("Aysha. Ayza ...") o entrada
+      # cuya pos se perdio en el PDF ("gaylu. alto(a) ...").
       m = re.match(r'^([^\W\d_][\w’\'-]*)\.\s+(.*)$', sub.strip(), re.S | re.UNICODE)
-      if m and m.group(1) in PROPER:
+      if m:
         groups = [(m.group(1), '', m.group(2))]
     cleaned = []
     for word, pos, deftext in groups:
@@ -357,30 +471,36 @@ def main():
   ap = argparse.ArgumentParser()
   ap.add_argument('entrada')
   ap.add_argument('salida')
-  ap.add_argument('--prefijo', default='a')
+  ap.add_argument('--prefijo', default=None,
+                  help='forzar prefijo (util solo si el fragmento es una sola seccion)')
   args = ap.parse_args()
 
   text = Path(args.entrada).read_text(encoding='utf-8')
-  lines = cut_header(text.splitlines())
-  text = preprocess('\n'.join(lines))
-  lines = text.splitlines()
+  sections = split_sections(text.splitlines())
 
-  blocks = build_blocks(lines)
   out_rows = []
-  n = 0
-  for block in blocks:
-    for w, pos0, rows in parse_block(block):
-      n += 1
-      multi = len(rows) > 1
-      for k, (pos, row) in enumerate(rows):
-        kind, jq, es = row
-        sid = f'{args.prefijo}-{n:03d}'
-        if multi:
-          sid += '_' + chr(ord('a') + k)
-        if kind == 'example':
-          out_rows.append([sid, jq, es, '', 'example'])
-        else:
-          out_rows.append([sid, w, es, pos, 'lemma'])
+  n_lemmas = 0
+  for label, body in sections:
+    if not body:
+      continue
+    prefix = args.prefijo or prefix_for(label)
+    body = strip_footnote(body)
+    lines = preprocess('\n'.join(body)).splitlines()
+    n = 0
+    for block in build_blocks(lines):
+      for w, pos0, rows in parse_block(block):
+        n += 1
+        multi = len(rows) > 1
+        for k, (pos, row) in enumerate(rows):
+          kind, jq, es = row
+          sid = f'{prefix}-{n:03d}'
+          if multi:
+            sid += '_' + chr(ord('a') + k)
+          if kind == 'example':
+            out_rows.append([sid, jq, es, '', 'example'])
+          else:
+            out_rows.append([sid, w, es, pos, 'lemma'])
+    n_lemmas += n
 
   out = Path(args.salida)
   out.parent.mkdir(parents=True, exist_ok=True)
@@ -390,7 +510,7 @@ def main():
       jq = jq.replace('"', '""')
       es = es.replace('"', '""')
       f.write(f'{sid},"{jq}","{es}",{pos},{et}\n')
-  print(f'filas: {len(out_rows)}  lemas: {n}  -> {out}')
+  print(f'filas: {len(out_rows)}  lemas: {n_lemmas}  secciones: {len(sections)}  -> {out}')
 
 
 if __name__ == '__main__':

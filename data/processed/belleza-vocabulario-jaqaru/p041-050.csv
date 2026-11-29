@@ -1,0 +1,830 @@
+id,jqr_raw,esp_raw,pos,entry_type
+i-001,"ispiransa","esperanza",s,lemma
+i-002_a,"isqi","estiércol",s,lemma
+i-002_b,"isqi","excremento de animales (en Cachuy)",s,lemma
+i-003_a,"isquña","nueve",s. y adj.,lemma
+i-003_b,"isquñ patrak isquñ trunk isquñan waranqa","novecientos noventa y nueve mil",,example
+i-004_a,"isqhi","robusto(a)",adj,lemma
+i-004_b,"isqhi","gordo(a)",adj,lemma
+i-005_a,"istadu","estado",s,lemma
+i-005_b,"istadu","el estado",s,lemma
+i-005_c,"istadu mayura","estado mayor (en las fuerzas armadas)",,example
+i-006_a,"isu","cal",s,lemma
+i-006_b,"isu","yeso",s,lemma
+i-007_a,"isha","no",adv,lemma
+i-007_b,"isha","in-",adv,lemma
+i-007_c,"isha","i-",adv,lemma
+i-007_d,"isha amuru","no bueno(a), malo(a)",,example
+i-007_e,"isha amuru nuratpha","no bien hecho(a) (esto es, ""hijo(a) no bien hecho(a)'"", frase ofensiva)",,example
+i-007_f," ishaw yatyktyi","no sé",,example
+i-007_g,"isha jiwiri","inmortal",,example
+i-007_h,"isha illt'qha","irreconocible",,example
+i-007_i,"ishkaspsa tinkqhatantyi","quizá ya no nos volvamos a encontrar",,example
+i-008_a,"ishapa","escuchar",v,lemma
+i-008_b,"ishapa","oír",v,lemma
+i-008_c,"ishapa","entender",v,lemma
+i-008_d,"ishapa","obedecer",v,lemma
+i-009_a,"ishpiri o ishapkiri","oyente",s,lemma
+i-009_b,"ishpiri o ishapkiri","escuchante",s,lemma
+i-009_c,"ishpiri o ishapkiri","el/la que oye o escucha",s,lemma
+i-010_a,"ishapqhasa","permanecer oyendo o escuchando",v,lemma
+i-010_b,"ishapqhasa","escuchar atentamente",v,lemma
+i-011,"ishapt'a","detenerse a escuchar un momento",v,lemma
+i-012_a,"ishi","frazada",s,lemma
+i-012_b,"ishi","cama (en Cachuy)",s,lemma
+i-013,"ishqa","cubrir con frazada",v,lemma
+i-014,"ishqishi","cubrirse con frazada",v,lemma
+i-015_a,"ishkha","¡caramba!",p. e.,lemma
+i-015_b,"ishkha","¡cómo pues! (expresa cierto reproche)",p. e.,lemma
+i-015_c,"ishkha ña","¡cómo pues tú! (dicho de mujer a mujer)",,example
+i-016_a,"ishk'i","orina",s,lemma
+i-016_b,"ishk'i k'allpi","vejiga",,example
+i-017,"ishk'shu","orinar",v,lemma
+i-018_a,"-ishtu","nos",suf,lemma
+i-018_b,"-ishtu","a nosotros(as) (en Cachuy)",suf,lemma
+i-019,"isht'a","cerrar",v,lemma
+i-020,"isht'ara","abrir",v,lemma
+i-021_a,"-itu","me",suf,lemma
+i-021_b,"-itu","a mí (en Cachuy)",suf,lemma
+i-022_a,"iwqa","encargar",v,lemma
+i-022_b,"iwqa","encomendar",v,lemma
+i-022_c,"iwqa","amonestar",v,lemma
+i-022_d,"iwqa","reprender",v,lemma
+i-023_a,"iwshi o iwshu","quitar paja de los terrones",v,lemma
+i-023_b,"iwshi o iwshu","voltear o apartar terrones partidos con la tyajlla (arado de pie)",v,lemma
+j-001_a,"-ja","indica a) objeto directo",suf,lemma
+j-001_b,"jakyawi kukirja","revivió a la paloma",,example
+j-001_c,"turkunja ikhanha","arrearé a los toros",,example
+j-001_d,"-ja","b) direc-ción",suf,lemma
+j-001_e,"Kañitja mawqhi","a cañete regresó",,example
+j-002_a,"-ja","indica sorpresa",suf,lemma
+j-002_b,"akaqa tyumpaja","¡esto es comadreja!",,example
+j-002_c,"kawkinjashi utawta","¿dónde estuviste? (aquí a -ja (2) sigue el sufijo -ashi (= quizá))",,example
+j-003_a,"-ja","recordativo personal. se usa con la primera persona na (= yo)",suf,lemma
+j-003_b,"-ja","la segunda juma (= tú) y la cuarta jiwsa (= noso-tros(as))",suf,lemma
+j-003_c,"-ja","que son las personas que intervienen en el diálogo",suf,lemma
+j-003_d,"-ja","no se usa con la tercera persona upa (= él, ella)",suf,lemma
+j-003_e,"-ja","porque no participa en el diálogo y no cuenta sus recuerdos personales",suf,lemma
+j-003_f,"ts'ukwajtha","yo había cosido",,example
+j-003_g,"munkajta","querías, habías querido",,example
+j-003_h,"yatykajtna","sabíamos, habíamos sabido",,example
+j-004_a,"-ja","presentador de los verbos may sa-",suf,lemma
+j-004_b,"-ja","que con la aplicación de este morfema vacío asumen las formas maja y saja. normalmente en jacaru los verbos aparecen como raíces puras o raíces tematizadas por sufijos derivativos",suf,lemma
+j-004_c,"-ja","no existe lo que en otras lenguas se denomina marca de infinitivo. cuando los mencionados verbos se conjugan",suf,lemma
+j-004_d,"-ja","este sufijo desaparece: maktha (= voy)",suf,lemma
+j-004_e,"-ja","sani (= dirá). -ja (4) se usa cuando se menciona el verbo",suf,lemma
+j-004_f,"-ja","o cuando aparece en frases verbales con muna (= querer, desear) o qallaya (= empezar)",suf,lemma
+j-004_g,"saja munktha","quiero decir",,example
+j-004_h,"maja qallyawi","empezó a ir. en los verbos monosilábicos maja y saja, -ja (4) sirve de ""apoyo"" al agentivo y así tenemos majiri (= el/la que va) y sajiri (= el/la que dice) en lugar de mari y sari (o, más exactamente, mali y sali, en Tupe)",,example
+j-005_a,"-ja","formativo. se añadió a algunas raíces para formar diversas palabras",suf,lemma
+j-005_b,"paja","dos (la raíz es pa-, que admite -ni y -sa para formar pani y pasa)",,example
+j-005_c,"karmaja","hombre (la raíz es karma)",,example
+j-005_d,"najaru","hacia mí",,example
+j-005_e,"najatha","de mí",,example
+j-006,"jabra","mentiroso(a)",adj. y s.,lemma
+j-007,"jabunha","jabón",s,lemma
+j-008,"jachi","estornudo",s,lemma
+j-009,"jachshu","estornudar",v,lemma
+j-010,"jach'a","hacha",s,lemma
+j-011_a,"jatsa","llorar",v,lemma
+j-011_b,"jatsa","cantar",v,lemma
+j-011_c,"jatsa","emitir voz (animales)",v,lemma
+j-011_d,"jatsa","sonar",v,lemma
+j-011_e,"jatsa","llanto",s,lemma
+j-011_f,"jatsa","lágrima",s,lemma
+j-012,"jatspaya","llorar al lado de otro(a)",v,lemma
+j-013,"jatstata","estar por llorar",v,lemma
+j-014_a,"jatyi","cocido(a)",adj,lemma
+j-014_b,"jatyi","cocinar",v,lemma
+j-014_c,"jatyi","cocer",v,lemma
+j-015,"jatyiri","cocinero(a)",s,lemma
+j-016_a,"jatyita","cocinado(a)",adj,lemma
+j-016_b,"jatyita","cocido(a)",adj,lemma
+j-017,"jatyjatyara","terminar de cocinarse todo",v,lemma
+j-018,"jatyiya","cocinar",v,lemma
+j-019,"jatyaykiri","cocinero(a)",s,lemma
+j-020,"jatypta","cocinar todo",v,lemma
+j-021_a,"jaja","exhalar",v,lemma
+j-021_b,"jaja","echar aire por la boca",v,lemma
+j-022_a,"jajtata","manifestar vida",v. i.,lemma
+j-022_b,"jajtata","manifestar energía",v. i.,lemma
+j-022_c,"jajtata","empezar a vivir",v. i.,lemma
+j-022_d,"jajtata","revivir",v. i.,lemma
+j-022_e,"jajtata","resucitar",v. i.,lemma
+j-023,"jajch'i","gavilán",s,lemma
+j-024,"jajch'uru","ponerse el sol o la luna (al llegar al final de su recorrido o vuelta)",v,lemma
+j-025_a,"jajkipa","voltear la esquina",v,lemma
+j-025_b,"jajkipa","dar vuelta a la pared",v,lemma
+j-025_c,"jajkipa","tramontar",v,lemma
+j-025_d,"jajkipa","pasar al otro lado de cerro o montaña",v,lemma
+j-025_e,"jajkipa","vuelta",s,lemma
+j-025_f,"jajkipa","curva o recodo del camino",s,lemma
+j-026_a,"jajnatsa","bajar",v. i.,lemma
+j-026_b,"jajnatsa","bajarse",v. i.,lemma
+j-026_c,"jajnatsa","bajada",s,lemma
+j-027_a,"jajnatsqha","bajarse",v,lemma
+j-027_b,"jajnatsqha","volver a bajar",v,lemma
+j-028_a,"jajnuqu","aterrizar",v,lemma
+j-028_b,"jajnuqu","posarse (en árbol, etc.)",v,lemma
+j-029,"jajnuqpta","posarse todos(as) en el mismo lugar (aves)",v,lemma
+j-030_a,"jajuru","caer (a hueco o precipicio)",v,lemma
+j-030_b,"jajuru","hundirse (en el lodo)",v,lemma
+j-030_c,"jajuru","descontar(se)",v,lemma
+j-030_d,"ukchatkasa jajurpha","de eso no más ya [que] se descuente",,example
+j-031_a,"jajwaqa","asentarse",v,lemma
+j-031_b,"jajwaqa","tomar punto (sopa, caldo)",v,lemma
+j-031_c,"jajwaqawkaswa ak nujru","ya tomó punto esta sopa",,example
+j-032_a,"jajpta","volar",v,lemma
+j-032_b,"jajpta","alzar vuelo",v,lemma
+j-032_c,"jajpta","propagarse (enfermedad)",v,lemma
+j-032_d,"jajpta qallaya","empezar a volar, empezar a tomar vuelo",,example
+j-033_a,"jajptnuqu","volar",v,lemma
+j-033_b,"jajptnuqu","echarse a volar todos(as) al mismo tiempo (aves de un árbol)",v,lemma
+j-034_a,"jaka","vivir",v,lemma
+j-034_b,"jaka","sobrevivir",v,lemma
+j-034_c,"jaka","vida",s,lemma
+j-034_d,"jakpha","¡viva!",,example
+j-034_e,"jakpha Aysha","¡viva Ayza!",,example
+j-035_a,"jakiri","vivo(a)",adj. y s.,lemma
+j-035_b,"jakiri","viviente",adj. y s.,lemma
+j-035_c,"jakiri","que vive",adj. y s.,lemma
+j-035_d,"jakiri","sobreviviente",adj. y s.,lemma
+j-036,"jaknushu","lugar para vivir",s,lemma
+j-037,"jakt'a","vivir un poco más",v,lemma
+j-038,"jakshu","crecer (gente o animales)",v,lemma
+j-039_a,"jakata","acercarse",v,lemma
+j-039_b,"jakata","aproximarse (hacia allá)",v,lemma
+j-039_c,"jakata","pasar al otro lado. jaktratra. en Cachuy es lo mismo que jajtata",v,lemma
+j-040,"jákishi","aguja",s,lemma
+j-041_a,"jarrákishi","aguja de arriero",s,lemma
+j-041_b,"jarrákishi","aguja grande (para coser costales, con lana, etc.)",s,lemma
+j-042_a,"jakkha","montar (caballo, bicicleta, etc.)",v,lemma
+j-042_b,"uk ch'ara jakkhma","monta ese caballo",,example
+j-043_a,"jala","caer",v,lemma
+j-043_b,"jala","caerse",v,lemma
+j-044,"jalata","caído(a)",adj,lemma
+j-045_a,"jaliri o jalkiri","que cae",adj. y s.,lemma
+j-045_b,"jaliri o jalkiri","que se cae",adj. y s.,lemma
+j-045_c,"jaliri o jalkiri","el/la que se cae",adj. y s.,lemma
+j-046_a,"jalaya","hacer caer",v,lemma
+j-046_b,"jalaya","dejar caer",v,lemma
+j-046_c,"jalaya","soltar (al suelo)",v,lemma
+j-047_a,"jaljala","caerse seguido",v,lemma
+j-047_b,"jaljala","caerse una y otra vez",v,lemma
+j-048_a,"jaljalara","caer (por aquí y por allá)",v,lemma
+j-048_b,"jaljalara","caerse las cosas que uno(a) lleva o que está acomodando",v,lemma
+j-049_a,"jalkipa","caer volteándose",v,lemma
+j-049_b,"jalkipa","volcarse",v,lemma
+j-050_a,"jalkipshu","caer volteándose todo",v,lemma
+j-050_b,"jalkipshu","todos(as)",v,lemma
+j-050_c,"jalkipshu","volcarse todo",v,lemma
+j-050_d,"jalkipshu","todos(as)",v,lemma
+j-051_a,"jalkha","caerse",v,lemma
+j-051_b,"jalkha","doblarse (plantas que se secan)",v,lemma
+j-052_a,"jalkha o jalkhaya","partir en dos",v,lemma
+j-052_b,"jalkha o jalkhaya","cortar en dos (con cualquier instrumento)",v,lemma
+j-053_a,"jalkhishi","partirse en dos",v,lemma
+j-053_b,"jalkhishi","cortarse en dos",v,lemma
+j-053_c,"jalkhishi","cansarse o agotarse totalmente",v,lemma
+j-054_a,"jalshu","salir(se)",v,lemma
+j-054_b,"jalshushu maja","habiendo salido irse (irse del todo, definitivamente), irse del hogar (por ej., por problemas familiares), irse a jugar (con enamorado(a))",,example
+j-054_c,"jalshu","salida",s,lemma
+j-054_d,"inti jalshu","salida del sol (lado desde donde sale el sol, oriente)",,example
+j-055,"jalshkiri","salida (lugar por donde se sale)",s,lemma
+j-056,"jalthuru o jalthru","hundirse o formarse hoyo (el suelo por acción del agua empozada o lluvia)",v,lemma
+j-057_a,"jalthruta","hundido(a)",adj,lemma
+j-057_b,"jalthruta","con hoyo o depresión",adj,lemma
+j-058_a,"jalthruya","hacer que el suelo se hunda",v,lemma
+j-058_b,"jalthruya","o hacer que en él se forme depresión u hoyo (por acción del agua)",v,lemma
+j-059_a,"jaluru","entrar",v,lemma
+j-059_b,"jaluru","ingresar",v,lemma
+j-059_c,"jaluru","entrada",s,lemma
+j-059_d,"jaluru","prólogo",s,lemma
+j-059_e,"jalururi maja","ir a pedir la mano",,example
+j-059_f,"jalururi mákiri","el que va a pedir la mano",,example
+j-059_g,"jalururi ujtiri","el que viene a pedir la mano",,example
+j-060,"jalushu","¡cuidado!",p. e.,lemma
+j-061_a,"jalli","no sé",p. e.,lemma
+j-061_b,"jalli","tal vez",p. e.,lemma
+j-062,"jallpi","lamer",v,lemma
+j-063,"jallpshu","lamer todo (sin dejar sobra)",v,lemma
+j-064,"jallpiya","hacer lamer",v,lemma
+j-065,"jallpshuya","hacer lamer todo",v,lemma
+j-066_a,"jallq'u","perro",s,lemma
+j-066_b,"jawch'iri jallq'u","perro mordedor, perro bravo",,example
+j-066_c,"phiña jallq'u","perro bravo",,example
+j-067_a,"jallu","lluvia",s,lemma
+j-067_b,"jallu pajshi","mes de lluvia(s)",,example
+j-067_c,"jallu patsa o jallu timpu","temporada de lluvia",,example
+j-068_a,"jama","excremento",s,lemma
+j-068_b,"jama","caca",s,lemma
+j-068_c,"jama","heces fecales",s,lemma
+j-068_d,"jama","defecar",v,lemma
+j-068_e,"jama","cagar",v,lemma
+j-068_f,"jama nutu","embarrar con excremento (una pared o a una persona)",,example
+j-068_g,"qillaya jama","rédito, interés (del dinero)",,example
+j-069_a,"jamnushu","lugar donde se defeca",s,lemma
+j-069_b,"jamnushu","baño",s,lemma
+j-070,"jamasana","ensuciado(a) o embadur-nado(a) con excremento",adj,lemma
+j-071,"jamaya","obtener ganancia o interés (de dinero prestado o depositado en el banco). (col.)",v,lemma
+j-072_a,"-jama","como",suf,lemma
+j-072_b,"-jama","parece (indica semejanza o comparación)",suf,lemma
+j-072_c,"jallq'jama","como perro",,example
+j-072_d,"qaljama","como piedra",,example
+j-072_e,"najama","como yo",,example
+j-072_f,"jiwsjama","como nosotros(as)",,example
+j-072_g,"ishjamawa","parece que no",,example
+j-072_h,"ujtk-jamawa","parece que viene",,example
+j-072_i,"-jama illa","parecerse a, ser seme-jante a",,example
+j-072_j,"kukirjama illkiri","parecido(a) a la paloma",,example
+j-073,"jamanq'aya","amancay (hierba de flores blancas)",s,lemma
+j-074_a,"jamas","completamente",adv,lemma
+j-074_b,"jamas","totalmente (en Cachuy)",adv,lemma
+j-075_a,"jamastaki","completamente",adv,lemma
+j-075_b,"jamastaki","totalmente",adv,lemma
+j-075_c,"jamastaki challata","completamente desportillado(a)",,example
+j-075_d,"jamastaki ats'ikshuwi","se enfrió completamente",,example
+j-076,"jambri","hambriento(a)",adj,lemma
+j-077_a,"jamp'atra","sapo",s,lemma
+j-077_b,"jamp'atra","rana",s,lemma
+j-077_c,"jamp'atra putaka","comida de sapo (planta rastrera con frutos pequeños como de la uva)",,example
+j-077_d,"jamp'atra qala","piedra del sapo (es un topónimo)",,example
+j-078,"janawa","aparecer",v,lemma
+j-079,"janawaya","hacer aparecer",v,lemma
+j-080,"janawayqha","volver a hacer aparecer",v,lemma
+j-081_a,"janawqha","reaparecer",v. i.,lemma
+j-081_b,"janawqha","volver a aparecer",v. i.,lemma
+j-082_a,"janchi","carne",s,lemma
+j-082_b,"janchi","cuerpo",s,lemma
+j-082_c,"nik'wishi janchi","carne magra, sin sebo",,example
+j-083,"janchshu","sacar la piel y dejar carne al descubierto",v,lemma
+j-084_a,"janchshqha","regenerarse la carne",v,lemma
+j-084_b,"janchshqha","regenerarse la piel",v,lemma
+j-085_a,"jani","no (prohibitivo)",adv,lemma
+j-085_b,"jani walpttatyi","no huyas",,example
+j-086_a,"janira","todavía",adv,lemma
+j-086_b,"janira","no todavía",adv,lemma
+j-086_c,"janira","antes que",adv,lemma
+j-086_d,"janira yurmanqa","antes que nacieras",,example
+j-086_e,"janira artatyi","todavía no hables",,example
+j-087_a,"jankha","ancho(a)",adj,lemma
+j-087_b,"jankha","holgado(a) (vestido, etc.)",adj,lemma
+j-088,"jankha","manta para cargar",s,lemma
+j-089,"jankhara","desatar atado (de carga o fiambre)",v,lemma
+j-090,"jankhjankhara o jankhankhara","desatar todo el atado (de carga o fiambre)",v,lemma
+j-091,"jankhnushu","manta para cargar",s,lemma
+j-092_a,"jankht'a","acomodar en la manta lo que se va a llevar",v,lemma
+j-092_b,"jankht'a","envolver en la manta lo que se va a llevar",v,lemma
+j-093,"jankhts'a","atado",s,lemma
+j-094_a,"jank'u","tendón",s,lemma
+j-094_b,"jank'u","nervio",s,lemma
+j-094_c,"jank'u","resistente (lo que es flexible)",adj,lemma
+j-095,"jank'shuta","flaco(a)",adj,lemma
+j-096,"janq'u","blanco(a)",adj,lemma
+j-097_a,"janq'shu","blanquearse",v,lemma
+j-097_b,"janq'shu","desteñirse",v,lemma
+j-097_c,"janq'shu","empalidecer",v,lemma
+j-098_a,"janq'shuta","blanqueado(a)",adj,lemma
+j-098_b,"janq'shuta","desteñido(a)",adj,lemma
+j-098_c,"janq'shuta","desco-lorido(a)",adj,lemma
+j-098_d,"janq'shuta","pálido(a)",adj,lemma
+j-099_a,"janq'shuya","blanquear",v. t.,lemma
+j-099_b,"janq'shuya","poner blanco(a)",v. t.,lemma
+j-100,"janq'uyjanq'u","blanquísimo(a)",adj,lemma
+j-101_a,"japi","embarazada",adj,lemma
+j-101_b,"japi","encinta",adj,lemma
+j-101_c,"japi","preñada",adj,lemma
+j-102_a,"japiwt'a","salir embarazada",v,lemma
+j-102_b,"japiwt'a","resultar encinta",v,lemma
+j-102_c,"japiwt'a","salir o quedar preñada",v,lemma
+j-103,"japutsa","hija",s,lemma
+j-104_a,"jaqi","gente",s,lemma
+j-104_b,"jaqi","persona",s,lemma
+j-104_c,"jaqi","dueño(a)",s,lemma
+j-104_d,"jaqina","ajeno(a)",,example
+j-104_e,"jaqina utpha","casa ajena",,example
+j-104_f,"jaqina marka","pueblo ajeno",,example
+j-105_a,"jaqini","con gente",adj,lemma
+j-105_b,"jaqini","que tiene gente",adj,lemma
+j-105_c,"jaqini","con dueño(a)",adj,lemma
+j-105_d,"jaqini","que tiene dueño(a)",adj,lemma
+j-106_a,"jaqaru","jacaru",s,lemma
+j-106_b,"jaqaru","cauqui",s,lemma
+j-107_a,"jaqmashi","amigo(a)",s,lemma
+j-107_b,"jaqmashi","prójimo(a)",s,lemma
+j-107_c,"jaqmashi","vecino(a)",s,lemma
+j-107_d,"jaqmashi","persona como uno(a) mismo(a)",s,lemma
+j-107_e,"jaqmashisa","nuestros(as) amigos(as), nuestros prójimos",,example
+j-108_a,"jaq-wishi","sin gente",adj,lemma
+j-108_b,"jaq-wishi","sin dueño(a)",adj,lemma
+j-108_c,"jaqwishi marka","pueblo sin gente, sin habitantes",,example
+j-109_a,"jaqu","arrojar",v,lemma
+j-109_b,"jaqu","lanzar",v,lemma
+j-109_c,"jaqu","botar",v,lemma
+j-109_d,"jaqu","tirar",v,lemma
+j-110,"jaqurpaya","arrojar con ira en cualquier dirección",v,lemma
+j-111_a,"jaqurpayata","arrojado(a)",adj,lemma
+j-111_b,"jaqurpayata","botado(a)",adj,lemma
+j-111_c,"jaqurpayata","lo arrojado",s,lemma
+j-111_d,"jaqurpayata","lo botado",s,lemma
+j-112_a,"jaquru","arrojar",v,lemma
+j-112_b,"jaquru","botar (a zanja, abismo o profundidad)",v,lemma
+j-112_c,"jaquruski","está arrojado(a), está tirado(a) (en zanja o hueco), está tomado(a) o borracho(a) (pero no mucho)",,example
+j-112_d,"jaqurmata","¡salud! (en brindis)",,example
+j-113_a,"jaqjaqara o jaqaqara","arrojar o tirar por aquí y por allá",v,lemma
+j-113_b,"jaqjaqara o jaqaqara","dejar las cosas tiradas por aquí y por allá",v,lemma
+j-113_c,"nawa jaqaqaraski","la leña está tirada por aquí y por allá",,example
+j-114_a,"jaqmuku","arrojar o botar en forma violenta",v,lemma
+j-114_b,"jaqmuku","arrojar de pasada",v,lemma
+j-115_a,"jaqnatsa","botar desde la parte alta hacia el suelo",v,lemma
+j-115_b,"jaqnatsa","botar",v,lemma
+j-116_a,"jaqshtra","salirse",v,lemma
+j-116_b,"jaqshtra","rebosar (líquidos, etc., sea por hervor o no)",v,lemma
+j-117_a,"jaqshu","botar de adentro hacia afuera",v,lemma
+j-117_b,"jaqshu","quitar",v,lemma
+j-117_c,"jaqshu","apartar",v,lemma
+j-117_d,"jaqshu","descartar",v,lemma
+j-117_e,"jaqshu","dejar de lado",v,lemma
+j-117_f,"jaqshu","quitar algo del camino",v,lemma
+j-117_g,"jaqshu","quitarse el vestido de luto (al cumplirse el año de duelo)",v,lemma
+j-118_a,"jaqt'a","tirar",v,lemma
+j-118_b,"jaqt'a","arrojar",v,lemma
+j-118_c,"jaqt'a","abandonar (hijo(a) o animal doméstico)",v,lemma
+j-118_d,"jaqt'a","botar (rechazando algo o devolviéndolo)",v,lemma
+j-119,"jarawa","cantar (canciones alusivas a la siembra)",v,lemma
+j-120_a,"jarawt'a","ponerse a cantar",v,lemma
+j-120_b,"jarawt'a","cantar (canciones alusivas a la siembra)",v,lemma
+j-121,"jari","lavar (manos, cabeza, cara, pies, el cuerpo, pero no ropa)",v,lemma
+j-122_a,"jarshu","lavar completamente",v,lemma
+j-122_b,"jarshu","lavar todo (manos, cabeza, cara, pies, el cuerpo, pero no ropa)",v,lemma
+j-123_a,"jaripi","costilla",s,lemma
+j-123_b,"jaripi tajtshu","sacar las costillas (en sentido recto y figurado)",,example
+j-124_a,"jark'a","impedir",v,lemma
+j-124_b,"jark'a","estorbar",v,lemma
+j-124_c,"jark'a","atajar",v,lemma
+j-124_d,"jark'a","detener",v,lemma
+j-125,"jark'i","tener de hambre (a animales)",v,lemma
+j-126_a,"jarpta","levantarse",v,lemma
+j-126_b,"jarpta","ponerse de pie (en Cachuy)",v,lemma
+j-127_a,"jarqa","entreverado(a)",adj,lemma
+j-127_b,"jarqa","compuesto(a) de diversos elementos",adj,lemma
+j-127_c,"jarqa","mixto(a)",adj,lemma
+j-127_d,"jarqa","heterogéneo(a)",adj,lemma
+j-128_a,"jarqpta","mezclar",v,lemma
+j-128_b,"jarqpta","entreverar",v,lemma
+j-129,"jarq'a","sacarse (ropa, zapato, media)",v,lemma
+j-130,"jarq'arpaya","sacarse la ropa apresuradamente y tirarla en cualquier parte",v,lemma
+j-131,"jarq'arq'ara","dejar la ropa tirada después de sacársela",v,lemma
+j-132,"jarq'shuyu","desvestir",v. t.,lemma
+j-133_a,"jarricha","sexualmente excitado(a) (gente o animal)",adj,lemma
+j-133_b,"jarricha","estar dispuesto(a) para el coito",v,lemma
+j-133_c,"jarricha","entrar en celo",v,lemma
+j-133_d,"jarricha","estar en celo",v,lemma
+j-134_a,"jarrisku","cimarrón(na)",adj,lemma
+j-134_b,"jarrisku","montaraz",adj,lemma
+j-135_a,"jarriskshu","volverse cimarrón(na)",v,lemma
+j-135_b,"jarriskshu","volverse montaraz",v,lemma
+j-136_a,"jaru","picante",adj,lemma
+j-136_b,"jaru","que hace picar o arder",adj,lemma
+j-136_c,"jaru","amargo(a)",adj,lemma
+j-136_d,"jaru","bilis",s,lemma
+j-136_e,"jaru","vesícula biliar",s,lemma
+j-136_f,"jaru","arder",v,lemma
+j-136_g,"jaru","picar (ají, etc.)",v,lemma
+j-137_a,"jarkha","arder",v,lemma
+j-137_b,"jarkha","picar (ají, etc., al momento de comer o beber)",v,lemma
+j-138,"jarqha","volver a picar o arder",v,lemma
+j-139_a,"jarwaqa","quedar",v,lemma
+j-139_b,"jarwaqa","quedarse",v,lemma
+j-139_c,"jarwaqa","sobrar",v,lemma
+j-140_a,"jarwaqiri","resto",s,lemma
+j-140_b,"jarwaqiri","sobra",s,lemma
+j-141_a,"jasa","aceptar",v,lemma
+j-141_b,"jasutma","acéptame",,example
+j-142_a,"jasaya","hacer aceptar",v,lemma
+j-142_b,"jasaya","importunar",v,lemma
+j-142_c,"jasaya","insistir",v,lemma
+j-143,"jaski","fácil",adj,lemma
+j-144,"jaskijaski","facilísimo(a)",adj,lemma
+j-145_a,"jaw(a)","sí",adv,lemma
+j-145_b,"jawilli","sí, pues",,example
+j-146_a,"jáwasha","haba(s)",s,lemma
+j-146_b,"jáwasha qara","cáscara de haba(s)",,example
+j-147_a,"jawch'i","morder",v,lemma
+j-147_b,"jawch'i","mascar",v,lemma
+j-147_c,"jawch'i","masticar",v,lemma
+j-147_d,"jawch'i","picar (insectos)",v,lemma
+j-148,"jawch'iri","mordedor(a)",s,lemma
+j-149_a,"jawch'ita","mordido(a)",adj,lemma
+j-149_b,"jawch'ita","mordedura",s,lemma
+j-149_c,"jawch'ita","mordida",s,lemma
+j-150,"jawch'ishi","morderse mutuamente",v,lemma
+j-151_a,"jawch'kha","arrancar de un mordisco porción o trozo",v,lemma
+j-151_b,"jawch'kha","morder sorpresivamente (perro)",v,lemma
+j-152,"jawch'khishi","morderse (uno(a) mismo(a) involuntariamente)",v,lemma
+j-153_a,"jawi","gotear",v,lemma
+j-153_b,"jawi","gota",s,lemma
+j-154,"jawiri","acumulación de agua de gotas",s,lemma
+j-155_a,"jawkipa","rebosar",v,lemma
+j-155_b,"jawkipa","desbordarse (río)",v,lemma
+j-156_a,"jawnatsa","rebosar",v,lemma
+j-156_b,"jawnatsa","derramarse",v,lemma
+j-157_a,"jawshu","sacar",v,lemma
+j-157_b,"jawshu","extraer (jugo, líquido)",v,lemma
+j-158_a,"jawt'aya","echar goteando",v,lemma
+j-158_b,"jawt'aya","hacer gotear",v,lemma
+j-158_c,"jawt'aya","echar o verter con chorro delgado",v,lemma
+j-159,"jawjaw(a)","guauguau ( del ladrido)",p. e.,lemma
+j-160,"jawla","jaula",s,lemma
+j-161_a,"jaya","lejos",adv,lemma
+j-161_b,"jaya","largo tiempo",adv,lemma
+j-161_c,"jaya","mucho rato",adv,lemma
+j-161_d,"jaya","lejano(a)",adj,lemma
+j-161_e,"jaya","remoto(a)",adj,lemma
+j-161_f,"jaya aruma","a medianoche, bien entrada la noche",,example
+j-161_g,"jaya inti","sol alejado (del cerro, entre nueve y once de la mañana)",,example
+j-161_h,"jaya qaaqa","cerro lejano",,example
+j-161_i,"jaya uru","ya avanzado el día, tarde en el día",,example
+j-161_j,"antsa jaya","muchísimos(as)",,example
+j-161_k,"upawshqa antsa jaya arumkaswa ikkajtha","con ella muchísimas noches ya había estado durmiendo yo",,example
+j-162_a,"jayasa","hace mucho tiempo",adv,lemma
+j-162_b,"jayasa","antaño",adv,lemma
+j-162_c,"jayasa","en tiempos antiguos",adv,lemma
+j-162_d,"jayasa","muchísimo tiempo atrás",adv,lemma
+j-162_e,"jayasa","de tiempo antiguo",adj,lemma
+j-162_f,"jayasa","de tiempo remoto",adj,lemma
+j-162_g,"jayasa","de antes",adj,lemma
+j-162_h,"jayasa","antiguo(a)",adj,lemma
+j-162_i,"jayasa áchaka","abuelo antiguo, antepasado remoto",,example
+j-162_j,"jayasa achakkunsa","nuestros abuelos de antes, nuestros antepasados remotos",,example
+j-162_k,"jayasa ápaka","abuela antigua, antepasada remota",,example
+j-162_l,"jayasa jaqi","gente antigua, primeros pobladores, primitivos pobladores",,example
+j-162_m,"jayasa jili","anciano de antes, anciano de tiempos antiguos",,example
+j-162_n,"jayasa wata","en años anteriores, en época(s) remota(s), en tiempos antiguos",,example
+j-163,"jayaskha","ya hace tiempo",adv,lemma
+j-164,"jaytraqa","un poco lejos",adv,lemma
+j-165_a,"jayshu","prolongarse",v,lemma
+j-165_b,"jayshu","alargarse (tiempo)",v,lemma
+j-166_a,"jayshuya","prolongar",v. t.,lemma
+j-166_b,"jayshuya","alargar (tiempo)",v. t.,lemma
+j-166_c,"jayshuya","postergar",v. t.,lemma
+j-166_d,"jayshuya","prorrogar",v. t.,lemma
+j-167,"jaya","ya pues (rogando)",p. e.,lemma
+j-168_a,"jaycha","pegar",v,lemma
+j-168_b,"jaycha","golpear",v,lemma
+j-169_a,"jaycharqaya","pegar",v,lemma
+j-169_b,"jaycharqaya","golpear (varios(as) a uno(a))",v,lemma
+j-170_a,"jaychishi","pelear",v,lemma
+j-170_b,"jaychishi","agarrarse a golpes",v,lemma
+j-170_c,"jaychishi","guerrear",v,lemma
+j-170_d,"jaychishi","pelea",s,lemma
+j-170_e,"jaychishi","lucha",s,lemma
+j-170_f,"jaychishi","guerra",s,lemma
+j-171,"jaychishpta","empezar a pelear",v,lemma
+j-172_a,"jaychshirqaya","pelear",v,lemma
+j-172_b,"jaychshirqaya","golpearse (mutuamente)",v,lemma
+j-173,"jaychkha","matar",v,lemma
+j-174_a,"jaychkhiri","asesino(a)",s,lemma
+j-174_b,"jaychkhiri","matante",s,lemma
+j-175,"jaychkhata","asesinado(a)",adj,lemma
+j-176_a,"jaychkhaya","hacer matar",v,lemma
+j-176_b,"jaychkhaya","mandar matar",v,lemma
+j-177,"jaychkhaykiri","el/la que hace matar o manda matar",s,lemma
+j-178,"jaychkhishirqaya","matarse todos(as) a golpes",v,lemma
+j-179_a,"jayllata","jugar",v,lemma
+j-179_b,"jayllata","juego",s,lemma
+j-179_c,"jayllata shishkha","jugar hasta cansarse",,example
+j-179_d,"jayllata wijichi","terminar de jugar",,example
+j-180,"jayllatqutru","juguetón(na)",adj,lemma
+j-181_a,"jayllatshu","desordenar",v,lemma
+j-181_b,"jayllatshu","malograr (trabajo, tejido, etc.)",v,lemma
+j-182_a,"jaynu","marido",s,lemma
+j-182_b,"jaynu","esposo",s,lemma
+j-183_a,"jaynuni o jaynini","casada",adj,lemma
+j-183_b,"jaynuni o jaynini","que tiene marido",adj,lemma
+j-184_a,"jaypichi","perder",v,lemma
+j-184_b,"jaypichi","extraviar",v,lemma
+j-185_a,"jaypchita","perdido(a)",adj,lemma
+j-185_b,"jaypchita","extraviado(a)",adj,lemma
+j-185_c,"jaypchita","lo perdido",s,lemma
+j-185_d,"jaypchita","lo extraviado",s,lemma
+j-186,"jaypchiya","hacer perder",v,lemma
+j-187_a,"jaypichshu","perder todo",v,lemma
+j-187_b,"jaypichshu","extraviar todo",v,lemma
+j-188,"jaypichqha","volver a perder o extraviar",v,lemma
+j-189,"jaypichqhaya","volver a hacer perder",v,lemma
+j-190,"jaypta","i. desaparecer",v,lemma
+j-191_a,"jayptiri o jayptkiri","el/la que desaparece",s,lemma
+j-191_b,"jayptiri o jayptkiri","desaparecido(a)",s,lemma
+j-192_a,"jayptata","lo desaparecido",s,lemma
+j-192_b,"jayptata","cosa desaparecida",s,lemma
+j-193,"lo desaparecido, cosa desaparecida","desaparecido(a)",adj,lemma
+j-194,"jayptaya","hacer desa-parecer",v,lemma
+j-195,"jayptqha","volver a desaparecer",v,lemma
+j-196,"jayptqhaya","volver a hacer desaparecer",v,lemma
+j-197,"jayptayqha","volver a hacer desaparecer (segunda vez)",v,lemma
+j-198,"jayptayqhaya","volver a hacer desaparecer (tercera, cuarta vez)",v,lemma
+j-199,"jayptshu","desaparecer todo",v. i.,lemma
+j-200_a,"jayra","baile",s,lemma
+j-200_b,"jayra","canto",s,lemma
+j-200_c,"jayra","canción",s,lemma
+j-200_d,"jayra","canto con baile",s,lemma
+j-200_e,"jayra yanha","pareja de baile",,example
+j-200_f,"jayra","bailar",v,lemma
+j-200_g,"jayra","bailar con canto",v,lemma
+j-200_h,"jayra","cantar",v,lemma
+j-200_i,"jayra","cantar para baile",v,lemma
+j-201_a,"jayriri o jayrkiri","bailante",s,lemma
+j-201_b,"jayriri o jayrkiri","bailarín(na)",s,lemma
+j-201_c,"jayra qallaya","empezar a bailar",,example
+j-202_a,"jayrachjayra","bailar sin parar",v,lemma
+j-202_b,"jayrachjayra","bailar sin descansar",v,lemma
+j-203,"jayrirmashi","compañero(a) de baile",s,lemma
+j-204,"jayrnaqa","bailar por aquí y por allá",v,lemma
+j-205_a,"jayrpaya","bailar cerca",v,lemma
+j-205_b,"jayrpaya","bailar cerca de",v,lemma
+j-205_c,"jayrpaya","cantar cerca",v,lemma
+j-205_d,"jayrpaya","cantar cerca de (por ej. cantar un muchacho a su enamorada)",v,lemma
+j-206_a,"jayrpta","bailar mucho",v,lemma
+j-206_b,"jayrpta","bailar hasta cansarse",v,lemma
+j-207_a,"jayrjayrara","bailar varias veces rápidamente",v,lemma
+j-207_b,"jayrjayrara","con una y otra pareja",v,lemma
+j-208_a,"jayrt'a","bailar",v,lemma
+j-208_b,"jayrt'a","bailar decentemente",v,lemma
+j-208_c,"jayrt'a","con alegría",v,lemma
+j-209,"jayt'a o jayts'a","dejar",v,lemma
+j-210,"jayt'aya","hacer dejar",v,lemma
+j-211,"jayt'ayqha","volver a hacer dejar (lo que se había dejado)",v,lemma
+j-212,"jayt'ayqhaya","volver a hacer dejar",v,lemma
+j-213,"jayt'nuqu","dejar (algo en un lugar)",v,lemma
+j-214_a,"jaa","sí (afirmación normal, no enfática)",adv,lemma
+j-214_b,"jaawa","sí",,example
+j-215,"jaa","¿qué? (cuando no se oye bien lo que dicen a uno(a))",p. e.,lemma
+j-216_a,"jaama","vacío(a)",adj,lemma
+j-216_b,"jaama","desocupado(a)",adj,lemma
+j-216_c,"jaama","sin contenido",adj,lemma
+j-216_d,"jaama","liviano(a)",adj,lemma
+j-216_e,"jaama","de poco peso",adj,lemma
+j-216_f,"jaama nunku","costal vacío",,example
+j-216_g,"jaama phakhu","olla vacía",,example
+j-216_h,"jaama uta","casa desocupada, vacía",,example
+j-216_i,"jaama qala","piedra liviana",,example
+j-217_a,"jaamshu","ponerse vacío(a)",v,lemma
+j-217_b,"jaamshu","quedar vacío(a)",v,lemma
+j-217_c,"jaamshu","quedar liviano(a)",v,lemma
+j-217_d,"jaamshu","sin peso",v,lemma
+j-218,"jibi","jebe",s,lemma
+j-219,"jityqi","ladrar",v,lemma
+j-220,"jityqi","descender en ladera apoyándose con ambas manos (dando la espalda a la ladera)",v,lemma
+j-221,"jityqshu","salir",v,lemma
+j-222_a,"jityquru","meterse",v,lemma
+j-222_b,"jityquru","ponerse (el sol)",v,lemma
+j-222_c,"jityquru","meterse velozmente a hueco o cueva (por ej., la culebra a un hueco)",v,lemma
+j-222_d,"jityquru","encogerse (ropa)",v,lemma
+j-223,"jityqurshu","meterse todos(as) rápidamente (a hueco, casa o cueva)",v,lemma
+j-224,"jifi","jefe",s,lemma
+j-225_a,"jija","acercar",v,lemma
+j-225_b,"jija","mover más hacia acá",v,lemma
+j-225_c,"jija","desplazarse",v,lemma
+j-226_a,"jijaya","hacer acercar",v,lemma
+j-226_b,"jijaya","mover el lindero (para ganar extensión de terreno)",v,lemma
+j-227,"jijkatqha","volver a acercarse (al lado de otro(a), no hacia acá)",v,lemma
+j-228,"jijkatarqaya","acercarse todos(as) al mismo tiempo",v,lemma
+j-229,"jijkataya","hacer acercar más para que haya más espacio (en terreno, asiento, etc.)",v,lemma
+j-230,"jíkushu","higo",s,lemma
+j-231,"jik'i","hipo",s,lemma
+j-232,"jik'shu","hipar",v,lemma
+j-233,"jik'qha","volver a hipar",v,lemma
+j-234,"jik'jik'ara","cortarse la rspiración (cuando echan agua súbitamente)",v,lemma
+j-235,"jik'jik'araya","hacer cortar la respiración (echando agua)",v,lemma
+j-236_a,"jila","crecer (plantas, pelo, uñas, barba)",v,lemma
+j-236_b,"jiliri pajshi","cuarto creciente",,example
+j-236_c,"jila","crecido(a)",adj,lemma
+j-236_d,"jila nuk'uta","pelo crecido, pelo largo",,example
+j-237_a,"jilaya","hacer crecer",v,lemma
+j-237_b,"jilaya","dejar crecer (uñas, pelo, barba, bigote)",v,lemma
+j-238,"jilpta","crecer demasiado (plantas, pelo, uñas, barba)",v,lemma
+j-239,"jilptaya","hacer crecer demasiado",v,lemma
+j-240,"jilshu","crecer",v,lemma
+j-241_a,"jilatyi","gracias",s,lemma
+j-241_b,"jilatyi saja","decir gracias, agradecer",,example
+j-241_c,"jilatyi yaka","dar las gracias",,example
+j-242_a,"jilapsa","dar gracias que",p. e.,lemma
+j-242_b,"jilapsa","deber dar gracias que",p. e.,lemma
+j-242_c,"jilapsa atyimkinhna","da gracias que te informo (en este giro idiomático el verbo va con -na (6))",,example
+j-243_a,"jilapsjamara","como quien dice debe[s] dar gracias (expresa duda de que la persona termine lo que está haciendo)",p. e.,lemma
+j-243_b,"jilapsjamar tharki","ara como [quien dice] deben dar gracias, ara como si supiera o pudiera arar",,example
+j-244,"jilasu","fleco (de manta)",s,lemma
+j-245,"jili","anciano respetable (que no es de la familia)",s,lemma
+j-246_a,"jinchu","oreja",s,lemma
+j-246_b,"jinchu anqara","orejón(na)",,example
+j-246_c,"jinchu ch'unli","de orejas pequeñas, desatento(a), distraído(a)",,example
+j-246_d,"jinchu khilatra","oreja(s) horadada(s) (para los aretes)",,example
+j-247_a,"jintili","""gentil""",s,lemma
+j-247_b,"jintili","primitivo poblador (preincaico) de la zona",s,lemma
+j-247_c,"jintili achaka","abuelo preincaico, antepasado preincaico",,example
+j-248,"jinhara","moco",s,lemma
+j-249_a,"jipi","cortar (con tijera u hoz)",v,lemma
+j-249_b,"jipi","segar",v,lemma
+j-250_a,"jipshu","esquilar",v,lemma
+j-250_b,"jipshu","trasquilar",v,lemma
+j-251_a,"jipshuta","cortado(a)",adj,lemma
+j-251_b,"jipshuta","esquilado(a)",adj,lemma
+j-251_c,"jipshuta","trasquilado(a)",adj,lemma
+j-251_d,"jipshuta nuk'uta","cabello cortado",,example
+j-252_a,"jira","vamos",p. e.,lemma
+j-252_b,"jira","vámonos",p. e.,lemma
+j-252_c,"jira jaylltiri","vamos a jugar",,example
+j-252_d,"jirkasa","vamos ya",,example
+j-252_e,"jirilli","vamos, pues",,example
+j-253,"jirp'i","parte delantera de la falda",s,lemma
+j-254,"jirp'qhasa","tener o llevar algo en la falda o delantal",v,lemma
+j-255,"jiryunda","hija (en tono familiar)",s,lemma
+j-256,"jisha","¡so!",intj,lemma
+j-257_a,"jiwa","muerte",s,lemma
+j-257_b,"jiwa","morir",v,lemma
+j-257_c,"jiwa","fallecer",v,lemma
+j-257_d,"jiwa","apagarse (vela, fogón, radio, tv, etc.)",v,lemma
+j-258_a,"jiwiri","el/la que muere",s,lemma
+j-258_b,"jiwiri","muerto(a)",s,lemma
+j-258_c,"jiwiri","difunto(a)",s,lemma
+j-258_d,"jiwir jaqi","mortal (persona en su condición de ser que muere)",,example
+j-259_a,"jiwata","muerto(a)",adj. y s.,lemma
+j-259_b,"jiwata","cadáver",adj. y s.,lemma
+j-259_c,"jiwa jaka thajki","lo buscan vivo o muerto",,example
+j-260_a,"jiwaya","hacer morir",v,lemma
+j-260_b,"jiwaya","matar",v,lemma
+j-260_c,"jiwaya","apagar (vela, fogón, radio, tv, etc.)",v,lemma
+j-261_a,"jiwyiri o jiwaykiri","el/la que mata",s,lemma
+j-261_b,"jiwyiri o jiwaykiri","matante",s,lemma
+j-261_c,"jiwyiri o jiwaykiri","asesino(a)",s,lemma
+j-262_a,"jiwmuku","desmayarse",v,lemma
+j-262_b,"jiwmuku","perder el conocimiento (un momento)",v,lemma
+j-263,"jiwnuqu","morir (toda una familia, un pueblo, muchos animales o personas)",v,lemma
+j-264_a,"jiwnuquya o jiwnuquyu","hacer morir",v,lemma
+j-264_b,"jiwnuquya o jiwnuquyu","matar",v,lemma
+j-265_a,"jiwnuquyiri o jiwnuquykiri","genocida",s,lemma
+j-265_b,"jiwnuquyiri o jiwnuquykiri","matante de mucha gente",s,lemma
+j-266_a,"jiwqha","volver a morir",v,lemma
+j-266_b,"jiwqha","volver a apagarse",v,lemma
+j-267,"jiwayqha","volver a apagar (vela, fogón, radio, tv, etc.)",v,lemma
+j-268,"jiwshu","morir completamente (una persona o más). (en Cachuy.)",v,lemma
+j-269_a,"jiwshuya","matar completamente",v,lemma
+j-269_b,"jiwshuya","matar a todos(as) (en Cachuy)",v,lemma
+j-270,"jiwt'a","desmayarse",v,lemma
+j-271_a,"jiwk'a o jiwk'i","tostadora",s,lemma
+j-271_b,"jiwk'a o jiwk'i","olla para tostar",s,lemma
+j-272_a,"jiwsa","nosotros(as) (incluye al oyente)",pron,lemma
+j-272_b,"jiwsacha","solamente nosotros(as)",,example
+j-273_a,"jiwskuna","nosotros(as)",pron,lemma
+j-273_b,"jiwskuna","todos(as) nosotros(as)",pron,lemma
+j-274_a,"jucha","culpa",s,lemma
+j-274_b,"jucha","falta",s,lemma
+j-274_c,"jucha","pecado",s,lemma
+j-275_a,"juchantsa","pecar",v,lemma
+j-275_b,"juchantsa","incurrir en falta o culpa",v,lemma
+j-276_a,"juchani","culpable",adj. y s.,lemma
+j-276_b,"juchani","pecador(a)",adj. y s.,lemma
+j-277_a,"juchaniwt'a","cometer falta o culpa",v,lemma
+j-277_b,"juchaniwt'a","incurrir en falta o culpa",v,lemma
+j-277_c,"juchaniwt'a","pecar",v,lemma
+j-278_a,"juchqa","ratón",s,lemma
+j-278_b,"juchqa","persona que se casa o convive con pariente(a) cercano(a)",s,lemma
+j-279,"juchqshu","casarse o convivir con pariente(a) cercano(a)",v,lemma
+j-280_a,"juchqa","musculatura del muslo",s,lemma
+j-280_b,"juchqa","masa muscular del muslo",s,lemma
+j-281,"juchqapiri","orzuelo",s,lemma
+j-282_a,"juku","respirar",v,lemma
+j-282_b,"juku","aliento",s,lemma
+j-282_c,"juku","respiración",s,lemma
+j-283,"jukshuyu","hacer respirar al que está asfixiándose",v,lemma
+j-284_a,"-jukha","tanto(a)... cuanto(a)",suf,lemma
+j-284_b,"-jukha","tanto... como (en comparaciones correlativas)",suf,lemma
+j-284_c,"najukha papa apkta juma","tú traes tanta papa como yo",,example
+j-284_d,"akiwtha qalukhama kukirja","hallé tantas piedras como palomas. (nótese en ""qalukhama"" la pérdida de /j/.)",,example
+j-285,"júliyu","julio",s,lemma
+j-286_a,"juma","tú",pron,lemma
+j-286_b,"jumacha","sólo tú, tú no más",,example
+j-286_c,"jumapsa","tú también",,example
+j-286_d,"jumaskha","y tú, acaso tú, ahora te toca",,example
+j-286_e,"jumawshqawktha","estoy contigo (apoyando una opinión)",,example
+j-287,"jumkuna","ustedes",pron,lemma
+j-288,"juma","fumar",v,lemma
+j-289,"jumiga","fumigar",v,lemma
+j-290_a,"jumq'u","retener agua en la boca",v,lemma
+j-290_b,"jumq'u","hacer gárgaras",v,lemma
+j-290_c,"jumq'u","hacer buches",v,lemma
+j-291_a,"jumq'shu","enjuagarse la boca",v,lemma
+j-291_b,"jumq'shu","lavarse los dientes",v,lemma
+j-291_c,"jumq'shu","hacer gárgaras",v,lemma
+j-292,"jumq'urpaya","arrojar el agua retenida en la boca",v,lemma
+j-293,"jumq'qhasa","retener el agua un momento en la boca y arrojarla",v,lemma
+j-294,"junch'i","oca (variedad de tubérculo andino comestible)",s,lemma
+j-295_a,"juntr'u","caliente",adj,lemma
+j-295_b,"juntr'u","caluroso(a)",adj,lemma
+j-295_c,"juntr'u","calor",s,lemma
+j-295_d,"juntr'u","hacer calor",v,lemma
+j-295_e,"juntr'u","estar caliente",v,lemma
+j-295_f,"juntr'u nara","curva de ladera quemada (es un topónimo)",,example
+j-295_g,"juntr'u patsa o juntr'u timpu","temporada de calor, verano",,example
+j-295_h,"juntr'u uma","agua caliente, infusión",,example
+j-295_i,"juntr'u uru","día caluroso",,example
+j-295_j,"juntr'u usu","fiebre",,example
+j-296,"juntr'pta","empezar a hacer más calor",v,lemma
+j-297_a,"juntr'uya","hacer quemar",v,lemma
+j-297_b,"juntr'uya","hacer incendiar",v,lemma
+j-298_a,"juntr'uyjuntr'u","muy caliente",adj,lemma
+j-298_b,"juntr'uyjuntr'u","muy caluroso(a)",adj,lemma
+j-299,"juntr'shu","quemar todo",v,lemma
+j-300_a,"juntr'shuta","quemado(a)",adj,lemma
+j-300_b,"juntr'shuta","lo quemado",s,lemma
+j-301_a,"juntr'shuya","hacer quemar todo",v,lemma
+j-301_b,"juntr'shuya","hacer incendiar todo",v,lemma
+j-302_a,"juni","escarbar",v,lemma
+j-302_b,"juni","cosechar (tubérculos)",v,lemma
+j-303,"junshu","sacar escarbando (tubérculos, raíces, etc.)",v,lemma
+j-304_a,"junjunara","escarbar",v,lemma
+j-304_b,"junjunara","cosechar (tubérculos) por aquí y por allá",v,lemma
+j-305,"júniyu","junio",s,lemma
+j-306,"junk'a","sombra",s,lemma
+j-307_a,"junk'antsa o junk'atsa","dar sombra",v,lemma
+j-307_b,"junk'antsa o junk'atsa","hacer sombra",v,lemma
+j-307_c,"inti junk'antsiri","parasol, sombrilla",,example
+j-308_a,"junk'paya","hacer sombra",v,lemma
+j-308_b,"junk'paya","proyectar sombra",v,lemma
+j-308_c,"junk'paya","sombrear",v,lemma
+j-308_d,"junk'paya","cortejar",v,lemma
+j-308_e,"junk'paya","enamorar",v,lemma
+j-309_a,"junk't'aya","hacer sombra",v,lemma
+j-309_b,"junk't'aya","proyectar sombra",v,lemma
+j-310_a,"jupa","él",pron,lemma
+j-310_b,"jupa","ella (en Cachuy)",pron,lemma
+j-311_a,"jupalla","menudo(a)",adj,lemma
+j-311_b,"jupalla","inmaduro(a) (tubérculo)",adj,lemma
+j-312,"júpasha","uva(s)",s,lemma
+j-313_a,"jupuqu","espuma",s,lemma
+j-313_b,"jupuqu ajtrhi","botar espuma por la boca",,example
+j-313_c,"jupuqu ajtrhshu","botar espuma",,example
+j-314_a,"jupuqaya","burbujear",v,lemma
+j-314_b,"jupuqaya","formarse espuma o burbujas",v,lemma
+j-315_a,"juqu","verter",v,lemma
+j-315_b,"juqu","echar (líquido)",v,lemma
+j-316,"juqkipa","vaciar (líquido de un recipiente)",v,lemma
+j-317_a,"juqthapa","echar agua",v,lemma
+j-317_b,"juqthapa","echar agua de socorro",v,lemma
+j-318_a,"jura","maíz germinado",s,lemma
+j-318_b,"jura","sirve para hacer chicha",s,lemma
+j-319,"jurku","ahorcar",v,lemma
+j-320,"jurshu","abortar",v,lemma
+j-321,"jusa","hoz",s,lemma
+j-322,"jusi","caer (tierra o granos menudos)",v,lemma
+j-323_a,"jusaya","(granos)",v,lemma
+j-323_b,"jusaya","dejar caer (granos)",v,lemma
+j-324_a,"jusiri","granos que quedan en el suelo luego de desgranar",s,lemma
+j-324_b,"jusiri","de los cuales se recogen los que sirven",s,lemma
+j-325_a,"júsishi","colaboración en trabajo o ayuda material que se retribuye de igual manera",s,lemma
+j-325_b,"júsishi","colaborar en el trabajo o dar ayuda material",v,lemma
+j-325_c,"júsishi","lo cual se retribuye de modo semejante",v,lemma
+j-326_a,"jusíshiri","colaborador(a) en trabajo o ayuda material",s,lemma
+j-326_b,"jusíshiri","que se retribuye de igual manera",s,lemma
+j-327_a,"juspta","levantarse todos(as) (para aclarar o protestar)",v,lemma
+j-327_b,"juspta","moverse de un lado a otro (abejas u hormigas molestadas)",v,lemma
+j-328_a,"justisha","justicia",s,lemma
+j-328_b,"justisha","la justicia",s,lemma
+j-328_c,"justisha atyama","informar a la justicia, denunciar ante la justicia",,example
+j-328_d,"justisha atymiri mawata","había ido a denunciar ante la justicia",,example
+j-329_a,"jushta","reprochar",v,lemma
+j-329_b,"narqu tuntaptha jushtkutu","por la rotura de la acequia me reprocha",,example
+j-330_a,"jutqu","aspirar",v,lemma
+j-330_b,"jutqu","inhalar",v,lemma
+j-331,"jutquru","aspirar profundamente",v,lemma
+j-332,"juybisi","jueves",s,lemma
+k-001_a,"-k","indica tiempo presente",suf,lemma
+k-001_b,"imktha","siembro",,example
+k-001_c,"arkta","hablas, llamas",,example
+k-001_d,"jajptki","vuela",,example
+k-001_e,"yuyktna","amamos",,example
+k-002_a,"estar a) akanki","está aquí",,example
+k-002_b,"akanktha","estoy acá",,example
+k-002_c,"matyki","no está",,example
+k-002_d,"-ka","b) se une a -wa- (3) para expresar la idea de ""estar"" con un adjetivo",suf,lemma
+k-002_e,"-ka","compárese",suf,lemma
+k-002_f,"amruwa","es bueno(a)",,example
+k-002_g,"amruwki","está bueno(a)",,example
+k-002_h,"yatrhiwna","era duro(a)",,example
+k-002_i,"yatrhiwkna","estaba duro(a)",,example
+k-003_a,"-ka","indica acción que se está realizando",suf,lemma
+k-003_b,"-ka","que no ha concluido",suf,lemma
+k-003_c,"-ka","es la noción que en las gramáticas se llama imper-fecto. la vocal de este morfema puede cambiar a /i/ o desapa-recer",suf,lemma
+k-003_d,"tharktha","estoy arando",,example
+k-003_e,"tharkajtha","[yo] estaba arando, había estado arando",,example
+k-003_f,"tharkajtna","habíamos estado arando",,example
+k-003_g,"tharkata","[él/ella] había estado arando",,example
+k-003_h,"thárkushu","estando arando (se diferencia de thárshushsu = habiendo arado)",,example
+k-003_i,"tharkipatya","arando",,example
+k-003_j,"tharkiri","el/la que está arando (se diferencia de thariri = el/la que ara)",,example
+k-004,"kaballu","caballo",s,lemma
+k-005,"kaballiriya","caballería",s,lemma
+k-006_a,"kabra","cabra",s,lemma
+k-006_b,"kabra","chivo",s,lemma
+k-007,"kachina","cachina (licor de uva fresca fermentada)",s,lemma
