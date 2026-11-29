@@ -8,7 +8,7 @@ Special thanks to linguist **Neli Belleza Castro** for her valuable contribution
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.12+
 
 ### Virtual environment
 

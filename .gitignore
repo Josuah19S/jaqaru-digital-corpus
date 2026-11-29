@@ -1,3 +1,5 @@
+# environment
 env/
-prompts/
+
+# agents
 .claude/

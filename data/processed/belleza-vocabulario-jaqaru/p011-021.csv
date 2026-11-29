@@ -1,0 +1,917 @@
+id,jqr_raw,esp_raw,pos,entry_type
+a-001,"achachawa","¡ay! (por dolor o quemadura)",intj,lemma
+a-002_a,"achaka","viejo",s,lemma
+a-002_b,"achaka","anciano",s,lemma
+a-002_c,"achaka","viejo(a) (cosas)",adj,lemma
+a-002_d,"achaka","anciano",adj,lemma
+a-002_e,"achaka","viejo (hombre y animales machos)",adj,lemma
+a-002_f,"achaka tati","abuelo, abuelito",,example
+a-002_g,"achaka uta","casa vieja",,example
+a-003,"achakshu","envejecer (varón o animal macho)",v,lemma
+a-004_a,"achakshuta","envejecido",adj,lemma
+a-004_b,"achakshuta","viejo",adj,lemma
+a-004_c,"achakshuta","decrépito",adj,lemma
+a-005_a,"achaqa","alborotar",v,lemma
+a-005_b,"achaqa","hacer bulla",v,lemma
+a-006,"achira","planta de fruto comestible parecido al camote",s,lemma
+a-007_a,"achqaña","yerba de florecitas blancas y rojas",s,lemma
+a-007_b,"achqaña","la come el ganado",s,lemma
+a-008_a,"achqaya","robar licor",v,lemma
+a-008_b,"achqaya","sustraer y retener licor",v,lemma
+a-008_c,"achqaya","llevarse muchacha (en fiesta de la herranza)",v,lemma
+a-009,"achuma","sanpedro (variedad de cactus)",s,lemma
+a-010,"ach'i","llevar o traer granos (en la mano o plato)",v,lemma
+a-011,"ach'kata","arrojar granos o tierra",v,lemma
+a-012,"ach'kha","dar granos como regalo o retribución",v,lemma
+a-013_a,"ach'pta","coger granos con la mano",v,lemma
+a-013_b,"ach'pta","recoger granos del suelo",v,lemma
+a-014,"ach'qi","tostar (granos)",v,lemma
+a-015,"ach'qpta","tostar granos en cantidad",v,lemma
+a-016,"ach'qt'a","terminar de tostar",v,lemma
+a-017,"ach'thapa","rendir homenaje a la vaca",v,lemma
+a-018_a,"atsthapa","cerrar la boca",v,lemma
+a-018_b,"atsthapa","poner sobre algo una cosa pesada",v,lemma
+a-018_c,"atsthapa","prensar",v,lemma
+a-019_a,"atswaqa","dar un mordisco",v,lemma
+a-019_b,"atswaqa","dar un mordisquito (probando alimento)",v,lemma
+a-019_c,"atswaqa","""morder"" (la puerta al vestido, etc.)",v,lemma
+a-020,"atsha","pulmón",s,lemma
+a-021_a,"ats'a","grupo (personas o animales)",s,lemma
+a-021_b,"ats'a","bandada",s,lemma
+a-021_c,"ats'a","manada",s,lemma
+a-021_d,"paj ats'a liwunha","dos manadas de pumas",,example
+a-022_a,"ats'iki","frío(a)",adj,lemma
+a-022_b,"ats'iki usu","gripe",,example
+a-022_c,"ats'iki","ser frío(a)",v,lemma
+a-022_d,"ats'iki","sentir frío",v,lemma
+a-022_e,"ats'iki","hacer frío",v,lemma
+a-022_f,"ats'ikktamtyi","¿te hace frío?",,example
+a-023,"ats'ikshu","enfriarse",v,lemma
+a-024_a,"ats'ikshuta","enfriado(a)",adj,lemma
+a-024_b,"ats'ikshuta","frío(a)",adj,lemma
+a-025_a,"ats'u","legaña",s,lemma
+a-025_b,"ats'u","comida para chanchos (maíz molido que se cuece con restos de comida)",s,lemma
+a-026_a,"aats'a","atorar",v,lemma
+a-026_b,"aats'a","atascar",v,lemma
+a-026_c,"aats'a","pegar",v,lemma
+a-026_d,"aats'a","adherir",v,lemma
+a-027_a,"aats'ishi","atorarse",v,lemma
+a-027_b,"aats'ishi","atascarse",v,lemma
+a-027_c,"aats'ishi","pegarse",v,lemma
+a-027_d,"aats'ishi","adherirse",v,lemma
+a-028_a,"atyama o atyima","avisar",v,lemma
+a-028_b,"atyama o atyima","informar",v,lemma
+a-028_c,"atyama o atyima","contar",v,lemma
+a-028_d,"atyama o atyima","narrar",v,lemma
+a-028_e,"atyama o atyima","informe",s,lemma
+a-028_f,"atyama o atyima","aviso",s,lemma
+a-028_g,"atyama o atyima","narración",s,lemma
+a-028_h,"atyama o atyima","cuento",s,lemma
+a-028_i,"atyama o atyima","relato",s,lemma
+a-029_a,"atymiri o atyimkiri","informante",s,lemma
+a-029_b,"atymiri o atyimkiri","narrador(a)",s,lemma
+a-030_a,"atyimshu","informar todo",v,lemma
+a-030_b,"atyimshu","narrar todo",v,lemma
+a-031_a,"atyimshkiri","el /la/ que avisa todo",s,lemma
+a-031_b,"atyimshkiri","delator(a)",s,lemma
+a-032_a,"atyara","trapo",s,lemma
+a-032_b,"atyara","rotoso(a)",adj,lemma
+a-032_c,"atyara","andrajoso(a)",adj,lemma
+a-032_d,"atyara","viejo(a) (cosas)",adj,lemma
+a-032_e,"atyara","destartalado(a)",adj,lemma
+a-032_f,"atyara","en ruinas",adj,lemma
+a-032_g,"atyara uta","casa vieja, en ruinas",,example
+a-033_a,"atyarshuta","rotoso(a)",adj,lemma
+a-033_b,"atyarshuta","andrajoso(a)",adj,lemma
+a-033_c,"atyarshuta","con roturas o desgarros (ropas u otras cosas)",adj,lemma
+a-034,"atyuqshu","caihua",s,lemma
+a-035,"atyurunqu","planta rastrera con hojas en forma de corazón. sirve de alimento para las cabras",s,lemma
+a-036_a,"aty'i","escarbar",v,lemma
+a-036_b,"aty'i","cavar (con herramienta)",v,lemma
+a-037_a,"aty'kata","echar o arrojar tierra suavemente",v,lemma
+a-037_b,"aty'kata","dar lampada (no lampazo)",v,lemma
+a-038_a,"aty'waqa","dar primera lampada",v,lemma
+a-038_b,"aty'waqa","comenzar a trabajar con pala o lampa",v,lemma
+a-039_a,"atrama","ternerita",s,lemma
+a-039_b,"atrama","becerrito (hasta aprox. seis meses de edad)",s,lemma
+a-040,"atrki","juntar leña",v,lemma
+a-041,"atrkpta","juntar mucha leña",v,lemma
+a-042,"atrkshu","acabar de juntar la leña de un lugar",v,lemma
+a-043_a,"atrma","comer pasto pequeño como arrancando con los dientes",v,lemma
+a-043_b,"atrma","arrancar (vaca, cabra, burro, etc.) tallo(s) de maíz",v,lemma
+a-043_c,"atrma","hojas",v,lemma
+a-044_a,"atrhi","mucho(s)",adj,lemma
+a-044_b,"atrhi","mucha(s)",adj,lemma
+a-044_c,"atrhi","cargado (río)",adj,lemma
+a-044_d,"atrhi","mucho",adv,lemma
+a-044_e,"atrhi","demasiado",adv,lemma
+a-044_f,"atrhi","más",adv,lemma
+a-044_g,"atrhi warmini","polígamo",,example
+a-044_h,"atrhi jayrawi","muchos bailaron (aquí atrhi es sujeto y funciona como sustantivo)",,example
+a-044_i,"ukaqa atrhi illt'atawa","ese es el más conocido",,example
+a-045_a,"atrhtraqa","aumentar un poco",v. i.,lemma
+a-045_b,"atrhtraqa","aumentar un poco más",v. i.,lemma
+a-045_c,"atrhtraqa","apreciable (sin ser mucho)",adj,lemma
+a-045_d,"atrhtraqa","más o menos abundante",adj,lemma
+a-045_e,"atrhtraqa","""regularcito(a)""",adj,lemma
+a-045_f,"atrhtraqa","apreciablemente (sin ser mucho)",adv,lemma
+a-045_g,"atrhtraqa","con más o menos abundancia",adv,lemma
+a-046_a,"atrhshu","aumentar",v. i.,lemma
+a-046_b,"atrhshu","aumentar",v. t.,lemma
+a-046_c,"atrhshu","añadir",v. t.,lemma
+a-047_a,"atr'trhatrha","hacer hoyos",v,lemma
+a-047_b,"atr'trhatrha","desenterrar",v,lemma
+a-048,"atr'uru","escarbar",v,lemma
+a-049,"atr'i","rascar",v,lemma
+a-050,"atr'ishi","rascarse",v,lemma
+a-051,"atr'pta","rascar en todo el cuerpo",v,lemma
+a-052,"atr'ptishi","rascarse en todo el cuerpo",v,lemma
+a-053,"agustu","agosto",s,lemma
+a-054,"aja o aj","aj (expresa asco)",intj,lemma
+a-055_a,"ajts'a","grande",adj,lemma
+a-055_b,"ajts'a","alto(a)",adj,lemma
+a-055_c,"ajts'a","mayor",adj,lemma
+a-055_d,"ajts'a quntspha","su hermano mayor",,example
+a-056_a,"ajts'awt'a","agrandarse",v,lemma
+a-056_b,"ajts'awt'a","ancharse",v,lemma
+a-057,"ajts'shuta","grandazo(a)",adj,lemma
+a-058_a,"ajts'shuya","agrandar",v,lemma
+a-058_b,"ajts'shuya","alargar",v,lemma
+a-059_a,"ajtrhi","botar lo que se tiene en la boca",v,lemma
+a-059_b,"ajtrhi","botar por la boca (no es vómito)",v,lemma
+a-060_a,"ajtrhu","restos de comida que se tiene en la boca",s,lemma
+a-060_b,"ajtrhu","esos restos",s,lemma
+a-060_c,"ajtrhu","ya arrojados",s,lemma
+a-061,"ajtrhshu","arrojar lo que se tiene en la boca (no es vómito)",v,lemma
+a-062,"ajtrhshqha","volver a arrojar lo que se tiene en la boca",v,lemma
+a-063,"ajtrhqhasa","(re)tener restos de comida en la boca",v,lemma
+a-064_a,"ajru","vomitar",v,lemma
+a-064_b,"ajru","vómito",s,lemma
+a-065,"ajrshu","vomitar",v,lemma
+a-066_a,"ajru","escoger",v,lemma
+a-066_b,"ajru","seleccionar",v,lemma
+a-067_a,"ajrshu","separar",v,lemma
+a-067_b,"ajrshu","seleccionar",v,lemma
+a-067_c,"ajrshu","escoger",v,lemma
+a-068_a,"ajskiri","en dirección de",p. e.,lemma
+a-068_b,"utnha khuwa qaaqa ajskirinkiwa","mi casa está en dirección de ese cerro",,example
+a-069,"ájusu","ajo(s)",s,lemma
+a-070_a,"aka","este(a)",pron,lemma
+a-070_b,"aka","esto",pron,lemma
+a-070_c,"akha","este(a), esto, a este(a)",,example
+a-071,"akkuna","estos(as) (en este caso funciona como sustantivo)",pron,lemma
+a-072_a,"akacha","aquí cerca",adv,lemma
+a-072_b,"akacha","acá cerca",adv,lemma
+a-072_c,"akacha","esto no más",adv,lemma
+a-072_d,"akacha","aquí está (al entregar algo)",adv,lemma
+a-073_a,"akchatha","de aquí no más",adv,lemma
+a-073_b,"akchatha","de acá no más",adv,lemma
+a-074_a,"akapha","por aquí",adv,lemma
+a-074_b,"akapha","por acá",adv,lemma
+a-074_c,"akapha jalruwi","por acá entró",,example
+a-075_a,"akasupha","por este lado",adv,lemma
+a-075_b,"akasupha","por este rincón",adv,lemma
+a-076_a,"akatha","de acá",adv,lemma
+a-076_b,"akatha","de aquí",adv,lemma
+a-076_c,"akatha jaqi","gente de acá, nativo del lugar",,example
+a-076_d,"akatha pushi urutha","de aquí a cuatro días",,example
+a-077_a,"aktraqa","cerca",adv,lemma
+a-077_b,"aktraqa","acá cerca",adv,lemma
+a-077_c,"aktraqa","acercarse (hacia acá)",v,lemma
+a-078_a,"aktraqatha","de cerca",adv,lemma
+a-078_b,"aktraqatha illa","mirar de cerca",,example
+a-079,"aktraqaya","acercar (hacia acá)",v. t.,lemma
+a-080_a,"aktraqt'a o aktraqts'a","acercarse un poco más",v,lemma
+a-080_b,"aktraqt'a o aktraqts'a","un poquito más",v,lemma
+a-081_a,"akna","aquí",adv,lemma
+a-081_b,"akna","acá",adv,lemma
+a-082,"akyaqa","por acá a la vuelta",adv,lemma
+a-083_a,"aka","toma",p. e.,lemma
+a-083_b,"aka","ten (al momento de entregar algo)",p. e.,lemma
+a-084_a,"aki","encontrar",v,lemma
+a-084_b,"aki","hallar",v,lemma
+a-084_c,"aki","contraer (enfermedad)",v,lemma
+a-084_d,"aki","conocer (a alguien por primera vez)",v,lemma
+a-084_e,"usu aki","contraer enfermedad",,example
+a-085_a,"akita o akta","encontrado(a)",adj,lemma
+a-085_b,"akita o akta","hallado(a)",adj,lemma
+a-086,"akqha","recuperar",v,lemma
+a-087_a,"akisha","ahora",adv,lemma
+a-087_b,"akisha","hoy",adv,lemma
+a-087_c,"akish urutha","desde hoy día",,example
+a-088_a,"akishkama o akishkamaya","hasta ahora",adv,lemma
+a-088_b,"akishkama o akishkamaya","hasta hoy",adv,lemma
+a-089_a,"akishkha","ahora mismo",adv,lemma
+a-089_b,"akishkha","hoy mismo",adv,lemma
+a-090_a,"akishtaki","para ahora",adv,lemma
+a-090_b,"akishtaki","para hoy",adv,lemma
+a-091_a,"akishatha","desde ahora",adv,lemma
+a-091_b,"akishatha","desde hoy",adv,lemma
+a-091_c,"akishatha ariyaru","de ahora en adelante",,example
+a-092,"akishuru","hoy todo el día",adv,lemma
+a-093,"akishurkha","hoy día mismo",adv,lemma
+a-094_a,"akishurutaki","para hoy día",adv,lemma
+a-094_b,"akishurutaki","para ahora",adv,lemma
+a-095_a,"aku","harina (de granos secos)",s,lemma
+a-095_b,"aku","machca",s,lemma
+a-095_c,"aku","comer harina",v,lemma
+a-095_d,"aku","comer machca",v,lemma
+a-095_e,"ak ch'iki","moler granos (para hacer harina o machca)",,example
+a-096_a,"akshu","comer toda la harina o machca",v,lemma
+a-096_b,"akshu","terminar de comer la harina o machca",v,lemma
+a-097,"akuru","comer una cucharada de harina o machca",v,lemma
+a-098_a,"akhama","así",adv,lemma
+a-098_b,"akhama","de esta manera",adv,lemma
+a-099_a,"akhmacha","así no más",adv,lemma
+a-099_b,"akhmachawa","así no más (contestando al saludo ""amruchatyi"")",,example
+a-100_a,"akhmatsa","hacer así",v,lemma
+a-100_b,"akhmatsma","hazlo así",,example
+a-101_a,"akhukha","tanto",adv,lemma
+a-101_b,"akhukha","tanto así (al responder)",adv,lemma
+a-101_c,"akhukha","tanto(a)",adj,lemma
+a-101_d,"akhukha","tantos(as)",adj,lemma
+a-102_a,"akhukhacha","así de poco",adv,lemma
+a-102_b,"akhukhacha","esto no más",adv,lemma
+a-103_a,"akhukhtraqa","más o menos así",adv,lemma
+a-103_b,"akhukhtraqa","más o menos así de poco",adv,lemma
+a-104_a,"akhuwa","aquí no más",adv,lemma
+a-104_b,"akhuwa","aquí cerca",adv,lemma
+a-105,"ak'kha","volver a golpear (de casualidad) parte dañada o adolorida del cuerpo",v,lemma
+a-106,"ala","comprar",v,lemma
+a-107,"alata","comprado(a)",adj,lemma
+a-108,"aliri o alkiri","comprador(a)",s,lemma
+a-109,"alishi","vender",v,lemma
+a-110,"alishiri","vendedor(a)",s,lemma
+a-111,"alishqha","revender",v,lemma
+a-112,"alishqhiri","revendedor(a)",s,lemma
+a-113,"alpta","comprar (de todo y en cantidad)",v,lemma
+a-114,"alqha","volver a comprar",v,lemma
+a-115,"alayqha","hacer volver a comprar (por ej., para que restituyan algo)",v,lemma
+a-116_a,"alshinushu","lo que es para vender",s,lemma
+a-116_b,"alshinushu","lo que se puede vender",s,lemma
+a-117,"alala","¡qué frío!",intj,lemma
+a-118,"alalaw(a)","¡qué frío! (expresa algo más de intensidad que alala)",intj,lemma
+a-119,"álamu","álamo",s,lemma
+a-120_a,"alfa","alfalfa",s,lemma
+a-120_b,"yapu alfa asu","chacra de raíz de alfalfa",,example
+a-121,"ali","tallo (de tubérculos u otras plantas, no de árboles)",s,lemma
+a-122,"aligri","alegre",adj,lemma
+a-123,"alkaldi","alcalde",s,lemma
+a-124,"almásiku","almácigo",s,lemma
+a-125,"alsa","porción de fiambre",s,lemma
+a-126_a,"altawa","apuntalar",v,lemma
+a-126_b,"altawa","poner algo para sostener",v,lemma
+a-127_a,"altu","las alturas",s,lemma
+a-127_b,"altu","región alta",s,lemma
+a-127_c,"altna utktha","vivo en las alturas",,example
+a-128_a,"alu","hermano (de mujer)",s,lemma
+a-128_b,"aluni o alini","con hermano(s), que tiene hermano(s)",,example
+a-128_c,"alwishi","sin hermano(s)",,example
+a-129_a,"alwishi o alwishu","arveja",s,lemma
+a-129_b,"alwishi qara","cáscara de arvejas",,example
+a-130_a,"állaka","calabaza",s,lemma
+a-130_b,"állaka nujru","sopa de calabaza",,example
+a-130_c,"állaka utsa","mazamorra de calabaza",,example
+a-131,"allchi","nieto(a)",s,lemma
+a-132,"alliya","preparar el terreno para sembrar (Cachuy)",v,lemma
+a-133,"allqi","acariciar (niño(a) a madre)",v,lemma
+a-134,"allqishi","acariciarse (pareja de enamorados)",v,lemma
+a-135,"allu","pene",s,lemma
+a-136_a,"amacha","defender",v,lemma
+a-136_b,"amacha","separar (a peleantes)",v,lemma
+a-137_a,"amachiri o amachkiri","defensor(a)",s,lemma
+a-137_b,"amachiri o amachkiri","el /la/ que separa a peleantes",s,lemma
+a-138,"amañikawa","yerba cuyas hojas se usan para condimento",s,lemma
+a-139_a,"amchi","estornudar seguido",v,lemma
+a-139_b,"amchi","constantemente",v,lemma
+a-140,"amigu","amigo(a)",s,lemma
+a-141_a,"amigshu","hacerse amigo(a)",v,lemma
+a-141_b,"amigshu","volverse amigo(a)",v,lemma
+a-142,"ámini","tía (por parte de madre)",s,lemma
+a-143,"amit-ralladura","ametralladora",s,lemma
+a-144_a,"amka","arar",v,lemma
+a-144_b,"amka","romper la tierra y revolverla (en barbecho, no para siembra inmediata)",v,lemma
+a-145_a,"amña","el año que viene",adv,lemma
+a-145_b,"amña","el año entrante",adv,lemma
+a-145_c,"amña akhama","el año próximo como hoy, el año próximo esta fecha",,example
+a-146,"amñja","entonces el próximo año",adv,lemma
+a-147,"amñkasa","ya el año entrante",adv,lemma
+a-148,"amñkha","de una vez el próximo año",adv,lemma
+a-149_a,"ámpara","mano",s,lemma
+a-149_b,"ámpara","palmo",s,lemma
+a-149_c,"ámpara","cuarta",s,lemma
+a-149_d,"ámpara q'utrqu","manco(a) (mutilado(a))",,example
+a-149_e,"ámpara tapla","palma de la mano",,example
+a-149_f,"ámpara taqla","mano ancha",,example
+a-149_g,"ámpara wiqhru","mano chueca, mano torcida",,example
+a-150,"amparwishi","sin mano(s)",adj,lemma
+a-151_a,"amprani","que tiene mano(s)",adj,lemma
+a-151_b,"amprani","persona que coge lo ajeno",s,lemma
+a-151_c,"amprani","ladrón(na)",s,lemma
+a-152,"ampi","terreno cuadrangular o rectangular",s,lemma
+a-153_a,"ampta","cuesta",s,lemma
+a-153_b,"ampta","subida (viendo desde la parte llana)",s,lemma
+a-153_c,"ampta","después de",adv,lemma
+a-153_d,"ampta","a partir de",adv,lemma
+a-153_e,"ariy ampta","arriba en la cuesta, bien arriba en la ladera",,example
+a-153_f,"illkthwa ariy ampta yapupha","veo su chacra bien arriba en la ladera",,example
+a-153_g,"uk uru ampta","a partir de ese día, después de ese día. unida a palabras de significado temporal, expresa tiempo prolongado o lejano",,example
+a-154,"amptaphru","cuesta arriba",adv,lemma
+a-155_a,"ampulla","empañar",v,lemma
+a-155_b,"ampulla","envolver con pañal a criatura en la cuna para cargarla",v,lemma
+a-156_a,"ampullt'a","empañar",v,lemma
+a-156_b,"ampullt'a","envolver en pañal(es)",v,lemma
+a-157_a,"amsqha","recordar",v,lemma
+a-157_b,"amsqha","soñar",v,lemma
+a-157_c,"amsiwqhi jumawshqa","soñó contigo",,example
+a-158_a,"amu","menudo(a)",adj,lemma
+a-158_b,"amu","pequeño(a)",adj,lemma
+a-158_c,"amu papa","papa menuda",,example
+a-159_a,"amuru","bueno(a)",adj,lemma
+a-159_b,"amuru","importante",adj,lemma
+a-159_c,"amurpqa akkunchawa","los importantes son estos no más",,example
+a-159_d,"amuru","bien",adv,lemma
+a-159_e,"amurkaswa","ya está bien, es suficiente",,example
+a-159_f,"amruchatyi","¿cómo estás?",,example
+a-159_g,"amruchawa","estoy bien (en respuesta al saludo anterior)",,example
+a-159_h,"amuru jaqi","buena gente, persona honrada, persona de buena posición económica",,example
+a-159_i,"amuru jaka","vivir bien (en armonía o con solvencia económica)",,example
+a-159_j,"amuru jalshu","salir bien, resultar bien (algo)",,example
+a-159_k,"amuru nura","arreglar, sanar",,example
+a-159_l,"amuru wasa","caminar bien",,example
+a-160_a,"amurshu","mejorar de salud",v. i.,lemma
+a-160_b,"amurshu","sanar",v. i.,lemma
+a-161_a,"amruwt'qha","mejorar de salud",v. i.,lemma
+a-161_b,"amruwt'qha","sanar",v. i.,lemma
+a-162,"amrutsa","preparar el terreno para sembrar",v,lemma
+a-163,"amrutspta","poner el feto (manipulando el vientre de la parturienta) en buena posición para el parto",v,lemma
+a-164_a,"amruwt'aya","mejorar de salud",v. t.,lemma
+a-164_b,"amruwt'aya","hacer mejorar de salud",v. t.,lemma
+a-165_a,"amurshuya","mejorar",v. t.,lemma
+a-165_b,"amurshuya","sanar",v. t.,lemma
+a-166_a,"amyu","no tan dulce",adj,lemma
+a-166_b,"amyu","con poca azúcar",adj,lemma
+a-167_a,"anaku","vestido de mujer",s,lemma
+a-167_b,"anaku","de los hombros hasta debajo del tobillo",s,lemma
+a-167_c,"anaku","de lana negra de alpaca",s,lemma
+a-167_d,"anaku","bajo el cual va una kushma o kutunha negra",s,lemma
+a-167_e,"anaku","se prende o asegura con un phityhu (prendedor). se llama también urku",s,lemma
+a-168_a,"antsa","mucho",adv,lemma
+a-168_b,"antsa","demasiado",adv,lemma
+a-168_c,"antsa","muy",adv,lemma
+a-168_d,"antsa ajts'a","muy grande, inmenso(a)",,example
+a-168_e,"antsa gallu","muy bonito(a), muy hermoso(a)",,example
+a-168_f,"antsa wallka","muy poco",,example
+a-168_g,"antsa yatrhi","muy duro(a), muy difícil",,example
+a-169_a,"antsatha","mucho",adv,lemma
+a-169_b,"antsatha","fuerte",adv,lemma
+a-170,"ants'a","soltar",v,lemma
+a-171_a,"ants'shu","soltar",v,lemma
+a-171_b,"ants'shu","desatar",v,lemma
+a-171_c,"ants'shu","liberar",v,lemma
+a-171_d,"ants'shu","dejar libre",v,lemma
+a-172,"ants'arpaya","soltar o liberar (intencionalmente)",v,lemma
+a-173_a,"ants'kata","tirar con piedra",v,lemma
+a-173_b,"ants'kata","alcanzar con una pedrada",v,lemma
+a-174_a,"ants'uru o ant'uru","meter",v,lemma
+a-174_b,"ujarkunja ant'urktha kimsa, pushi nanq'aru","meto [granos de] maíz a la tierra de tres, de cuatro (de tres en tres, de cuatro en cuatro)",,example
+a-175_a,"antrhatrhi o antratri","muchos(as)",adj,lemma
+a-175_b,"antrhatrhi o antratri","mucho",adv,lemma
+a-175_c,"antrhatrhi o antratri","demasiado",adv,lemma
+a-176_a,"ani","copular",v,lemma
+a-176_b,"ani","realizar el acto sexual",v,lemma
+a-176_c,"ani","pisar (macho de aves)",v,lemma
+a-177_a,"aniri o ankiri","el /la/ que realiza el acto sexual",s,lemma
+a-177_b,"aniri o ankiri","copulador(a)",s,lemma
+a-178,"aniya o anaya","dejarse o hacerse fornicar",v,lemma
+a-179,"anyiri o anaykiri","la que se deja fornicar",s,lemma
+a-180_a,"anishi","copular",v,lemma
+a-180_b,"anishi","hacer el amor",v,lemma
+a-181_a,"ankata","copular",v,lemma
+a-181_b,"ankata","fornicar",v,lemma
+a-181_c,"ankata","realizar el acto sexual",v,lemma
+a-182_a,"anshu","copular",v,lemma
+a-182_b,"anshu","violar",v,lemma
+a-183_a,"anshuta","usada sexualmente",adj. y s.,lemma
+a-183_b,"anshuta","violada",adj. y s.,lemma
+a-183_c,"anshuta","mujerzuela",adj. y s.,lemma
+a-184_a,"ánima","espíritu",s,lemma
+a-184_b,"ánima","ánima",s,lemma
+a-184_c,"ánima","alma",s,lemma
+a-185_a,"animala","animal",s,lemma
+a-185_b,"animala","ganado",s,lemma
+a-186_a,"anqa","afuera",adv,lemma
+a-186_b,"anqa","sobre",adv,lemma
+a-186_c,"anqa","encima de",adv,lemma
+a-186_d,"anqa","mucho(a)",adj,lemma
+a-186_e,"anqa","abierto(a)",adj,lemma
+a-186_f,"anqma","encima de ti",,example
+a-187_a,"anqapha","por fuera",adv,lemma
+a-187_b,"anqapha","por afuera",adv,lemma
+a-188_a,"anqara","amplio(a)",adj,lemma
+a-188_b,"anqara","extenso(a)",adj,lemma
+a-188_c,"anqara","abierto(a) hacia afuera",adj,lemma
+a-189_a,"anqatha","de afuera",adv,lemma
+a-189_b,"anqatha","desde (a)fuera",adv,lemma
+a-190_a,"anqna","superficialmente",adv,lemma
+a-190_b,"anqna","casi en la superficie",adv,lemma
+a-190_c,"anqna","encima de",adv,lemma
+a-190_d,"anqna","sobre",adv,lemma
+a-190_e,"anqasna","sobre nosotros(as)",,example
+a-190_f,"anqapna","encima de él o ella",,example
+a-190_g,"anqmankiwa","está encima de ti",,example
+a-190_h,"anqna ima","sembrar casi en la superficie",,example
+a-191_a,"anqptha","encima",adv,lemma
+a-191_b,"anqptha","como sobrecarga",adv,lemma
+a-191_c,"anqptha iluru","ponerse ropa sobre la que ya se tiene puesta",,example
+a-192_a,"anqa","servir o brindar licor",v,lemma
+a-192_b,"anqa","libar",v,lemma
+a-193,"anqara","plato grande (hecho de mate)",s,lemma
+a-194_a,"anqushi","asperjar",v,lemma
+a-194_b,"anqushi","rociar",v,lemma
+a-195,"añamshu","llorón(na)",adj,lemma
+a-196,"añanka","muslo",s,lemma
+a-197_a,"añasa","zorrino",s,lemma
+a-197_b,"añasa shimi","boca de zorrino",,example
+a-198_a,"añchaka","pared o parte vertical del andén",s,lemma
+a-198_b,"añchaka","andén",s,lemma
+a-199,"añchakañchaka","andenes",s,lemma
+a-200,"Añtyiqi","topónimo (nombre de un lugar de la parte alta de Ayza)",s,lemma
+a-201_a,"anháriyu","cactus parecido al sanpedro",s,lemma
+a-201_b,"anháriyu","aprovechable para leña",s,lemma
+a-202_a,"anhgasa","perineo",s,lemma
+a-202_b,"anhgaspha jalawi","se cayó (se hundió) su perineo",,example
+a-203_a,"anhnatsa","bajada (pendiente, viendo desde arriba)",s,lemma
+a-203_b,"anhnatsa","de bajada",adv,lemma
+a-203_c,"anhnatsa","hacia abajo",adv,lemma
+a-204_a,"anhsa","dar sueño",v,lemma
+a-204_b,"anhsa","venir el sueño",v,lemma
+a-204_c,"anhski","le viene el sueño",,example
+a-205_a,"anhspta","bostezar o suspirar de sueño",v,lemma
+a-205_b,"anhspta","suspirar y morir",v,lemma
+a-206,"anhsa","ladrar (en Cachuy)",v,lemma
+a-207_a,"anhshishi","discutir",v,lemma
+a-207_b,"anhshishi","tener un altercado",v,lemma
+a-207_c,"anhshishi","discusión",s,lemma
+a-207_d,"anhshishi","altercado",s,lemma
+a-207_e,"anhshishi","riña",s,lemma
+a-208,"anhshishpta","comenzar o discutir acaloradamente",v,lemma
+a-209_a,"anhshishptaya","hacer empezar a discutir o a reñir acalora-damente",v,lemma
+a-209_b,"anhshishptaya","incitar a la discusión o riña",v,lemma
+a-210_a,"apa","cargar",v,lemma
+a-210_b,"apa","cargar a cuestas",v,lemma
+a-210_c,"apa","carga",s,lemma
+a-210_d,"apa","bulto o atado que se lleva o carga",s,lemma
+a-211_a,"apata o apta","cargado(a)",adj. y s.,lemma
+a-211_b,"apata o apta","lo cargado",adj. y s.,lemma
+a-211_c,"apata o apta","lo que se cargó",adj. y s.,lemma
+a-212,"apiri o apkiri","cargador(a)",s,lemma
+a-213_a,"apani o apini","embarazada",adj. y s.,lemma
+a-213_b,"apani o apini","encinta",adj. y s.,lemma
+a-214_a,"apaya","hacer cargar",v,lemma
+a-214_b,"apaya","hacer llevar o traer (por acequia o río o con animal)",v,lemma
+a-215,"apishi","cargar consigo",v,lemma
+a-216_a,"apkipa","pasar la carga volteando la esquina",v,lemma
+a-216_b,"apkipa","dando la vuelta o pasando sobre muro",v,lemma
+a-217,"apkusu","cargar mientras uno va",v,lemma
+a-218,"apkha","subir la carga a parte alta",v,lemma
+a-219_a,"aphnatsa","descargar",v,lemma
+a-219_b,"aphnatsa","bajar carga del techo o de parte alta",v,lemma
+a-220_a,"aphnatsshu","terminar de descargar",v,lemma
+a-220_b,"aphnatsshu","bajar toda la carga",v,lemma
+a-220_c,"aphnatsshu","bajar todas las cosas",v,lemma
+a-221_a,"apnaqa","cargar por todos lados",v,lemma
+a-221_b,"apnaqa","cargar por aquí y por allá",v,lemma
+a-222_a,"apqha","volver a traer o llevar",v,lemma
+a-222_b,"apqha","traer encomienda pedida",v,lemma
+a-223,"apqhullu","poner la carga sobre la espalda",v,lemma
+a-224_a,"appta","recoger la carga o encomienda enviada",v,lemma
+a-224_b,"appta","recoger granos (que están juntos)",v,lemma
+a-225_a,"apshu","sacar",v,lemma
+a-225_b,"apshu","desocupar (de un lugar cerrado u obstáculos del camino)",v,lemma
+a-225_c,"apshu","extraer",v,lemma
+a-225_d,"apshu","explotar (minerales)",v,lemma
+a-225_e,"apshu","saquear",v,lemma
+a-226,"apshkiri","saqueador(a)",s,lemma
+a-227_a,"apta","levantar",v,lemma
+a-227_b,"apta","recoger",v,lemma
+a-228_a,"aphuru","meter la carga o las cosas dentro de la casa",v,lemma
+a-228_b,"aphuru","echar ingredientes a la comida",v,lemma
+a-228_c,"aphuru","meter objetos (en recipiente o caja)",v,lemma
+a-229_a,"aphurshu","terminar de meter la carga o las cosas dentro de la casa",v,lemma
+a-229_b,"aphurshu","terminar de echar ingredientes a la comida",v,lemma
+a-229_c,"aphurshu","terminar de meter objetos (en recipiente o caja)",v,lemma
+a-230_a,"aphrushi","caerse",v,lemma
+a-230_b,"aphrushi","hundirse",v,lemma
+a-230_c,"aphrushi","ceder (techo)",v,lemma
+a-231_a,"apaka","anciana",s. y adj.,lemma
+a-231_b,"apaka","vieja",s. y adj.,lemma
+a-231_c,"apaka mami","abuela, abuelita",,example
+a-232,"apakshu","envejecer (mujer o animales hembras)",v,lemma
+a-233_a,"apakshuta","envejecida",adj,lemma
+a-233_b,"apakshuta","avejentada",adj,lemma
+a-233_c,"apakshuta","decrépita",adj,lemma
+a-234,"apts'a","techo",s,lemma
+a-235_a,"apsa","mañana (día siguiente de hoy)",adv,lemma
+a-235_b,"apsa","el/al día siguiente",adv,lemma
+a-235_c,"apsa aphra","mañana al amanecer, al día siguiente al amanecer",,example
+a-235_d,"apsa armantha","mañana en la mañana",,example
+a-235_e,"apsa nayana","pasado mañana",,example
+a-235_f,"apsa nayana uru","pasado mañana todo el día",,example
+a-235_g,"apsa aruma","mañana en la noche",,example
+a-235_h,"apsa uru","mañana en el día",,example
+a-235_i,"apsa yari","mañana en la noche, al día siguiente en la noche",,example
+a-236_a,"apsapha","mañana (día siguiente de hoy)",adv,lemma
+a-236_b,"apsapha","el/al día siguiente",adv,lemma
+a-237_a,"apsapkasa","ya al día siguiente",adv,lemma
+a-237_b,"apsapkasa","ya mañana",adv,lemma
+a-237_c,"apsaph apsapha","todos los días, diariamente",,example
+a-238,"apskama","hasta mañana",adv,lemma
+a-239,"apskha","mañana mismo",adv,lemma
+a-240,"apsuru","mañana todo el día",adv,lemma
+a-241_a,"apshtra","rebosar",v. i.,lemma
+a-241_b,"apshtra","levantarse (espuma o líquido, sea por hervor o no)",v. i.,lemma
+a-242_a,"apthapa","cubrir (con ichhu el techo de una casa)",v,lemma
+a-242_b,"apthapa","amontonar sobre una cosa",v,lemma
+a-243_a,"aphara o aphra","destapar",v,lemma
+a-243_b,"aphara o aphra","abrir",v,lemma
+a-243_c,"nayra aphra","abrir los ojos",,example
+a-244_a,"aphrishi","destaparse",v,lemma
+a-244_b,"aphrishi","abrirse",v,lemma
+a-245_a,"aphrshu o apharshu","abrir todo",v,lemma
+a-245_b,"aphrshu o apharshu","destapar todo",v,lemma
+a-246_a,"aphra","al crepúsculo",adv,lemma
+a-246_b,"aphra","al amanecer",adv,lemma
+a-247_a,"aphraphra","bien al amanecer",adv,lemma
+a-247_b,"aphraphra","tempranito",adv,lemma
+a-248,"aphrja","al crepúsculo",adv,lemma
+a-249,"aphrjacha","bien temprano al amanecer",adv,lemma
+a-250,"aphrkha","al amanecer lo más temprano posible",adv,lemma
+a-251,"aphrts'a","empezando el crepúsculo",adv,lemma
+a-252_a,"aqkipa","voltear",v,lemma
+a-252_b,"aqkipa","dar vuelta (a un objeto o cuerpo)",v,lemma
+a-253_a,"aqhi","cueva",s,lemma
+a-253_b,"aqhi","caverna",s,lemma
+a-254_a,"aqhu","arena",s,lemma
+a-254_b,"aqhu ñamp'u","arena fina",,example
+a-254_c,"aqhu yapu","chacra de tierra arenosa",,example
+a-255,"aqhaqhu","arenal",s,lemma
+a-256_a,"araganha o jarragana","haragán(a)",s,lemma
+a-256_b,"araganha o jarragana","ocioso(a)",s,lemma
+a-257,"árbuli","árbol",s,lemma
+a-258,"arisana","cumbres (de cordillera o de sucesión de cerros)",s,lemma
+a-259_a,"ariya o arya","arriba",adv,lemma
+a-259_b,"ariya o arya","en la parte alta",adv,lemma
+a-259_c,"ariya o arya","cumbre",s,lemma
+a-259_d,"Ariychushu","rincón de la cumbre",,example
+a-260,"ariykama","hasta arriba",adv,lemma
+a-261,"aryapha o ariyapha","por arriba",adv,lemma
+a-262_a,"ariyaru o aryaru","hacia arriba",adv,lemma
+a-262_b,"ariyaru o aryaru","para arriba",adv,lemma
+a-263_a,"ariyatha o aryatha","de arriba",adv,lemma
+a-263_b,"ariyatha o aryatha","desde arriba",adv,lemma
+a-263_c,"aryatha manharu","de arriba abajo",,example
+a-263_d,"ariyatpacha","desde arriba",,example
+a-264_a,"arqa","arriba",adv,lemma
+a-264_b,"arqa","en la parte alta",adv,lemma
+a-264_c,"arqatha yapu","chacra de arriba",,example
+a-264_d,"arqa uta","casa de la parte alta",,example
+a-265_a,"ariwa o ariwi","morado(a)",adj,lemma
+a-265_b,"ariwa tunqu","maíz morado",,example
+a-266_a,"arma","sentar",v,lemma
+a-266_b,"arma","caer bien",v,lemma
+a-266_c,"ak timpu isha armkututyi","este clima no me sienta bien",,example
+a-266_d,"putka armkutuwa","la comida me cae bien",,example
+a-267,"arma","arma",s,lemma
+a-268,"arpa","lavar la cabeza",v,lemma
+a-269,"arparpara","lavarse la cabeza a la ligera y mal",v,lemma
+a-270,"arpmuku","lavarse la cabeza a la pasada",v,lemma
+a-271,"arpshishi","lavarse la cabeza",v,lemma
+a-272,"arpshuya","hacer que otro(a) se lave la cabeza",v,lemma
+a-273,"arpa","arpa",s,lemma
+a-274,"jarpista, jarpari o jarpiri","arpista",s,lemma
+a-275_a,"arpaqa","retirarse",v,lemma
+a-275_b,"arpaqa","apartarse",v,lemma
+a-275_c,"arpaqa","hacer lugar (para que alguien entre o pase)",v,lemma
+a-276_a,"arpi","arrastrarse",v,lemma
+a-276_b,"arpi","reptar",v,lemma
+a-276_c,"arpi","gatear",v,lemma
+a-277,"arpiri o arpkiri","y",s,lemma
+a-278_a,"y","que se arrastra",adj,lemma
+a-278_b,"y","que repta",adj,lemma
+a-278_c,"y","rastrero(a)",adj,lemma
+a-278_d,"y","que gatea",adj,lemma
+a-279_a,"aru","habla",s,lemma
+a-279_b,"aru","lenguaje",s,lemma
+a-279_c,"aru","idioma",s,lemma
+a-279_d,"aru","palabra",s,lemma
+a-279_e,"aru","hablar",v,lemma
+a-279_f,"aru","llamar",v,lemma
+a-279_g,"akhllakhlla aru","hablar con dificultad por falta de dientes",,example
+a-279_h,"may washa aru","hablar de otra cosa",,example
+a-280_a,"arapasa","hablar",v,lemma
+a-280_b,"arapasa","rumorar",v,lemma
+a-280_c,"arapasa","chismear",v,lemma
+a-280_d,"arapasa","mencionar",v,lemma
+a-281,"arapasiri o arapaskiri","hablador(a)",s,lemma
+a-282_a,"ararushu","hablar ligero",v,lemma
+a-282_b,"ararushu","casi sin dejarse entender",v,lemma
+a-282_c,"ararushu","hablar a la pasada",v,lemma
+a-283_a,"arishi","conversar",v,lemma
+a-283_b,"arishi","hablar",v,lemma
+a-283_c,"arishi","conversación",s,lemma
+a-283_d,"arishi","diálogo",s,lemma
+a-283_e,"arshiqa may washa mawi","la conversación se fue a otro lugar, la conversación siguió por otro cauce",,example
+a-283_f,"arishi aykappsa tukshkityi","la conversación nunca se acaba",,example
+a-284_a,"armuku","amonestar",v,lemma
+a-284_b,"armuku","reconvenir",v,lemma
+a-284_c,"armuku","reñir",v,lemma
+a-284_d,"armuku","hablar (a alguien) en voz alta",v,lemma
+a-285_a,"arnaqa","hablar o divulgar por aquí y por allá",v,lemma
+a-285_b,"arnaqa","andar divulgando por aquí y por allá",v,lemma
+a-286_a,"arpaya","enamorar",v,lemma
+a-286_b,"arpaya","cortejar",v,lemma
+a-287_a,"arshqha","volver a hablar",v,lemma
+a-287_b,"arshqha","reanudar una conversación",v,lemma
+a-288,"arshu","hablar (a alguien)",v,lemma
+a-289_a,"arshuya","hacer hablar",v,lemma
+a-289_b,"arshuya","hacer confesar",v,lemma
+a-290,"arshuyqha","volver a hacer hablar (algo ya dicho)",v,lemma
+a-291_a,"artata","empezar a hablar",v,lemma
+a-291_b,"artata","aprender a hablar (niño(a))",v,lemma
+a-292,"artataya","tratar de hacer hablar (a niño(a) que recién aprende o a loro)",v,lemma
+a-293_a,"arthapa","hablar algomás",v,lemma
+a-293_b,"arthapa","agregar alguna opinión o argumento durante la conversación",v,lemma
+a-294_a,"art'a","dar a conocer opinión",v,lemma
+a-294_b,"art'a","hablar en público",v,lemma
+a-294_c,"art'a","pronunciar discurso",v,lemma
+a-295_a,"art'iri","el/la que habla en público",s,lemma
+a-295_b,"art'iri","orador(a)",s,lemma
+a-296_a,"arushpta","empezar a hablar (personas que se encuentran)",v,lemma
+a-296_b,"arushpta","empezar a hablarse",v,lemma
+a-296_c,"arushpta","entablar amistad (enamorados)",v,lemma
+a-297_a,"arusht'a","conversar brevemente de paso",v,lemma
+a-297_b,"arusht'a","conversar un momento",v,lemma
+a-298,"arushu o arushi","conversar",v,lemma
+a-299_a,"aruma","noche",s,lemma
+a-299_b,"aruma","madrugada",s,lemma
+a-299_c,"aruma","de noche",adv,lemma
+a-299_d,"aruma","de madrugada",adv,lemma
+a-299_e,"antsa aruma","muy de noche",,example
+a-299_f,"aruma aruma","noche a noche, todas las noches",,example
+a-299_g,"aruma uru","día y noche",,example
+a-299_h,"phiya arumja","a medianoche",,example
+a-300_a,"arumatha","de noche",adv,lemma
+a-300_b,"arumatha","de madrugada",adv,lemma
+a-300_c,"arumatha wasiri","el/la que camina de noche, madrugador(a)",,example
+a-301_a,"arumkasa","ya en la noche",adv,lemma
+a-301_b,"arumkaswa","ya es de noche",,example
+a-302,"arumshu","anochecer",v,lemma
+a-303_a,"arumt'a","anochecer",v. i.,lemma
+a-303_b,"arumt'a","oscurecer",v. i.,lemma
+a-304_a,"arumt'aya","anochecer en un lugar",v,lemma
+a-304_b,"arumt'aya","quedarse a pasar la noche en un lugar",v,lemma
+a-305_a,"arumt'ayqha","volver a anochecer en un lugar",v,lemma
+a-305_b,"arumt'ayqha","volver a hacer pasar la noche en el mismo lugar",v,lemma
+a-306_a,"arumt'qha","volver a anochecer",v. i.,lemma
+a-306_b,"arumt'qha","volver a oscurecer",v. i.,lemma
+a-307,"armanta o arrmanta","temprano al amanecer",adv,lemma
+a-308,"armantacha","bien temprano al amanecer",adv,lemma
+a-309,"armantha","temprano en la mañana",adv,lemma
+a-310,"armarmacha","muy temprano en la madrugada (antes del alba)",adv,lemma
+a-311_a,"arridilla","yerba pequeña de hojas redondas",s,lemma
+a-311_b,"arridilla","verdes",s,lemma
+a-311_c,"arridilla","y flores rojas",s,lemma
+a-311_d,"arridilla","utilizadas como adorno en la fiesta de la herranza",s,lemma
+a-312,"arrusa","arroz",s,lemma
+a-313,"asa","llevar o traer",v,lemma
+a-314,"asnaqa","llevar o traer por aquí y por allá (recipiente con líquido o granos)",v,lemma
+a-315_a,"aspta","sacar agua o líquido con recipiente",v,lemma
+a-315_b,"aspta","recoger platos o tazas del suelo o de la mesa",v,lemma
+a-316_a,"asshu","sacar recipiente de líquidos",v,lemma
+a-316_b,"asshu","sacar líquido con recipiente",v,lemma
+a-317,"Asarpatsa","topónimo (a orillas del río Tupe, cerca de Ayza)",s,lemma
+a-318_a,"astr'a","grande",adj,lemma
+a-318_b,"astr'a","alto(a) (en Cachuy)",adj,lemma
+a-319_a,"asinda","ascender (en grado militar o en el trabajo)",v,lemma
+a-319_b,"asindaw-tha klasiru","ascendí a clase (de soldado raso a subalterno)",,example
+a-320,"asinda","hacienda",s,lemma
+a-321_a,"aski","preguntar",v,lemma
+a-321_b,"aski","averiguar",v,lemma
+a-322,"askiya","preguntar o consultar",v,lemma
+a-323_a,"askshu","preguntar todo",v,lemma
+a-323_b,"askshu","preguntar hasta el más mínimo detalle",v,lemma
+a-324_a,"asu","raíz",s,lemma
+a-324_b,"asutha wanqshu","sacar de raíz (palanqueando)",,example
+a-324_c,"asutha wik'shu","arrancar de raíz",,example
+a-324_d,"yapu alfa asu","chacra de raíz de alfalfa",,example
+a-325_a,"asuni o asini","con raíz",adj,lemma
+a-325_b,"asuni o asini","que tiene raíz",adj,lemma
+a-326_a,"asint'a o asiniwt'a","arraigar",v,lemma
+a-326_b,"asint'a o asiniwt'a","echar raíz",v,lemma
+a-327_a,"aswishi","sin raíz",adj,lemma
+a-327_b,"aswishi","que no tiene raíz",adj,lemma
+a-328_a,"-asu","cerca de",suf,lemma
+a-328_b,"-asu","al lado de",suf,lemma
+a-328_c,"-asu","junto a",suf,lemma
+a-328_d,"aqhasna","cerca a la cueva",,example
+a-328_e,"intaskama","hasta cerca del sol",,example
+a-328_f,"utapqa narqasunkiwa","su casa está junto a la acequia",,example
+a-329,"asukara","azúcar",s,lemma
+a-330_a,"asuti","azote",s,lemma
+a-330_b,"asuti","latigazo",s,lemma
+a-331_a,"asha","ahora",adv,lemma
+a-331_b,"asha","con -qa da ashaqa (= ahora)",adv,lemma
+a-332,"ashatha","desde ahora",adv,lemma
+a-333,"ashkama o ashkamaya","hasta ahora",adv,lemma
+a-334,"ashuru","hoy día",adv,lemma
+a-335_a,"ashaqa","hediondo(a)",adj,lemma
+a-335_b,"ashaqa","maloliente",adj,lemma
+a-335_c,"ashaqa","heder",v,lemma
+a-335_d,"ashaqa","apestar",v,lemma
+a-335_e,"ashaqa","despedir mal olor",v,lemma
+a-336_a,"ashqiri","hediondo(a)",adj,lemma
+a-336_b,"ashqiri","que apesta",adj,lemma
+a-337,"ashaqa","¡sorpresa!",intj,lemma
+a-338_a,"ashara","perrito",s,lemma
+a-338_b,"ashara","perro pequeño (por raza, no por tierna edad)",s,lemma
+a-338_c,"ashara","perro (en general, no sólo los pequeños, es uso de Cachuy)",s,lemma
+a-339,"ashawlla","fibroso(a)",adj,lemma
+a-340_a,"-ashi","quizá",suf,lemma
+a-340_b,"najwashi arkutu","quizá me llama",,example
+a-341_a,"ashta","llevar",v,lemma
+a-341_b,"ashta","trasladar (cosas en general)",v,lemma
+a-342_a,"ashtkata","llevar",v,lemma
+a-342_b,"ashtkata","trasladar",v,lemma
+a-342_c,"ashtkata","traer (pasando puente o acequia)",v,lemma
+a-343_a,"ashtqha","volver a traer",v,lemma
+a-343_b,"ashtqha","volver a trasladar",v,lemma
+a-343_c,"ashtqha","volver a llevar",v,lemma
+a-344,"ashtshu","sacar (cosas en general)",v,lemma
+a-345_a,"ashtshuyqha","volver a hacer desocupar (casa)",v,lemma
+a-345_b,"ashtshuyqha","volver a hacer sacar (cosas en general)",v,lemma
+a-346_a,"ashturu","echar",v,lemma
+a-346_b,"ashturu","meter (todas las cosas, a casa o cueva)",v,lemma
+a-347_a,"ashulu","pobre",adj. y s.,lemma
+a-347_b,"ashulu","pobretón(na)",adj. y s.,lemma
+a-348,"ashuti","¡fuera! (para botar al perro)",intj,lemma
+a-349_a,"ashuwi","aporcar por primera vez",v,lemma
+a-349_b,"ashuwi","deshierbar",v,lemma
+a-349_c,"ashuwi","quitar maleza",v,lemma
+a-349_d,"ashuwi","primer aporque",s,lemma
+a-350_a,"ata","mata",s,lemma
+a-350_b,"ata","plantas (cercanas y no muy grandes) que pueden asirse como manojo",s,lemma
+a-351,"ataja","atajar (interponerse impidiendo el paso)",v,lemma
+a-352,"atatawa","¡qué asco!",p. e.,lemma
+a-353_a,"atipa o atipi","vencer",v,lemma
+a-353_b,"atipa o atipi","derrotar",v,lemma
+a-353_c,"atipa o atipi","vencer (por ej., el peso o algo que no se puede controlar)",v,lemma
+a-353_d,"atipwutu","me venció",,example
+a-354_a,"atpi","zafarse",v,lemma
+a-354_b,"atpi","huir",v,lemma
+a-354_c,"atpi","escapar",v,lemma
+a-355,"atuqu","zorro",s,lemma
+a-356,"atuqshu","volverse zorro",v,lemma
+a-357,"atuquñachi","bledo (yerba comestible)",s,lemma
+a-358_a,"atura","atorar",v,lemma
+a-358_b,"atura","atracar",v,lemma
+a-358_c,"atura","obstruir",v,lemma
+a-358_d,"aturaskiwa","está atorado(a)",,example
+a-359_a,"atha","semilla",s,lemma
+a-359_b,"atha","pepa",s,lemma
+a-359_c,"atha irshu","sacar semilla (al desgranar o al cosechar (tubérculos))",,example
+a-359_d,"atha ajrshu","escoger semilla (espe-cialmente de tubérculos)",,example
+a-360,"at'unku","tender (tela, manta o frazada)",v,lemma
+a-361,"at'unkshu","ten-der",v,lemma
+a-362,"at'unkshqha","volver a tender (lo que se había reco-gido del piso o de la cama)",v,lemma
+a-363_a,"at'unkshuya","hacer tender todo",v,lemma
+a-363_b,"at'unkshuya","en todo el piso",v,lemma
+a-364,"at'unkshuyqha","volver a hacer tender",v,lemma
+a-365_a,"awanta","adelante",adv,lemma
+a-365_b,"awanta","delante",adv,lemma
+a-365_c,"awanta","antes",adv,lemma
+a-365_d,"awanta","primero",adv,lemma
+a-365_e,"awanta","primero(a)",adj,lemma
+a-365_f,"awanta","delantero(a)",adj,lemma
+a-365_g,"awanta warmpha","su primera esposa",,example
+a-366_a,"awantna","delante",adv,lemma
+a-366_b,"awantna","adelante",adv,lemma
+a-366_c,"awantna","delante de",adv,lemma
+a-366_d,"awantamna","delante de ti",,example
+a-366_e,"awan-tasna","delante de nosotros(as)",,example
+a-367_a,"awantshu","adelantarse",v. i.,lemma
+a-367_b,"awantshu","avanzar",v. i.,lemma
+a-368_a,"awantshuya","hacer adelantar",v. t.,lemma
+a-368_b,"awantshuya","hacer avanzar",v. t.,lemma
+a-368_c,"awantshuya","adelantar",v. t.,lemma
+a-369_a,"áwata","pastar",v,lemma
+a-369_b,"áwata","pastorear",v,lemma
+a-370,"awtiri","pastor(a)",s,lemma
+a-371,"awatshu","apacentar en toda la extensión del terreno (intencionalmente o no)",v,lemma
+a-372,"awashinku","maíz tostado (de granos verdes)",s,lemma
+a-373_a,"awqa","enemigo(a)",s,lemma
+a-373_b,"awqa","contrario(a)",s,lemma
+a-373_c,"awqa","adversario(a)",s,lemma
+a-374_a,"awqshu","volverse enemigo(a)",v,lemma
+a-374_b,"awqshu","hacerse enemigo(a) o contrario(a)",v,lemma
+a-375,"awqu","(maíz) de grano amarillo y grande",adj. y s.,lemma
+a-376,"aya","llevar o traer (palos u objetos alargados no flexibles)",v,lemma
+a-377_a,"aykata","poner tronco(s) para cruzar acequia",v,lemma
+a-377_b,"aykata","zanja o río",v,lemma
+a-377_c,"aykata","extender o acercar pie o mano hacia el fogón u ortiga (para sentir, según el caso, si quema o irrita)",v,lemma
+a-377_d,"aykata","aumentar leña (a hoguera o fogón)",v,lemma
+a-377_e,"aykata","cruzar zanja o acequia (saltando o de un solo paso)",v,lemma
+a-377_f,"aykata","contener la puerta con el pie",v,lemma
+a-377_g,"aykata","introducir",v,lemma
+a-377_h,"aykata","meter (miembro viril)",v,lemma
+a-377_i,"aykata","metida",s,lemma
+a-377_j,"aykata","penetración",s,lemma
+a-377_k,"may aykatachna japiwt'awi","con una metida no más quedó embarazada",,example
+a-378,"aykatshu","pasar palos de una orilla a otra",v,lemma
+a-379,"aykipa","llevar o traer palo(s) (dando la vuelta o doblando la esquina)",v,lemma
+a-380,"aymuku","dejar de paso palos u objetos alargados no flexibles",v,lemma
+a-381,"aynaqa","llevar o traer palos por aquí y por allá",v,lemma
+a-382,"aynuqu","dejar palo(s) en un sitio determinado",v,lemma
+a-383,"aypta","recoger o levantar palo(s)",v,lemma
+a-384,"ayqhullu","sostener palo en alto",v,lemma
+a-385_a,"ayshu","sacar (palo(s) u objeto(s) alargado(s) no flexible(s))",v,lemma
+a-385_b,"ayshu","retirar obstáculos (alargados) del camino",v,lemma
+a-385_c,"ayshu","soltar o encender (cohetes que vienen con una cañita o varilla)",v,lemma
+a-386,"ayshqha","volver a sacar palo(s) u objeto(s) alargado(s) no flexible(s)",v,lemma
+a-387,"ayuru","meter (mano, brazo o algo alargado)",v,lemma
+a-388,"aywaqa","bajar palo(s)",v. t.,lemma
+a-389_a,"aya","alma (de muerto(a))",s,lemma
+a-389_b,"aya","espectro",s,lemma
+a-389_c,"aya","cadáver",s,lemma
+a-389_d,"aya ápiri","carga muerto (""torito"", variedad de escarabajo volador grande)",,example
+a-389_e,"aya ch'uquña","sombrerito de muerto (hongo)",,example
+a-389_f,"aya ikpaya","velar (un cadáver)",,example
+a-389_g,"aya ikpayiri","velatorio",,example
+a-389_h,"aya junk'a","celaje de matiz rojizo (en el atardecer)",,example
+a-389_i,"aya pampa","sepultar, enterrar",,example
+a-389_j,"aya pampnushu","lugar de enterrar, cementerio",,example
+a-389_k,"aya tujru","bastón de muerto",,example
+a-389_l,"aya uranqu","insecto de muerto (escarabajo volador, parecido al aya ápiri pero más pequeño)",,example
+a-389_m,"aya wantkiri","cargador de muerto(a) (al hombro, en ataúd)",,example
+a-390_a,"aya","silvestre (planta)",adj,lemma
+a-390_b,"aya jáwasha","haba silvestre",,example
+a-390_c,"aya junch'i","oca silvestre",,example
+a-390_d,"aya papa","papa silvestre",,example
+a-391,"ayaya","¡ay!",intj,lemma
+a-392_a,"ayayawa","¡ay!",intj,lemma
+a-392_b,"ayayawa","¡qué dolor! (expresa más intensidad que ayaya)",intj,lemma
+a-393,"aytyi","cubrir con tierra los huecos donde se introdujo semilla",v,lemma
+a-394_a,"aytri","batir",v,lemma
+a-394_b,"aytri","mover en círculo (la sopa, lo que se fríe en sartén, etc.)",v,lemma
+a-395,"aytraytrara","remover rápido y sin cuidado (cosas espesas, cosas menudas, etc.)",v,lemma
+a-396,"aytrpta","remover con el cucharón",v,lemma
+a-397_a,"ayuwi","hacer girar",v,lemma
+a-397_b,"ayuwi","imprimir movimiento circular (a pañuelo, llavero, etc.)",v,lemma
+a-398,"aywt'a","marearse",v,lemma
+a-399_a,"ayka","¿cuánto?",pron,lemma
+a-399_b,"ayka","¿cuánta(s)?",pron,lemma
+a-399_c,"ayka","¿cuánto(s)?",pron,lemma
+a-399_d,"ayka piski","¿cuánto pesa?",,example
+a-399_e,"ayka waqini o ayka waqinisa","¿cuánto cuesta?, ¿cuánto vale?",,example
+a-399_f,"ayka ch'ara","¿cuántos caballos?",,example
+a-400_a,"aykappsa","siempre",adv,lemma
+a-400_b,"aykappsa","nunca (en conexión con -tyi)",adv,lemma
+a-400_c,"aykappsa ukhama arki","siempre habla así",,example
+a-400_d,"aykappsa phiñptktyi","nunca me enojo",,example
+a-401_a,"aykapha","¿cuándo?",adv,lemma
+a-401_b,"aykapkama","¿hasta cuándo?",,example
+a-401_c,"aykaptha","¿desde cuándo?",,example
+a-402_a,"aylla","envolver",v,lemma
+a-402_b,"aylla","cubrir",v,lemma
+a-403_a,"aylltr'a","envolver",v,lemma
+a-403_b,"aylltr'a","cubrir. bajar",v,lemma
+a-404_a,"aylltr'anushu","envoltorio",s,lemma
+a-404_b,"aylltr'anushu","cubierta",s,lemma
+a-404_c,"aylltr'anushu","lo que sirve para envolver o cubrir",s,lemma
+a-405_a,"aylli","hervir",v,lemma
+a-405_b,"aylli","aglomerarse (gente o animales)",v,lemma
+a-406,"aylliri o ayllkiri","hirviente",adj,lemma
+a-407,"aylluru","rebosar",v,lemma
+a-408_a,"ayri","aire (lo que se respira)",s,lemma
+a-408_b,"ayri","aire (malestar por expoción a corriente de aire)",s,lemma
+a-409_a,"ayruplanu","avión",s,lemma
+a-409_b,"ayruplanu","aeroplano",s,lemma
+a-410_a,"ayski","de verdad",adv,lemma
+a-410_b,"ayski","ciertamente",adv,lemma
+a-411_a,"Aysha","Ayza (el pueblo de Ayza, del distrito de Tupe, provincia de Yauyos)",,lemma
+a-411_b,"Arqa Aysha","Ayza Alta (parte alta de Ayza)",,example
+a-411_c,"Aysha Pampa","Llanura de Ayza (llanura contigua a Ayza, de suave pendiente)",,example
+a-412_a,"aywanqu","avalancha o caudal de lodo",s,lemma
+a-412_b,"aywanqu","agua y piedras (es más fuerte que la ñujlla)",s,lemma
+a-413_a,"aywaqa","llover con mucha intensidad",v,lemma
+a-413_b,"aywaqa","descargarse (la lluvia)",v,lemma
+a-413_c,"aywaqa","granizar",v,lemma
+a-413_d,"aywaqa","desembalsar",v,lemma
+a-413_e,"aywaqa","drenar",v,lemma
+a-413_f,"aywaqa","desaguar",v,lemma
+a-414_a,"aywinku","cordel para tender ropa (mojada)",s,lemma
+a-414_b,"aywinku","palo para guardar ropa seca",s,lemma
+a-415_a,"aywmuku","enjuagar a la ligera",v,lemma
+a-415_b,"aywmuku","a la pasada",v,lemma
+a-416,"aywpta","dar una enjuagada rápida y sacar",v,lemma
+a-417,"aywshu","enjuagar",v,lemma
