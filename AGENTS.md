@@ -49,6 +49,12 @@ Informe de hallazgos y decisiones: `docs/extraction-vocabulary-report.md`.
    ```
 3. **Corpus unificado** (`scripts/merge_vocab_csv.py`): concatena los CSV por fragmento en
    orden de página y renumera por sección → `data/processed/belleza-vocabulario-jaqaru.csv`.
+4. **Limpieza conservadora** (`scripts/clean_vocab_csv.py`): añade columnas `jqr`/`esp`
+   limpias (apóstrofos, siglas, guiones de OCR) dejando `*_raw` intactas →
+   `data/processed/belleza-vocabulario-jaqaru.clean.csv`.
+5. **Normalización ortográfica** (`scripts/normalize_vocab_csv.py`): aplica las
+   equivalencias al alfabeto oficial sobre `jqr` (ty→tx, tr→cx, kh→k'', …), dejando
+   `jqr_raw` intacto. Especificación: `prompts/normalization-vocabulary.md`.
 
 Fragmentos: `p011-021, p022-040, p041-050, p051-062, p063-071, p072-085, p086-093,
 p094-103, p104-114, p115-129`.
