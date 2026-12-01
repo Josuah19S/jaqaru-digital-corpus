@@ -13,10 +13,8 @@ pares jaqaru-español las columnas `jqr`/`esp` están alineadas 1:1 por fila.
 | Archivo | Columnas | Filas | Contenido |
 |---|---|---:|---|
 | `jaqaru-ortography.csv` | `phoneme,ipa,type,serie,description` | 39 | Alfabeto oficial (inventario fonológico) |
-| `jaqaru-vocabulary.csv` | `id,jqr,esp,pos` | 0¹ | Léxico jaqaru-español con categoría gramatical |
-| `jaqaru-digital-corpus.csv` | `jqr,esp` | 713 | Corpus paralelo jaqaru-español (oraciones/textos) |
-
-¹ Actualmente solo tiene cabecera; pendiente de poblar (ver más abajo).
+| `jaqaru-vocabulary.csv` | `id,jqr,esp,pos` | 6 892 | Léxico jaqaru-español con categoría gramatical |
+| `jaqaru-digital-corpus.csv` | `jqr,esp` | 2 215 | Corpus paralelo jaqaru-español (oraciones/textos) |
 
 ---
 
@@ -48,25 +46,43 @@ Léxico jaqaru→español con categoría gramatical.
 | `esp` | glosa en español |
 | `pos` | categoría gramatical (abreviaturas abajo) |
 
-- **Estado:** actualmente **0 filas** (solo cabecera); pendiente de poblar.
-- **Origen previsto:** extracción del *Vocabulario Jaqaru‑Español* de Neli Belleza
-  (ver `../processed/belleza-vocabulario-jaqaru.clean.csv` y `scripts/`).
-- **Categorías (`pos`):** `s.` sustantivo · `v.` verbo · `v. i.` verbo intransitivo ·
-  `v. t.` verbo transitivo · `adj.` adjetivo · `adv.` adverbio · `intj.` interjección ·
-  `pron.` pronombre · `pron. rel.` pronombre relativo · `suf.` sufijo · `pref.` prefijo ·
-  `conj.` conjunción · `p. e.` palabra especial · `onom.` onomatopeya · `col.` coloquial ·
-  `Forma rec.` forma reconstituida.
+- **Estado:** **6 892 lemas** (solo filas `lemma`; sin ejemplos ni columnas `*_raw`).
+- **Origen:** extracción del *Vocabulario Jaqaru‑Español* de Neli Belleza, limpiado y
+  normalizado al alfabeto oficial (`../processed/belleza-vocabulario-jaqaru.clean.csv`,
+  generado con `scripts/finalize_vocab_csv.py`).
+- **Categorías (`pos`):**
+  - `s.` sustantivo
+  - `v.` verbo
+  - `v. i.` verbo intransitivo
+  - `v. t.` verbo transitivo
+  - `adj.` adjetivo
+  - `adv.` adverbio
+  - `intj.` interjección
+  - `pron.` pronombre
+  - `pron. rel.` pronombre relativo
+  - `suf.` sufijo
+  - `pref.` prefijo
+  - `conj.` conjunción
+  - `p. e.` palabra especial
+  - `onom.` onomatopeya
+  - `col.` coloquial
+  - `Forma rec.` forma reconstituida.
+
+Leyenda completa: `../processed/README.md`.
 
 ## `jaqaru-digital-corpus.csv`
 
-Corpus **paralelo jaqaru→español** (oraciones y textos), **713 pares**.
+Corpus **paralelo jaqaru→español** (oraciones y textos), **2 215 pares**.
 
 | Columna | Descripción |
 |---|---|
 | `jqr` | segmento en jaqaru (origen) |
 | `esp` | traducción en español (destino) |
 
-- **Origen:** compilación de textos, cantos/adivinanzas y material audiovisual
-  (ver `../processed/audiovisual-tiktok.csv`, `songs-riddles-jaqaru.csv`, etc.).
-- **Notas:** alineación por oración; el texto puede provenir de fuentes heterogéneas y no
-  está necesariamente normalizado a la ortografía oficial (se conserva lo de la fuente).
+- **Origen:** 713 pares de la compilación de textos, cantos/adivinanzas y material
+  audiovisual (ver `../processed/audiovisual-tiktok.csv`, `songs-riddles-jaqaru.csv`, etc.)
+  **+ 1 502 ejemplos** del *Vocabulario Jaqaru‑Español* de Neli Belleza (frases
+  `jaqaru = glosa`, limpias y normalizadas al alfabeto oficial), añadidos con
+  `scripts/finalize_corpus_csv.py`.
+- **Notas:** alineación por oración. Los pares originales conservan el texto de su fuente;
+  los ejemplos del vocabulario están normalizados a la ortografía oficial.

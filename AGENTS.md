@@ -14,12 +14,17 @@ Jaqaru‑Español* de **Neli Belleza Castro**, del que se extraen lemas y ejempl
 data/raw/                         PDFs y capturas originales (NO se editan)
   belleza-vocabulario-jaqaru/     PDFs por fragmento (p<ini>-<fin>.pdf)
   tiktok/                         capturas de video
-data/processed/                   salidas
+data/processed/                   salidas intermedias (regenerables)
   belleza-vocabulario-jaqaru/     .txt y .csv por fragmento
   belleza-vocabulario-jaqaru.csv  corpus unificado (ids globales únicos)
+  belleza-vocabulario-jaqaru.clean.csv  limpio + normalizado (7 columnas)
   README.md                       catálogo de datasets
+data/final/                       datasets finales
+  jaqaru-ortography.csv           alfabeto oficial (39 grafemas)
+  jaqaru-vocabulary.csv           lemas (id,jqr,esp,pos)
+  jaqaru-digital-corpus.csv       corpus paralelo (jqr,esp)
 scripts/                          utilidades Python (2 espacios de sangría)
-prompts/                          especificaciones de extracción
+prompts/                          especificaciones de extracción y normalización
 docs/                             informes (excluido de git)
 ```
 
@@ -55,19 +60,34 @@ Informe de hallazgos y decisiones: `docs/extraction-vocabulary-report.md`.
 5. **Normalización ortográfica** (`scripts/normalize_vocab_csv.py`): aplica las
    equivalencias al alfabeto oficial sobre `jqr` (ty→tx, tr→cx, kh→k'', …), dejando
    `jqr_raw` intacto. Especificación: `prompts/normalization-vocabulary.md`.
+6. **Dataset final de lemas** (`scripts/finalize_vocab_csv.py`): filtra `entry_type=lemma`
+   y deja `id,jqr,esp,pos` → `data/final/jaqaru-vocabulary.csv`.
+7. **Corpus paralelo** (`scripts/finalize_corpus_csv.py`): filtra `entry_type=example` y
+   añade los pares `jqr,esp` al corpus existente (preserva los pares previos) →
+   `data/final/jaqaru-digital-corpus.csv`.
 
 Fragmentos: `p011-021, p022-040, p041-050, p051-062, p063-071, p072-085, p086-093,
 p094-103, p104-114, p115-129`.
 
-## Esquema del CSV de Belleza
+## Esquemas de CSV (todos UTF‑8 sin BOM, comillas dobles escapadas como `""`)
 
-`id,jqr_raw,esp_raw,pos,entry_type` (5 columnas, UTF‑8 sin BOM).
+**Por fragmento y unificado:** `id,jqr_raw,esp_raw,pos,entry_type` (5 columnas).
 
 - `id`: `<prefijo>-<nnn>` (3 dígitos) + subíndice `_a,_b…` solo si el lema tiene >1 fila.
   Prefijos glotales con `x`: `CH'→chx, TS'→tsx, TY'→tyx, TR'→trx, K'→kx, P'→px, Q'→qx, T'→tx`.
 - `entry_type`: `lemma` (acepción de un lema) o `example` (frase `jaqaru = glosa`; en estas
   filas `jqr_raw` = frase, `esp_raw` = traducción, `pos` vacío).
-- Comillas dobles escapadas como `""`.
+
+**Limpio** (`…clean.csv`): `id,jqr_raw,jqr,esp_raw,esp,pos,entry_type` — `jqr`/`esp` son
+versiones limpias y `jqr` además normalizada al alfabeto oficial (aspiradas `''`,
+glotalizadas `'`); `*_raw` quedan intactos como procedencia.
+
+**Finales:** `jaqaru-vocabulary.csv` = `id,jqr,esp,pos` (solo lemas) ·
+`jaqaru-digital-corpus.csv` = `jqr,esp` (pares paralelos) ·
+`jaqaru-ortography.csv` = `phoneme,ipa,type,serie,description` (alfabeto oficial,
+Resolución Directoral N° 0628‑2010‑ED).
+
+Leyenda de abreviaturas `pos` y siglas bibliográficas: `data/processed/README.md`.
 
 ## Gotchas (leer antes de tocar el pipeline)
 
@@ -111,11 +131,19 @@ print('prefijos',dict(collections.Counter(r[0].split('-')[0] for r in d)))
 EOF
 ```
 
-## Regenerar el corpus unificado
+## Regenerar todo el pipeline (de los PDFs a data/final)
 
 ```bash
-python scripts/merge_vocab_csv.py
-# lee data/processed/belleza-vocabulario-jaqaru/p<ini>-<fin>.csv (ordenado por página)
-# y escribe data/processed/belleza-vocabulario-jaqaru.csv con ids globales únicos
+# por cada fragmento:
+python scripts/pdf_to_text.py data/raw/belleza-vocabulario-jaqaru/p011-021.pdf
+python scripts/belleza_vocab_csv.py \
+  data/processed/belleza-vocabulario-jaqaru/p011-021.txt \
+  data/processed/belleza-vocabulario-jaqaru/p011-021.csv
+# luego, en orden:
+python scripts/merge_vocab_csv.py       # unificado con ids globales
+python scripts/clean_vocab_csv.py       # añade jqr/esp limpias
+python scripts/normalize_vocab_csv.py   # ortografía oficial sobre jqr
+python scripts/finalize_vocab_csv.py    # data/final/jaqaru-vocabulary.csv
+python scripts/finalize_corpus_csv.py   # añade ejemplos a data/final/jaqaru-digital-corpus.csv
 ```
 
