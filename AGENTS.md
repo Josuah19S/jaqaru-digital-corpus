@@ -13,7 +13,7 @@ Jaqaru‑Español* de **Neli Belleza Castro**, del que se extraen lemas y ejempl
 ```
 data/raw/                         PDFs y capturas originales (NO se editan)
   belleza-vocabulario-jaqaru/     PDFs por fragmento (p<ini>-<fin>.pdf)
-  tiktok/                         capturas de video
+  belleza-tiktok/                 capturas de video (cuenta de Neli Belleza)
 data/processed/                   salidas intermedias (regenerables)
   belleza-vocabulario-jaqaru/     .txt y .csv por fragmento
   belleza-vocabulario-jaqaru.csv  corpus unificado (ids globales únicos)

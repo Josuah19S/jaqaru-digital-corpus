@@ -1,6 +1,6 @@
 """Extrae el glosario bilingue del "Tesoro Jaqaru" a un CSV estructurado.
 
-    python scripts/extract_glosary_tesoro.py --input data/raw/glosario-tesoro-jaqaru.pdf --output data/processed/glosary-tesoro.csv
+    python scripts/extract_glosary_tesoro.py --input data/raw/payano-tesoro-nombres-jaqaru/glosario.pdf --output data/processed/glosary-tesoro.csv
 
 El PDF maqueta el glosario como una tabla de tres columnas SIN bordes ni
 separadores: las celdas solo se distinguen por su posicion horizontal.
@@ -31,7 +31,7 @@ except ImportError:
     sys.exit("Falta la dependencia 'pdfplumber'. Instalala con: pip install pdfplumber")
 
 
-DEFAULT_INPUT = Path("data/raw/glosario-tesoro-jaqaru.pdf")
+DEFAULT_INPUT = Path("data/raw/payano-tesoro-nombres-jaqaru/glosario.pdf")
 DEFAULT_OUTPUT = Path("data/processed/glosary-tesoro.csv")
 
 # Fronteras horizontales de las tres columnas, en puntos PDF. Medidas sobre el
