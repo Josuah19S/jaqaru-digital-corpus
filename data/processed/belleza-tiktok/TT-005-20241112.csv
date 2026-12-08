@@ -1,0 +1,9 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-005-20241112-1,Jatxaya,jatxaya,Cocinar,cocinar,v,lemma,"Encabezado: Tu, ña amruchatxi, jaqar yatxitna | Como se dice en Jaqaru ...",high,false
+TT-005-20241112-2,Qama,qama,Lavar,lavar,v,lemma,,high,false
+TT-005-20241112-3,Irpa,irpa,Llevar,llevar,v,lemma,,high,false
+TT-005-20241112-4,Apa,apa,Cargar,cargar,v,lemma,,high,false
+TT-005-20241112-5,Ach'qi,ach'qi,Tostar,tostar,v,lemma,,high,false
+TT-005-20241112-6,Saja,saja,Tejer,tejer,v,lemma,,high,false
+TT-005-20241112-7,Ch’ipi,ch'ipi,Pelar,pelar,v,lemma,,high,false
+TT-005-20241112-8,Ch’iki,ch'iki,Moler,moler,v,lemma,,high,false

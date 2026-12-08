@@ -1,0 +1,10 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-010-20241209-1,"Tu, ña amruchatxi, jaqar yatxitna","Tu, ña amruchatxi, jaqar yatxitna","Hola, como están, aprendamos Jaqaru","Hola, como están, aprendamos Jaqaru",sentence,example,Banner superior de saludo | Título de sección: Shutxintzt'a (Los pronombres),high,false
+TT-010-20241209-2,Na,na,Yo,yo,pron,lemma,pronombre,high,false
+TT-010-20241209-3,Juma,juma,Tú,tú,pron,lemma,pronombre,high,false
+TT-010-20241209-4,Upa,upa,Él/Ella,él/ella,pron,lemma,pronombre,high,false
+TT-010-20241209-5,Jiwsa,jiwsa,Nosotros(as) (incluyente),nosotros(as),pron,lemma,pronombre; incluyente,high,false
+TT-010-20241209-6,Nakuna,nakuna,Nosotros(as) (excluyente),nosotros(as),pron,lemma,pronombre; excluyente,high,false
+TT-010-20241209-7,Jumkuna,jumkuna,Ustedes,ustedes,pron,lemma,pronombre,high,false
+TT-010-20241209-8,Upkuna,upkuna,Ellos (as),ellos (as),pron,lemma,pronombre,high,false
+TT-010-20241209-9,Jiwskuna,jiwskuna,Nosotros(as),nosotros(as),pron,lemma,pronombre,high,false

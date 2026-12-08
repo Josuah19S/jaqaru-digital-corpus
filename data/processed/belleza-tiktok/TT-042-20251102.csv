@@ -1,0 +1,10 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-042-20251102-1,Warallaw jakaqa,Warallaw jakaqa,"La vida es hermosa, la vida es bonita","La vida es hermosa, la vida es bonita",sentence,example,,high,false
+TT-042-20251102-2,Pawl apkaq sakna: Warallaw jakaqa.,Pawl apkaq sakna: Warallaw jakaqa.,La abuela Paula decía: la vida es Hermosa.,La abuela Paula decía: la vida es Hermosa.,sentence,example,,high,false
+TT-042-20251102-3,Tx’aqmaychaw kukriq jakki.,Tx'aqmaychaw kukriq jakki.,La paloma vive triste nomas.,La paloma vive triste nomas.,sentence,example,,high,false
+TT-042-20251102-4,"Tutaq paqllaw wasawt""a.",Tutaq paqllaw wasawt''a.,Ayer camine toda la noche,Ayer camine toda la noche,sentence,example,,high,false
+TT-042-20251102-5,"Tu Apshu, ¿quwas q""antx""ur q""antx""ur ikkta?","Tu Apshu, ¿quwas q''antx''ur q''antx''ur ikkta?","Apshu, ¿Por qué duermes todo el día?","Apshu, ¿Por qué duermes todo el día?",sentence,example,,high,false
+TT-042-20251102-6,Waralla,waralla,"Bonito(a), hermoso(a) (usó nuestros abuelos)","bonito, hermoso",adj,lemma,usó nuestros abuelos,high,false
+TT-042-20251102-7,"Tx’aqmaya,",tx'aqmaya,tristeza (uso antiguo),tristeza,,lemma,uso antiguo,high,false
+TT-042-20251102-8,Paqilla,paqilla,toda la noche,toda la noche,,lemma,,high,false
+TT-042-20251102-9,Iki,iki,dormir,dormir,v,lemma,,high,false

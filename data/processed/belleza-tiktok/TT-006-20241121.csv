@@ -1,0 +1,12 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-006-20241121-1,Ishapa,ishapa,Escuchar,escuchar,v,lemma,"Encabezado: Sha, pa amruchatxi, jaqar yatxitna | Como se dice en Jaqaru ...",high,false
+TT-006-20241121-2,Jatza,jatza,Llorar,llorar,v,lemma,,high,false
+TT-006-20241121-3,Jajnatza,jajnatza,Bajar,bajar,v,lemma,,high,false
+TT-006-20241121-4,Jaychishi,jaychishi,Pelear,pelear,v,lemma,,high,false
+TT-006-20241121-5,Umt'a,umt'a,Beber,beber,v,lemma,,high,false
+TT-006-20241121-6,"P""uyu",p''uyu,Soplar,soplar,v,lemma,,high,false
+TT-006-20241121-7,Wala,wala,Correr,correr,v,lemma,,high,false
+TT-006-20241121-8,Ala,ala,Comprar,comprar,v,lemma,,high,false
+TT-006-20241121-9,Illtata,illtata,Despertar,despertar,v,lemma,,high,false
+TT-006-20241121-10,Iki,iki,Dormir,dormir,v,lemma,,high,false
+TT-006-20241121-11,Qillqt'a,qillqt'a,Leer,leer,v,lemma,,high,false

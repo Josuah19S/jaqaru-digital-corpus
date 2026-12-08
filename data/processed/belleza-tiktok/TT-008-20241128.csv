@@ -1,0 +1,12 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-008-20241128-1,"Amruchatxi, kuskach Jaqar yatxitna","Amruchatxi, kuskach jaqar yatxitna","Como están, aprendamos juntos Jaqaru","Como están, aprendamos juntos Jaqaru",sentence,example,Banner superior de saludo,high,false
+TT-008-20241128-2,Uta,uta,Casa,casa,s,lemma,Subtítulo: Qamishas jaqarn saktna ... | Como se dice en Jaqaru ...,high,false
+TT-008-20241128-3,Utnha,utnha,Mi casa,mi casa,s,lemma,Posesivo 1P singular (-nha),high,false
+TT-008-20241128-4,Utma,utma,Tu casa,tu casa,s,lemma,Posesivo 2P singular (-ma),high,false
+TT-008-20241128-5,"Utp""a",utp''a,Su casa,su casa,s,lemma,Posesivo 3P singular (-p''a),high,false
+TT-008-20241128-6,Utsa,utsa,Nuestra casa,nuestra casa,s,lemma,Posesivo 1P plural (-sa),high,false
+TT-008-20241128-7,Kacxa,kacxa,Manta,manta,s,lemma,,high,false
+TT-008-20241128-8,Kacxnha,kacxnha,Mi manta,mi manta,s,lemma,Posesivo 1P singular (-nha),high,false
+TT-008-20241128-9,Kacxma,kacxma,Tu manta,tu manta,s,lemma,Posesivo 2P singular (-ma),high,false
+TT-008-20241128-10,"Kacxp""a",kacxp''a,Su manta,su manta,s,lemma,Posesivo 3P singular (-p''a),high,false
+TT-008-20241128-11,Kacxsa,kacxsa,Nuestra manta,nuestra manta,s,lemma,Posesivo 1P plural (-sa),high,false

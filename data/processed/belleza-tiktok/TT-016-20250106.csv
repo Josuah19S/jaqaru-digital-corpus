@@ -1,0 +1,11 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-016-20250106-1,Jir paliri,Jir paliri,Vamos a comer,Vamos a comer,sentence,example,,high,false
+TT-016-20250106-2,Jir nuriri,Jir nuriri,Vamos a trabajar o hacer,Vamos a trabajar o hacer,sentence,example,,high,false
+TT-016-20250106-3,Jir jayriri,Jir jayriri,Vamos a bailar,Vamos a bailar,sentence,example,,high,false
+TT-016-20250106-4,Jir jaylltiri,Jir jaylltiri,Vamos a jugar,Vamos a jugar,sentence,example,,high,false
+TT-016-20250106-5,Jir qillqt’iri,Jir qillqt'iri,Vamos a leer,Vamos a leer,sentence,example,,high,false
+TT-016-20250106-6,Jir qamiri,Jir qamiri,Vamos a lavar,Vamos a lavar,sentence,example,,high,false
+TT-016-20250106-7,Jir wasiri,Jir wasiri,Vamos a caminar o pasear,Vamos a caminar o pasear,sentence,example,,high,false
+TT-016-20250106-8,Jir waliri,Jir waliri,Vamos a correr,Vamos a correr,sentence,example,,high,false
+TT-016-20250106-9,Jir illiri,Jir illiri,Vamos a mirar,Vamos a mirar,sentence,example,,high,false
+TT-016-20250106-10,Jira,jira,vamos a .......,vamos a .......,v,lemma,,high,false

@@ -1,0 +1,10 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-037-20250807-1,¿Qamshachawktasa?,¿Qamshachawktasa?,¿Cómo estás?,¿Cómo estás?,sentence,example,,high,false
+TT-037-20250807-2,"Kushukkt""wa",Kushukkt''wa,Estoy alegre,Estoy alegre,sentence,example,,high,false
+TT-037-20250807-3,"Ñakkt""wa",Ñakkt''wa,Estoy triste,Estoy triste,sentence,example,,high,false
+TT-037-20250807-4,"P""iñkt""wa",P''iñkt''wa,"Estoy enojado(a)","Estoy enojado(a)",sentence,example,,high,false
+TT-037-20250807-5,"Jatzkt""wa",Jatzkt''wa,Estoy llorando,Estoy llorando,sentence,example,,high,false
+TT-037-20250807-6,"Uskt""wa",Uskt''wa,Estoy enfermo,Estoy enfermo,sentence,example,,high,false
+TT-037-20250807-7,"Shaykuskt""wa",Shaykuskt''wa,"Estoy cansado(a)","Estoy cansado(a)",sentence,example,,high,false
+TT-037-20250807-8,"Amruwkt""wa",Amruwkt''wa,Estoy bien,Estoy bien,sentence,example,,high,false
+TT-037-20250807-9,yuya,yuya,emociones,emociones,,lemma,,high,false

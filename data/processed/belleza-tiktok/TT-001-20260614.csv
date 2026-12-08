@@ -1,0 +1,9 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-001-20260614-1,"MUJCHAT"" WASATNA",Mujchat'' wasatna,Caminemos despacio.,Caminemos despacio.,sentence,example,Tema: Kuyaykiri (verbo),high,false
+TT-001-20260614-2,"JIRKASA, URSHKIWA.","Jirkasa, urshkiwa.","Ya se hace tarde, vámonos ya.","Ya se hace tarde, vámonos ya.",sentence,example,Tema: Kuyaykiri (verbo),high,false
+TT-001-20260614-3,"UPAQ QULLQAT""KASW UJTQ""KI.",Upaq qullqat''kasw ujtq''ki.,Él regresa ya de Colca.,Él regresa ya de Colca.,sentence,example,Tema: Kuyaykiri (verbo),high,false
+TT-001-20260614-4,¡JALLUW PURIWI! UTARKAS JALURMA.,¡Jalluw puriwi! Utarkas jalurma.,¡Llegó la lluvia! Entra a la casa ya.,¡Llegó la lluvia! Entra a la casa ya.,sentence,example,Tema: Kuyaykiri (verbo),high,false
+TT-001-20260614-5,Wasa,wasa,(caminar),caminar,v,lemma,Etiqueta global en cabecera: Kuyaykiri (verbo),high,false
+TT-001-20260614-6,JIRA,jira,(IR),ir,v,lemma,Etiqueta global en cabecera: Kuyaykiri (verbo),high,false
+TT-001-20260614-7,"UJTQ""A",ujtq''a,(REGRESAR),regresar,v,lemma,Etiqueta global en cabecera: Kuyaykiri (verbo),high,false
+TT-001-20260614-8,JALURU,jaluru,(ENTRAR),entrar,v,lemma,Etiqueta global en cabecera: Kuyaykiri (verbo),high,false

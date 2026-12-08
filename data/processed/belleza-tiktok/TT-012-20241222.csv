@@ -1,0 +1,15 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-012-20241222-1,"Sha, pa, ¿amruchatxi? jaqar yatxitna","Sha, pa, ¿amruchatxi? jaqar yatxitna","Hola, ¿como estas? aprende jaqaru","Hola, ¿como estas? aprende jaqaru",sentence,example,,high,false
+TT-012-20241222-2,Qamish sipas arpayki,Qamish sipas arpayki,Como enamora a las señoritas,Como enamora a las señoritas,phrase,example,,high,false
+TT-012-20241222-3,"Llutap"" munkima",Llutap'' munkima,Te quiero mucho,Te quiero mucho,sentence,example,,high,false
+TT-012-20241222-4,K'umtxkimawa,K'umtxkimawa,"Te amo, te quiero","Te amo, te quiero",sentence,example,,high,false
+TT-012-20241222-5,Mucht' munkima,Mucht' munkima,Quiero besarte,Quiero besarte,sentence,example,,high,false
+TT-012-20241222-6,Wallqurpt munkima,Wallqurpt munkima,Te quiero abrazar,Te quiero abrazar,sentence,example,,high,false
+TT-012-20241222-7,Jay irpkima,Jay irpkima,Te llevo lejos,Te llevo lejos,sentence,example,,high,false
+TT-012-20241222-8,"Pans ut""nuqutankasa",Pans ut''nuqutankasa,Convivamos los dos ya,Convivamos los dos ya,sentence,example,,high,false
+TT-012-20241222-9,Muna,muna,Querer,querer,,lemma,,high,false
+TT-012-20241222-10,K'umtxa,k'umtxa,"Amar, querer","amar, querer",,lemma,,high,false
+TT-012-20241222-11,Mucht'a,mucht'a,Besar,besar,,lemma,,high,false
+TT-012-20241222-12,Wallqurpta,wallqurpta,Abrazar,abrazar,,lemma,,high,false
+TT-012-20241222-13,Irpa,irpa,Llevar,llevar,,lemma,,high,false
+TT-012-20241222-14,"Ut""nuqu",ut''nuqu,"Convivir (pareja), sentarse","convivir (pareja), sentarse",,lemma,,high,false

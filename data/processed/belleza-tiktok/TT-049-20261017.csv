@@ -1,0 +1,7 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-049-20261017-1,Urq wannushuwa. Jawch'ktaq jiwriwktawa.,Urq wannushuwa. Jawch'ktaq jiwriwktawa.,"La araña es de temer. Si te muerde, puedes morir.","La araña es de temer. Si te muerde, puedes morir.",sentence,example,,high,false
+TT-049-20261017-2,"¡Shaplluruq ajtz' shaqsh uruwa! Illk""isan wanktanwa.",¡Shaplluruq ajtz' shaqsh uruwa! Illk''isan wanktanwa.,¡La tarántula es una araña grande y peluda! ¡Nos asusta al verla!,¡La tarántula es una araña grande y peluda! ¡Nos asusta al verla!,sentence,example,,high,false
+TT-049-20261017-3,"Urunquylluq uk"" achp""w shiq'shich wasarqayki",Urunquylluq uk'' achp''w shiq'shich wasarqayki,La hormiga camina todos en fila,La hormiga camina todos en fila,sentence,example,,high,false
+TT-049-20261017-4,Uru,uru,Araña,araña,,lemma,,high,false
+TT-049-20261017-5,Shaplluru,shaplluru,tarantula,tarantula,,lemma,,high,false
+TT-049-20261017-6,Urunquyllu,urunquyllu,Hormiga,hormiga,,lemma,,high,false

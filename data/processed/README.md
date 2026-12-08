@@ -68,9 +68,22 @@ Las categorías compuestas se conservan juntas: `adj. y s.`, `s. y adj.`, `v. i.
   deducida comparándola con voces del quechua y del aimara altiplánico).
 - **`V.`** — véase (remisión; las entradas que son solo remisión se descartan).
 
+## Capturas de TikTok (belleza-tiktok)
+
+Fuente: `../raw/belleza-tiktok/TT-<nnn>-<AAAAMMDD>.png` (52 capturas de la cuenta de la lingüista Neli Belleza). Extracción con visión según `../prompts/extraction-tiktok.md`.
+
+| Archivo | Columnas | Contenido |
+|---|---|---|
+| `belleza-tiktok.csv` | `id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed` | Consolidado de las 52 capturas (429 filas: 156 `example` + 273 `lemma`) |
+| `belleza-tiktok/TT-<nnn>-<AAAAMMDD>.csv` | ídem | Un CSV por captura |
+
+- `jqr_raw` / `esp_raw` — verbatim (procedencia). `jqr` — normalizado al alfabeto oficial. `esp` — limpio y en minúsculas.
+- `entry_type` — `lemma` (palabra→glosa) o `example` (oración→traducción); en `example`, `pos` = `sentence`/`phrase`.
+- `pos` (solo `lemma`) usa las mismas abreviaturas del vocabulario (s, v, v. i., v. t., adj, adv, intj, pron, pron. rel., suf, pref, conj, p. e., onom, col.).
+- `confidence` (`high`/`medium`/`low`) y `reviewed` (revisión humana pendiente).
+
 ## Otros datasets
 
 - `glosary-tesoro.csv` — glosario del Tesoro Jaqaru (`jqr,esp`).
 - `songs-riddles-jaqaru.csv` — cantos y adivinanzas (`jqr,esp`).
 - `audiovisual-tiktok.csv` — corpus construido a partir de audiovisuales de TikTok (`jqr,esp`).
-- `tiktok/TT-*.txt` — transcripciones OCR por captura.

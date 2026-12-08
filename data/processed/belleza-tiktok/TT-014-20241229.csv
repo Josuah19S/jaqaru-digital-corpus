@@ -1,0 +1,13 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-014-20241229-1,Ujtxitx uta,Ujtxitx uta,Casa pequeña,Casa pequeña,phrase,example,,high,false
+TT-014-20241229-2,Ajtz’ uta,Ajtz' uta,Casa grande,Casa grande,phrase,example,,high,false
+TT-014-20241229-3,"Jask t""ara",Jask t''ara,Arada fácil,Arada fácil,phrase,example,,high,false
+TT-014-20241229-4,"Yacx"" t""ara",Yacx'' t''ara,Arada dura,Arada dura,phrase,example,,high,false
+TT-014-20241229-5,Janq’ wakcha,Janq' wakcha,Oveja blanca,Oveja blanca,phrase,example,,high,false
+TT-014-20241229-6,Tz’irar wakcha,Tz'irar wakcha,Oveja negra,Oveja negra,phrase,example,,high,false
+TT-014-20241229-7,Atxar ishi,Atxar ishi,Frazada vieja,Frazada vieja,phrase,example,,high,false
+TT-014-20241229-8,Machaq ishi,Machaq ishi,Frazada nueva,Frazada nueva,phrase,example,,high,false
+TT-014-20241229-9,Atz’ik uma,Atz'ik uma,Agua fría,Agua fría,phrase,example,,high,false
+TT-014-20241229-10,Juncx’ uma,Juncx' uma,Agua caliente,Agua caliente,phrase,example,,high,false
+TT-014-20241229-11,Amur qaylla,Amur qaylla,Niño bueno,Niño bueno,phrase,example,,high,false
+TT-014-20241229-12,Laq qaylla,Laq qaylla,Niño malo,Niño malo,phrase,example,,high,false

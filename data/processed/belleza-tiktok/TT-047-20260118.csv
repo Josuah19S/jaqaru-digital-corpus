@@ -1,0 +1,10 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-047-20260118-1,¿Amruchatxi?,¿Amruchatxi?,(¿Cómo estás?),¿Cómo estás?,sentence,example,,high,false
+TT-047-20260118-2,"Amruchawa, ¿qachiwta?, ¿quwas shutximqa?","Amruchawa, ¿qachiwta?, ¿quwas shutximqa?","(Yo estoy bien, ¿quién eres?, ¿cuál es tu nombre?)","Yo estoy bien, ¿quién eres?, ¿cuál es tu nombre?",sentence,example,,high,false
+TT-047-20260118-3,"Pajshiw shutxinhqa, ¿jumanqa?","Pajshiw shutxinhqa, ¿jumanqa?","(Mi nombre es Luna, ¿y el tuyo?)","Mi nombre es Luna, ¿y el tuyo?",sentence,example,,high,false
+TT-047-20260118-4,Nan Jusiw shutxinqa.,Nan Jusiw shutxinqa.,(Mi nombre es Jose),Mi nombre es Jose,sentence,example,,high,false
+TT-047-20260118-5,"Jusi, ¿qawitawtasa?","Jusi, ¿qawitawtasa?","(Jose, ¿de dónde eres?)","Jose, ¿de dónde eres?",sentence,example,,high,false
+TT-047-20260118-6,"Naq Qullqat"" jaqiwt""wa, ¿jumaqa?","Naq Qullqat'' jaqiwt''wa, ¿jumaqa?","(Yo soy de Colca, ¿y tú?)","Yo soy de Colca, ¿y tú?",sentence,example,,high,false
+TT-047-20260118-7,"Naq Ayshat""a.",Naq Ayshat''a.,(Yo soy de Aiza),Yo soy de Aiza,sentence,example,,high,false
+TT-047-20260118-8,"¿Pajshi, Qullqtx ujtawta?","¿Pajshi, Qullqtx ujtawta?","(¿Luna, viniste a Colca?)","¿Luna, viniste a Colca?",sentence,example,,high,false
+TT-047-20260118-9,"Jawilli, Jusi.","Jawilli, Jusi.","(Si, Jose)","Si, Jose",sentence,example,,high,false

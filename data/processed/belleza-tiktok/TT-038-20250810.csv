@@ -1,0 +1,11 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-038-20250810-1,"Usut"" yatxitna",Usut'' yatxitna,(aprendamos de enfermedad),Aprendamos de enfermedad,phrase,example,,high,false
+TT-038-20250810-2,Usu,usu,Enfermedad,enfermedad,,lemma,,high,false
+TT-038-20250810-3,Atz'ik usu,atz'ik usu,Gripe,gripe,,lemma,,high,false
+TT-038-20250810-4,Uqu,uqu,Tos,tos,,lemma,,high,false
+TT-038-20250810-5,Namp' usu,namp' usu,Dolor de cabeza,dolor de cabeza,,lemma,,high,false
+TT-038-20250810-6,Shim k'ama,shim k'ama,Dolor de muela,dolor de muela,,lemma,,high,false
+TT-038-20250810-7,Shim ñaqu,shim ñaqu,"Diente, muela cariado","diente, muela cariado",,lemma,,high,false
+TT-038-20250810-8,Tx'utxmaya,tx'utxmaya,Escalofrío,escalofrío,,lemma,,high,false
+TT-038-20250810-9,Mawllu,mawllu,Espinillas,espinillas,,lemma,,high,false
+TT-038-20250810-10,Tz'ak usu,tz'ak usu,"Dolor de hueso, osteoporosis","dolor de hueso, osteoporosis",,lemma,,high,false

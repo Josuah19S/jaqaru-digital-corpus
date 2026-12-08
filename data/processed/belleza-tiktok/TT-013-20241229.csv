@@ -1,0 +1,13 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-013-20241229-1,Amuru,amuru,"Bueno(a)",bueno,,lemma,,high,false
+TT-013-20241229-2,Laqa,laqa,"Malo(a)",malo,,lemma,,high,false
+TT-013-20241229-3,Jaski,jaski,Fácil,fácil,,lemma,,high,false
+TT-013-20241229-4,"Yacx""i",yacx''i,Duro,duro,,lemma,,high,false
+TT-013-20241229-5,Janq’u,janq'u,"Blanco(a)",blanco,,lemma,,high,false
+TT-013-20241229-6,Tz’irara,tz'irara,"Negro(a)",negro,,lemma,,high,false
+TT-013-20241229-7,Atxara,atxara,"Viejo(a)",viejo,,lemma,,high,false
+TT-013-20241229-8,Machaqa,machaqa,"Nuevo(a)",nuevo,,lemma,,high,false
+TT-013-20241229-9,Atz’iki,atz'iki,Frio,frio,,lemma,,high,false
+TT-013-20241229-10,Juncx’u,juncx'u,Caliente,caliente,,lemma,,high,false
+TT-013-20241229-11,Ujtxitxa,ujtxitxa,"Pequeño(a)",pequeño,,lemma,,high,false
+TT-013-20241229-12,Ajtz’a,ajtz'a,Grande,grande,,lemma,,high,false

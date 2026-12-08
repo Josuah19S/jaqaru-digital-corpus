@@ -1,0 +1,6 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-048-20260221-1,"Ña, Alija, ¿ayk watniwta?","Ña, Alija, ¿ayk watniwta?","(Aleja, ¿cuántos años tienes?)","Aleja, ¿cuántos años tienes?",sentence,example,"El trato entre mujeres en una conversación es Ña. Ña funciona como un vocativo afectuoso, similar a decir ""hermana"", ""compañera"" o ""amiga"".",high,false
+TT-048-20260221-2,"Ña, naq pichq cxunka pajan watniwt""wa. ¿Jumaqa?","Ña, naq pichq cxunka pajan watniwt''wa. ¿Jumaqa?",(Yo tengo 52 años. ¿Tu?),Yo tengo 52 años. ¿Tu?,sentence,example,,high,false
+TT-048-20260221-3,"Naq push cxunka pichqan watniwt""wa.",Naq push cxunka pichqan watniwt''wa.,(Yo tengo 45 años.),Yo tengo 45 años.,sentence,example,,high,false
+TT-048-20260221-4,"Ña, Alicha, uk""amkasa.","Ña, Alicha, uk''amkasa.","(Asi ya, Alicia.)","Asi ya, Alicia.",sentence,example,,high,false
+TT-048-20260221-5,"Jawill, ña.","Jawill, ña.","(Si, pues.)","Si, pues.",sentence,example,,high,false

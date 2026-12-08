@@ -1,0 +1,13 @@
+id,jqr_raw,jqr,esp_raw,esp,pos,entry_type,notes,confidence,reviewed
+TT-009-20241201-1,"Amruchatxi, kuskach Jaqar yatxitna","Amruchatxi, kuskach jaqar yatxitna","Como están, aprendamos juntos Jaqaru","Como están, aprendamos juntos Jaqaru",sentence,example,Banner superior de saludo,high,false
+TT-009-20241201-2,Irpa,irpa,Llevar,llevar,v,lemma,"Subtítulo: Qamishas jaqarn saktna ... | Como se dice en Jaqaru ... | Nota lingüística: -k indica tiempo presente",high,false
+TT-009-20241201-3,Irpki,irpki,Le lleva,le lleva,v,lemma,Tiempo presente (-k),high,false
+TT-009-20241201-4,Irpktma,irpktma,Te lleva,te lleva,v,lemma,Tiempo presente (-k),high,false
+TT-009-20241201-5,Irpkutu,irpkutu,Me lleva,me lleva,v,lemma,Tiempo presente (-k),high,false
+TT-009-20241201-6,Irpkushtu,irpkushtu,Nos lleva,nos lleva,v,lemma,Tiempo presente (-k),high,false
+TT-009-20241201-7,Irpkima,irpkima,Te llevo,te llevo,v,lemma,Tiempo presente (-k),high,false
+TT-009-20241201-8,"Irpkt""a",irpkt''a,Le llevo,le llevo,v,lemma,Tiempo presente (-k),high,false
+TT-009-20241201-9,Irpkuta,irpkuta,Me llevas,me llevas,v,lemma,Tiempo presente (-k),high,false
+TT-009-20241201-10,Irpkushta,irpkushta,Nos llevas,nos llevas,v,lemma,Tiempo presente (-k),high,false
+TT-009-20241201-11,Irpkta,irpkta,Le llevas,le llevas,v,lemma,Tiempo presente (-k),high,false
+TT-009-20241201-12,Irpktna,irpktna,Le llevamos,le llevamos,v,lemma,Tiempo presente (-k),high,false
