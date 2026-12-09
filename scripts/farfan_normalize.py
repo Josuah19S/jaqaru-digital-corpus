@@ -17,6 +17,9 @@ _REGLAS = [
   ("h", "j"),     # aplicada con lookbehind (?<![csn]) para no tocar ch/sh/nh
   ("e", "i"),
   ("o", "u"),
+  # tildes sobrevivientes del OCR de Farfán (la RD 0628-2010-ED no tiene é/ó)
+  ("é", "í"),
+  ("ó", "ú"),
 ]
 
 _H_SUELTA = re.compile(r"(?<![csnCSN])h")
@@ -51,6 +54,8 @@ if __name__ == "__main__":
     ("ñamp'an", "ñamp'an"),
     ("Shukipha", "Shukip''a"),
     ("señalayt'inna", "siñalayt'inna"),  # prestamo adaptado a 3 vocales
+    ("alóskámyawa", "alúskámyawa"),       # tilde OCR sobre o; el á se conserva
+    ("Ókashu", "Úkashu"),                # mayuscula se conserva
   ]
   fallos = 0
   for entrada, esperado in pruebas:

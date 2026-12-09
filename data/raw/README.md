@@ -32,7 +32,7 @@ homónima `apellidoautor-titulo/`.
 
 ## Capturas de video
 
-- `belleza-tiktok/TT-<nnn>-<AAAAMMDD>.png` — 53 capturas de la cuenta de TikTok de
+- `belleza-tiktok/TT-<nnn>-<AAAAMMDD>.png` — 52 capturas de la cuenta de TikTok de
   la lingüista Neli Belleza (2024–2026), para transcripción (OCR + revisión) con
   `scripts/ocr_processor.py`.
 

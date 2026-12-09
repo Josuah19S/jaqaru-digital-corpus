@@ -17,6 +17,29 @@ Python 3.12+ (`.venv/`), sangría de 2 espacios, comentarios en español.
 
 Los pasos 4–6 aceptan `--in`/`--out` para otras rutas.
 
+## Pipeline nueva data (Farfán + Tesoro) y ensamblado
+
+| Script | Entrada | Salida | Qué hace |
+|---|---|---|---|
+| `farfan_vol{1,2,3}.py` | `data/raw/farfan-textos-…-{N}.pdf` | `data/processed/farfan-textos/vol{N}.*.csv` | Post-OCR conservador + segmentación X.1/X.2/X.3 + alineación por unidad numerada (aligned/gloss/monolingual; vol3 añade lemas-glosario) |
+| `payano_tesoro_glosario.py` | `data/raw/payano-tesoro-…/glosario.pdf` | `data/processed/payano-tesoro/glosario.csv` | Glosario del Tesoro con esquema nuevo (`id,source,jqr_raw,jqr,esp,pos`) |
+| `farfan_normalize.py` | texto jaqaru de Farfán | — | Normalización Farfán→alfabeto oficial (`h`→`j`, `e`→`i`, `o`→`u`, `é`→`í`, `ó`→`ú`, `th`→`t''`…); utilizable como módulo (`from farfan_normalize import normalize_farfan`) |
+| `curate_final.py` | filas de los datasets finales | filas curadas | Curación aprobada (2026-12-09) para un lado `jqr` sin vocales e/o: divide el separador de variantes de Belleza `" o "` en filas `-v2`, corrige la glosa española que contaminaba el lado jaqaru, intercambia los numerales tiktok invertidos y excluye préstamos/topónimos/filas rotas; la aplica el ensamblador antes del dedup (`from curate_final import aplicar_curacion`) |
+
+```bash
+# 1. Por volumen de Farfán (post-OCR + alineación)
+python scripts/farfan_vol1.py   # ídem vol2 y vol3
+
+# 2. Tesoro de Payano
+python scripts/payano_tesoro_glosario.py
+
+# 3. Ensamblado de TODOS los finales (normalización, filtros, dedup, source/reviewed)
+jupyter nbconvert --to notebook --execute --inplace notebooks/build_final.ipynb
+```
+
+Los `finalize_*.py` quedan como flujo legacy de solo-Belleza; el ensamblador oficial
+de los datasets finales es `notebooks/build_final.ipynb`.
+
 ## Pipeline del Vocabulario (Neli Belleza)
 
 Orden de ejecución completo de los PDFs de `data/raw/belleza-vocabulario-jaqaru/` al dataset final:
@@ -56,11 +79,13 @@ python scripts/finalize_corpus_csv.py
 
 ## Otros scripts
 
-- `extract_glosary_tesoro.py` — extrae el glosario del Tesoro Jaqaru → `data/processed/glosary-tesoro.csv` (`jqr,esp`).
+- `ocr_processor.py` — OCR de las capturas TikTok (`data/raw/belleza-tiktok/`).
 - `socialmedia-downloader.py` — descarga de videos/capturas con yt-dlp.
+- `extract_glosary_tesoro.py` — **superseded** por `payano_tesoro_glosario.py`.
 
 ## Referencias
 
 - Reglas de extracción: `../prompts/extraction-vocabulary.md`
-- Equivalencias de normalización: `../prompts/normalization-vocabulary.md`
+- Equivalencias de normalización (Belleza): `../prompts/normalization-vocabulary.md`
+- Equivalencias de normalización (Farfán): `../prompts/normalization-farfan.md`
 - Guía general del repo: `../AGENTS.md`

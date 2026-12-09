@@ -82,8 +82,37 @@ Fuente: `../raw/belleza-tiktok/TT-<nnn>-<AAAAMMDD>.png` (52 capturas de la cuent
 - `pos` (solo `lemma`) usa las mismas abreviaturas del vocabulario (s, v, v. i., v. t., adj, adv, intj, pron, pron. rel., suf, pref, conj, p. e., onom, col.).
 - `confidence` (`high`/`medium`/`low`) y `reviewed` (revisión humana pendiente).
 
+## Farfán — Textos del Haqe-aru o Kawki (farfan-textos)
+
+Fuente: `../raw/farfan-textos-haqe-aru-kawki-{1,2,3}.pdf` (1945–1948; relatos de Tupe=jaqaru
+y Cachuy=kawki). Pipeline: `scripts/farfan_vol{1,2,3}.py` (post-OCR + segmentación por
+relato X.1 original / X.2 traducción literal / X.3 traducción libre + alineación por
+unidad numerada). Informes: `docs/farfan/`.
+
+| Archivo | Columnas | Contenido |
+|---|---|---|
+| `farfan-textos/vol{N}.txt` | — | Texto crudo del PDF (capa OCR) |
+| `farfan-textos/vol{N}.aligned.csv` | `unit_id,relato,lang,type,jqr_raw,esp_raw,notes` | Pares X.1↔X.3 (`lang`: jqr/kawki/undetermined) |
+| `farfan-textos/vol{N}.gloss.csv` | `unit_id,jqr_raw,gloss_raw,notes` | Glosas X.1↔X.2 |
+| `farfan-textos/vol{N}.monolingual.csv` | `unit_id,relato,lang,jqr_raw,notes` | Unidades sin par |
+| `farfan-textos/vol3.lemas-glosario.csv` | `esp,jqr,kawki` | Glosarios comparativos trilingües (~64 entradas) |
+| `farfan-textos/vol{N}.footnotes.txt` | — | Notas al pie apartadas por el post-OCR |
+
+- `unit_id` = `vN-tNN-uNNN` (volumen-relato-unidad); `notes` = `doubtful-ocr` cuando aplica.
+- `lang=undetermined` NO pasa a finales (relatos t2 y t3 del vol. 1, t15 del vol. 3).
+
+## Payano — Tesoro de nombres jaqaru (payano-tesoro)
+
+Fuente: `../raw/payano-tesoro-nombres-jaqaru/glosario.pdf`. Pipeline:
+`scripts/payano_tesoro_glosario.py`. Informe: `docs/payano/extraction.md`.
+
+| Archivo | Columnas | Contenido |
+|---|---|---|
+| `payano-tesoro/glosario.csv` | `id,source,jqr_raw,jqr,esp,pos` | 209 lemas (`pt-###`); ortografía ya oficial (solo `"`→`''`); `pos` vacío (la fuente no indica categoría) |
+
 ## Otros datasets
 
-- `glosary-tesoro.csv` — glosario del Tesoro Jaqaru (`jqr,esp`).
+- `glosary-tesoro.csv` — **superseded** por `payano-tesoro/glosario.csv` (los lemas del
+  Tesoro van al vocabulary, no al corpus).
 - `songs-riddles-jaqaru.csv` — cantos y adivinanzas (`jqr,esp`).
 - `audiovisual-tiktok.csv` — corpus construido a partir de audiovisuales de TikTok (`jqr,esp`).

@@ -13,6 +13,8 @@ quedan raw). No traduce ni reordena: solo sustituye grafías.
 | `h` suelta (no en `ch`/`sh`/`nh`) | `j` | Alta | `haqe`→`jaqi`, `haylla-`→`jaylla-`, `chuhchu`→`chujchu`, `Halshk-`→`jalshu` |
 | `e` | `i` | Alta | oficial = 3 vocales (i/a/u); `haqe`→`jaqi` |
 | `o` | `u` | Alta | `Urqo`→`urqu`, `atuqo`→`atuqu` |
+| `é` | `í` | Alta | tildes sobrevivientes del OCR (`alóskámyawa`→`alúskámyawa`); el alfabeto oficial no tiene é/ó |
+| `ó` | `ú` | Alta | ídem (`Ókashu`→`Úkashu`) |
 | `th` | `t''` | Decisión del autor | regla de Belleza por analogía; ⚠️ la evidencia directa (`hayllatha`→`jayllata`) apunta a `t` — pendiente de validar con la lingüista |
 | `ph` / `kh` / `qh` | `p''` / `k''` / `q''` | Media (analogía Belleza) | poca evidencia directa (`Shukipha`) |
 | `chh` | `ch''` | Media (analogía Belleza) | — |
@@ -22,7 +24,7 @@ quedan raw). No traduce ni reordena: solo sustituye grafías.
 
 1. Dígrafos, el más largo primero: `chh` → `ph` → `kh` → `qh` → `th`.
 2. `h` suelta → `j` con lookbehind negativo `(?<![csn])h` (NO tocar `ch`, `sh`, `nh`).
-3. Vocales: `e`→`i`, `o`→`u`.
+3. Vocales: `e`→`i`, `o`→`u`, `é`→`í`, `ó`→`ú`.
 
 ### CASOS ABIERTOS (se dejan tal como quedan; revisión con la lingüista)
 

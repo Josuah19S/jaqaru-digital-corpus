@@ -91,10 +91,14 @@ Especificaciones: `prompts/normalization-farfan.md`. Informes: `docs/farfan/`, `
 2. **Tesoro de Payano** (`scripts/payano_tesoro_glosario.py`): glosario →
    `data/processed/payano-tesoro/glosario.csv` (`id,source,jqr_raw,jqr,esp,pos`).
 3. **Normalización Farfán** (`scripts/farfan_normalize.py`): `h`→`j`, `e`→`i`, `o`→`u`,
-   `th`→`t''`, dígrafos aspirados — SOLO texto jaqaru (el kawki queda RAW).
+   `é`→`í`, `ó`→`ú`, `th`→`t''`, dígrafos aspirados — SOLO texto jaqaru (el kawki queda RAW).
 4. **Ensamblado** (`notebooks/build_final.ipynb`): lee `processed/`, normaliza, filtra
-   `lang=undetermined` y ruido, dedup exacto normalizado y produce los finales con
-   `source` y `reviewed=false`.
+   `lang=undetermined` y ruido, aplica la **curación** (`scripts/curate_final.py`,
+   aprobada 2026-12-09: divide el separador de variantes de Belleza `" o "` en filas
+   `-v2`, corrige la glosa española que contaminaba el lado jaqaru, intercambia los
+   numerales tiktok invertidos, excluye préstamos/topónimos/filas rotas), dedup exacto
+   normalizado y produce los finales con `source` y `reviewed=false`. La compuerta
+   final verifica **0 vocales e/o/é/ó** en el lado `jqr` de los datasets jaqaru.
 
 Reglas clave: `lang=undetermined` NO entra a finales; el material kawki va RAW a sus
 propios CSV; `reviewed=false` hasta el pase humano con la lingüista.
@@ -145,7 +149,8 @@ Leyenda de abreviaturas `pos` y siglas bibliográficas: `data/processed/README.m
   Tesoro van a vocabulary, no al corpus).
 - `scripts/extract_glosary_tesoro.py` (superseded), `scripts/ocr_processor.py` (OCR de
   capturas TikTok), `scripts/socialmedia-downloader.py`, `scripts/farfan_vol{1,2,3}.py`,
-  `scripts/payano_tesoro_glosario.py`, `scripts/farfan_normalize.py`.
+  `scripts/payano_tesoro_glosario.py`, `scripts/farfan_normalize.py`,
+  `scripts/curate_final.py` (curación de finales aplicada por el ensamblador).
 
 ## Convenciones de código
 
