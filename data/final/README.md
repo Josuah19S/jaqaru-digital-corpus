@@ -13,8 +13,20 @@ pares jaqaru-español las columnas `jqr`/`esp` están alineadas 1:1 por fila.
 | Archivo | Columnas | Filas | Contenido |
 |---|---|---:|---|
 | `jaqaru-ortography.csv` | `phoneme,ipa,type,serie,description` | 39 | Alfabeto oficial (inventario fonológico) |
-| `jaqaru-vocabulary.csv` | `id,jqr,esp,pos` | 6 892 | Léxico jaqaru-español con categoría gramatical |
-| `jaqaru-digital-corpus.csv` | `jqr,esp` | 2 215 | Corpus paralelo jaqaru-español (oraciones/textos) |
+| `jaqaru-vocabulary.csv` | `id,source,jqr,esp,pos` | 7 146 | **Solo lemas** jaqaru-español |
+| `jaqaru-digital-corpus.csv` | `id,source,jqr,esp,type,reviewed` | 2 121 | **Solo ejemplos/oraciones** (corpus paralelo) |
+| `jaqaru-gloss.csv` | `id,source,lang,jqr,gloss,reviewed` | 150 | Glosas morfema a morfema de Farfán (lang=jqr) |
+| `jaqaru-monolingual.csv` | `id,source,lang,jqr,reviewed` | 18 | Texto monolingüe jaqaru de Farfán |
+| `kawki-digital-corpus.csv` | `id,source,jqr,esp,type,reviewed` | 42 | Corpus paralelo kawki-español (ortografía RAW) |
+| `kawki-vocabulary.csv` | `id,source,jqr,esp,pos` | 63 | Glosario comparativo Farfán, columna kawki (RAW) |
+
+**División de roles:** `jaqaru-vocabulary.csv` contiene SOLO lemas y
+`jaqaru-digital-corpus.csv` SOLO ejemplos y oraciones; un mismo par no aparece en ambos.
+Los 209 lemas del *Tesoro de Payano* van al vocabulary (decisión D7), no al corpus.
+
+Todos los datasets con columna `reviewed` llevan `reviewed=false`: pendiente de revisión
+humana (ver `docs/farfan/quality.md`). El ensamblador es
+`notebooks/build_final.ipynb`.
 
 ---
 
@@ -27,7 +39,7 @@ Alfabeto oficial del jaqaru: **39 grafemas** con su transcripción AFI, clase y 
 | `phoneme` | Grafema oficial (p. ej. `ch`, `p''`, `p'`) |
 | `ipa` | Transcripción AFI entre barras (p. ej. `/t͡ʃ/`, `/pʰ/`, `/pʼ/`) |
 | `type` | Clase: vocal, oclusiva, africada, fricativa, nasal, lateral, vibrante, semiconsonante |
-| `serie` | sSmple / aspirada (`''`) / glotalizada (`'`) |
+| `serie` | simple / aspirada (`''`) / glotalizada (`'`) |
 | `description` | Descripción articulatoria en español |
 
 - **Reparto:** 23 `simple`, 8 `aspirada`, 8 `glotalizada`.
@@ -37,52 +49,86 @@ Alfabeto oficial del jaqaru: **39 grafemas** con su transcripción AFI, clase y 
 
 ## `jaqaru-vocabulary.csv`
 
-Léxico jaqaru→español con categoría gramatical.
+Léxico jaqaru→español con categoría gramatical. **7 146 lemas** (solo lemas; sin
+ejemplos).
 
 | Columna | Descripción |
 |---|---|
-| `id` | identificador del lema (`<prefijo>-<nnn>`, p. ej. `a-001`) |
+| `id` | identificador del lema (`<prefijo>-<nnn>`; Belleza conserva sus ids, p. ej. `a-001`; Payano `pt-###`; Farfán `fc-###`) |
+| `source` | `belleza-vocabulario` \| `payano-tesoro` \| `farfan-textos` |
 | `jqr` | término en jaqaru |
 | `esp` | glosa en español |
-| `pos` | categoría gramatical (abreviaturas abajo) |
+| `pos` | categoría gramatical (abreviaturas abajo; vacío en Payano y Farfán) |
 
-- **Estado:** **6 892 lemas** (solo filas `lemma`; sin ejemplos ni columnas `*_raw`).
-- **Origen:** extracción del *Vocabulario Jaqaru‑Español* de Neli Belleza, limpiado y
-  normalizado al alfabeto oficial (`../processed/belleza-vocabulario-jaqaru.clean.csv`,
-  generado con `scripts/finalize_vocab_csv.py`).
-- **Categorías (`pos`):**
-  - `s.` sustantivo
-  - `v.` verbo
-  - `v. i.` verbo intransitivo
-  - `v. t.` verbo transitivo
-  - `adj.` adjetivo
-  - `adv.` adverbio
-  - `intj.` interjección
-  - `pron.` pronombre
-  - `pron. rel.` pronombre relativo
-  - `suf.` sufijo
-  - `pref.` prefijo
-  - `conj.` conjunción
-  - `p. e.` palabra especial
-  - `onom.` onomatopeya
-  - `col.` coloquial
-  - `Forma rec.` forma reconstituida.
-
-Leyenda completa: `../processed/README.md`.
+- **6 879** lemas del *Vocabulario Jaqaru‑Español* de Neli Belleza (normalizado al
+  alfabeto oficial; 13 duplicados exactos eliminados).
+- **203** lemas del *Tesoro de la Lengua Jaqaru* (M. J. Payano; 209 en origen, 6
+  duplicados eliminados). Antes iban al corpus; decisión D7 los mueve aquí.
+- **64** lemas del glosario comparativo de Farfán (col. jaqaru, normalizada con
+  `scripts/farfan_normalize.py`).
+- **Categorías (`pos`):** `s.` sustantivo, `v.` verbo, `v. i.` intransitivo, `v. t.`
+  transitivo, `adj.` adjetivo, `adv.` adverbio, `intj.` interjección, `pron.` pronombre,
+  `pron. rel.` relativo, `suf.` sufijo, `pref.` prefijo, `conj.` conjunción, `p. e.`
+  palabra especial, `onom.` onomatopeya, `col.` coloquial, `Forma rec.` reconstituida.
+  Leyenda completa: `../processed/README.md`.
 
 ## `jaqaru-digital-corpus.csv`
 
-Corpus **paralelo jaqaru→español** (oraciones y textos), **2 215 pares**.
+Corpus **paralelo jaqaru→español**, **2 121 pares** (solo ejemplos y oraciones).
 
 | Columna | Descripción |
 |---|---|
-| `jqr` | segmento en jaqaru (origen) |
-| `esp` | traducción en español (destino) |
+| `id` | Belleza conserva sus ids; TikTok `tt-###`; cantos/adivinanzas `sr-###`; Farfán `unit_id` (`vN-tNN-uNNN`) |
+| `source` | `belleza-vocabulario` \| `belleza-tiktok` \| `songs-riddles` \| `farfan-textos` |
+| `jqr` | segmento en jaqaru (Farfán normalizado al alfabeto oficial) |
+| `esp` | traducción en español |
+| `type` | `phrase` (ejemplos Belleza, TikTok) \| `sentence` (Farfán) \| `song` \| `riddle` |
+| `reviewed` | `false` en todas las filas (pendiente de revisión) |
 
-- **Origen:** 713 pares de la compilación de textos, cantos/adivinanzas y material
-  audiovisual (ver `../processed/audiovisual-tiktok.csv`, `songs-riddles-jaqaru.csv`, etc.)
-  **+ 1 502 ejemplos** del *Vocabulario Jaqaru‑Español* de Neli Belleza (frases
-  `jaqaru = glosa`, limpias y normalizadas al alfabeto oficial), añadidos con
-  `scripts/finalize_corpus_csv.py`.
-- **Notas:** alineación por oración. Los pares originales conservan el texto de su fuente;
-  los ejemplos del vocabulario están normalizados a la ortografía oficial.
+- **1 476** ejemplos del *Vocabulario* de Belleza (frases `jaqaru = glosa`, normalizadas).
+- **434** pares del material audiovisual TikTok de Neli Belleza.
+- **60** líneas de cantos y adivinanzas (el `type` song/riddle se asigna por contenido:
+  fórmula «¿Que cosa es eso?» / «Adivina» → `riddle`).
+- **151** oraciones de los textos de Farfán (1945‑1948), `lang=jqr`, jaqaru normalizado
+  con `scripts/farfan_normalize.py`.
+- Dedup exacto normalizado (clave NFKC+minúsculas); 57 duplicados eliminados.
+
+## `jaqaru-gloss.csv`
+
+Glosas de Farfán (glosa palabra a palabra / morfema a morfema), **solo `lang=jqr`**.
+
+| Columna | Descripción |
+|---|---|
+| `id` | `unit_id` de Farfán (`vN-tNN-uNNN`) |
+| `source` | `farfan-textos` |
+| `lang` | `jqr` (constante) |
+| `jqr` | segmento jaqaru normalizado al alfabeto oficial |
+| `gloss` | glosa RAW de Farfán |
+| `reviewed` | `false` |
+
+- **150 filas.** Las glosas kawki (41), las `undetermined` (32) y las 33 sin par aligned
+  quedan en `../processed/farfan-textos/vol*.gloss.csv` (ver `docs/farfan/quality.md`).
+
+## `jaqaru-monolingual.csv`
+
+Texto monolingüe jaqaru de Farfán (sin traducción), **solo `lang=jqr`**: **18 filas**
+(6 del vol2, 12 del vol3). Columnas `id,source,lang,jqr,reviewed`; `jqr` normalizado.
+
+## `kawki-digital-corpus.csv`
+
+Corpus paralelo **kawki→español**: **42 oraciones** del vol3 de Farfán con
+`lang=kawki`. Mismo esquema que `jaqaru-digital-corpus.csv`. El kawki queda en
+**ortografía RAW de Farfán** (la normalización `farfan_normalize.py` es solo para
+jaqaru).
+
+## `kawki-vocabulary.csv`
+
+Glosario comparativo de Farfán, **columna kawki**: **63 entradas** (RAW, `pos` vacío).
+Ids `kc-###`, `source=farfan-textos`; `esp` es la glosa española del glosario
+comparativo. La columna jaqaru de ese mismo glosario está en `jaqaru-vocabulary.csv`
+(ids `fc-###`).
+
+---
+
+Notas de ensamblado, dedup, compuertas de calidad y deltas:
+`docs/farfan/quality.md`.

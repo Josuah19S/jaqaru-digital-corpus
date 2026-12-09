@@ -7,6 +7,8 @@ Guía para agentes de IA (y personas) que trabajen en este repositorio.
 Repositorio de tesis para compilar textos en **jaqaru** y construir un **corpus
 paralelo español–jaqaru**. La fuente léxica principal es el *Vocabulario
 Jaqaru‑Español* de **Neli Belleza Castro**, del que se extraen lemas y ejemplos a CSV.
+Se ampliaron las fuentes: relatos de **Farfán** (1945–1948; variedades jaqaru de Tupe
+y **kawki** de Cachuy, que NO se mezclan) y glosario del *Tesoro* de **Payano**.
 
 ## Estructura
 
@@ -19,13 +21,21 @@ data/processed/                   salidas intermedias (regenerables)
   belleza-vocabulario-jaqaru.csv  corpus unificado (ids globales únicos)
   belleza-vocabulario-jaqaru.clean.csv  limpio + normalizado (7 columnas)
   README.md                       catálogo de datasets
-data/final/                       datasets finales
+data/final/                       datasets finales (ver data/final/README.md)
+  jaqaru-vocabulary.csv           lemas (id,source,jqr,esp,pos) — SOLO lemas
+  jaqaru-digital-corpus.csv       pares paralelos (id,source,jqr,esp,type,reviewed)
+  jaqaru-gloss.csv                glosas morfológicas X.1↔X.2 de Farfán
+  jaqaru-monolingual.csv          texto jaqaru sin traducción
+  kawki-digital-corpus.csv        pares kawki RAW (sin normalizar)
+  kawki-vocabulary.csv            lemas kawki RAW
   jaqaru-ortography.csv           alfabeto oficial (39 grafemas)
-  jaqaru-vocabulary.csv           lemas (id,jqr,esp,pos)
-  jaqaru-digital-corpus.csv       corpus paralelo (jqr,esp)
+data/processed/farfan-textos/     vol{1,2,3}.{aligned,gloss,monolingual}.csv
+data/processed/payano-tesoro/      glosario.csv (id,source,jqr_raw,jqr,esp,pos)
+notebooks/                        notebook ensamblador (build_final.ipynb)
 scripts/                          utilidades Python (2 espacios de sangría)
 prompts/                          especificaciones de extracción y normalización
-docs/                             informes (excluido de git)
+docs/                             informes POR AUTOR (belleza/, farfan/, hardman/, payano/) — EN git
+temp/                             material de referencia/borrador — FUERA de git
 ```
 
 ## Entorno
@@ -38,7 +48,7 @@ docs/                             informes (excluido de git)
 ## Pipeline principal — Vocabulario de Belleza
 
 Especificación de las reglas: `prompts/extraction-vocabulary.md`.
-Informe de hallazgos y decisiones: `docs/extraction-vocabulary-report.md`.
+Informe de hallazgos y decisiones (referencia): `temp/extraction-vocabulary-report.md`.
 
 1. **PDF → texto**
    ```bash
@@ -69,6 +79,26 @@ Informe de hallazgos y decisiones: `docs/extraction-vocabulary-report.md`.
 Fragmentos: `p011-021, p022-040, p041-050, p051-062, p063-071, p072-085, p086-093,
 p094-103, p104-114, p115-129`.
 
+## Pipeline nueva data — Farfán, Tesoro y ensamblado
+
+Especificaciones: `prompts/normalization-farfan.md`. Informes: `docs/farfan/`, `docs/payano/`.
+
+1. **Inventario + extracción + alineación** (`scripts/farfan_vol{1,2,3}.py`, uno por volumen):
+   PDF (capa OCR, pdfminer) → post-OCR conservador → segmentación por relato
+   (X.1 original · X.2 traducción literal · X.3 traducción libre) → alineación por
+   unidad numerada → `data/processed/farfan-textos/vol{N}.{aligned,gloss,monolingual}.csv`
+   (+ `vol3.lemas-glosario.csv`: glosarios trilingües español/jaqaru/kawki).
+2. **Tesoro de Payano** (`scripts/payano_tesoro_glosario.py`): glosario →
+   `data/processed/payano-tesoro/glosario.csv` (`id,source,jqr_raw,jqr,esp,pos`).
+3. **Normalización Farfán** (`scripts/farfan_normalize.py`): `h`→`j`, `e`→`i`, `o`→`u`,
+   `th`→`t''`, dígrafos aspirados — SOLO texto jaqaru (el kawki queda RAW).
+4. **Ensamblado** (`notebooks/build_final.ipynb`): lee `processed/`, normaliza, filtra
+   `lang=undetermined` y ruido, dedup exacto normalizado y produce los finales con
+   `source` y `reviewed=false`.
+
+Reglas clave: `lang=undetermined` NO entra a finales; el material kawki va RAW a sus
+propios CSV; `reviewed=false` hasta el pase humano con la lingüista.
+
 ## Esquemas de CSV (todos UTF‑8 sin BOM, comillas dobles escapadas como `""`)
 
 **Por fragmento y unificado:** `id,jqr_raw,esp_raw,pos,entry_type` (5 columnas).
@@ -82,9 +112,12 @@ p094-103, p104-114, p115-129`.
 versiones limpias y `jqr` además normalizada al alfabeto oficial (aspiradas `''`,
 glotalizadas `'`); `*_raw` quedan intactos como procedencia.
 
-**Finales:** `jaqaru-vocabulary.csv` = `id,jqr,esp,pos` (solo lemas) ·
-`jaqaru-digital-corpus.csv` = `jqr,esp` (pares paralelos) ·
-`jaqaru-ortography.csv` = `phoneme,ipa,type,serie,description` (alfabeto oficial,
+**Finales** (detalle en `data/final/README.md`): `jaqaru-vocabulary.csv` =
+`id,source,jqr,esp,pos` (solo lemas: Belleza + Tesoro + glosario Farfán) ·
+`jaqaru-digital-corpus.csv` = `id,source,jqr,esp,type,reviewed` (solo ejemplos) ·
+`jaqaru-gloss.csv` = glosas morfológicas X.1↔X.2 · `jaqaru-monolingual.csv` = texto
+jaqaru sin par · `kawki-digital-corpus.csv` y `kawki-vocabulary.csv` = material kawki
+RAW · `jaqaru-ortography.csv` = `phoneme,ipa,type,serie,description` (alfabeto oficial,
 Resolución Directoral N° 0628‑2010‑ED).
 
 Leyenda de abreviaturas `pos` y siglas bibliográficas: `data/processed/README.md`.
@@ -101,14 +134,18 @@ Leyenda de abreviaturas `pos` y siglas bibliográficas: `data/processed/README.m
   (`sola-mente`, `exa-minar`), restos de sigla `TMX-JCT`, y prosa editorial dentro de
   artículos de sufijo (`-ma`, `-na (6)`, `-pha (3)`, `-qutru`). Están documentados en §9
   del informe.
-- Ignorar/editar solo lo necesario; `.gitignore` excluye `.venv/`, `.claude/`, `docs/`, `env/`.
+- Ignorar/editar solo lo necesario; `.gitignore` excluye `.venv/`, `.claude/`, `temp/`.
+  `docs/` SÍ se commitea (informes por autor).
 
 ## Otros datasets y scripts
 
-- `data/processed/glosary-tesoro.csv`, `songs-riddles-jaqaru.csv`, `audiovisual-tiktok.csv`
-  — todos con cabecera `jqr,esp`.
-- `scripts/extract_glosary_tesoro.py`, `scripts/ocr_processor.py` (OCR de capturas TikTok),
-  `scripts/socialmedia-downloader.py`.
+- `data/processed/songs-riddles-jaqaru.csv`, `audiovisual-tiktok.csv` — cabecera `jqr,esp`;
+  entran al corpus vía el notebook (source=songs-riddles / belleza-tiktok).
+  `glosary-tesoro.csv` quedó superseded por `payano-tesoro/glosario.csv` (los lemas del
+  Tesoro van a vocabulary, no al corpus).
+- `scripts/extract_glosary_tesoro.py` (superseded), `scripts/ocr_processor.py` (OCR de
+  capturas TikTok), `scripts/socialmedia-downloader.py`, `scripts/farfan_vol{1,2,3}.py`,
+  `scripts/payano_tesoro_glosario.py`, `scripts/farfan_normalize.py`.
 
 ## Convenciones de código
 
