@@ -5,9 +5,12 @@
 **OCR:** Tesseract 5.4, `que` (piloto en `ocr-pilot.md`). Salidas: `data/processed/hardman-textos/ocr/`.
 
 El libro presenta el cuento «Atqu Sawdill Palki» (Zorro come sandía) en tres formatos,
-más un vocabulario del cuento. Ortografía **Hardman** (pre-oficial): aspirada con
-apóstrofo simple (`k'`), glotalizada con dígrafo en `x` (`kx`, `tx`, `chx`, `tsx`,
-`tyx`, `trx`, `qx`, `px`), vocales a/i/u.
+más un vocabulario del cuento. **Ortografía con convención de apóstrofos, cercana a la
+oficial** (verificado contra el vocabulario de Belleza: `kutxi` ‘vez’, `punk` ‘puerta’
+y `aruma` ‘noche’ coinciden exactas; la serie glotalizada `'` —`t'`, `tz'`, `p'`— y
+aspirada `''`/`"` aparecen en el texto). Vocales a/i/u. *(Corrección 13/12: la primera
+versión de este inventario asumía el sistema x-dígrafo `kx`/`chx` de los prefijos de ID
+del vocabulario; el texto del libro NO lo usa.)*
 
 | Páginas | Tipo | Contenido |
 |---|---|---|

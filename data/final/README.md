@@ -13,16 +13,25 @@ pares jaqaru-español las columnas `jqr`/`esp` están alineadas 1:1 por fila.
 | Archivo | Columnas | Filas | Contenido |
 |---|---|---:|---|
 | `jaqaru-ortography.csv` | `phoneme,ipa,type,serie,description` | 39 | Alfabeto oficial (inventario fonológico) |
-| `jaqaru-vocabulary.csv` | `id,source,jqr,esp,pos` | 7 482 | **Solo lemas** jaqaru-español |
-| `jaqaru-digital-corpus.csv` | `id,source,jqr,esp,type,reviewed` | 2 133 | **Solo ejemplos/oraciones** (corpus paralelo) |
+| `jaqaru-vocabulary.csv` | `id,source,jqr,esp,pos` | 7 535 | **Solo lemas** jaqaru-español |
+| `jaqaru-digital-corpus.csv` | `id,source,jqr,esp,type,reviewed` | 2 170 | **Solo ejemplos/oraciones** (corpus paralelo) |
 | `jaqaru-gloss.csv` | `id,source,lang,jqr,gloss,reviewed` | 150 | Glosas morfema a morfema de Farfán (lang=jqr) |
-| `jaqaru-monolingual.csv` | `id,source,lang,jqr,reviewed` | 18 | Texto monolingüe jaqaru de Farfán |
+| `jaqaru-monolingual.csv` | `id,source,lang,jqr,reviewed` | 44 | Texto monolingüe jaqaru (Farfán + Hardman) |
 | `kawki-digital-corpus.csv` | `id,source,jqr,esp,type,reviewed` | 42 | Corpus paralelo kawki-español (ortografía RAW) |
 | `kawki-vocabulary.csv` | `id,source,jqr,esp,pos` | 63 | Glosario comparativo Farfán, columna kawki (RAW) |
 
 **División de roles:** `jaqaru-vocabulary.csv` contiene SOLO lemas y
 `jaqaru-digital-corpus.csv` SOLO ejemplos y oraciones; un mismo par no aparece en ambos.
 Los lemas del *Tesoro de Payano* van al vocabulary (decisión D7), no al corpus.
+
+**Hardman (2026-12-13, fase 2):** *Atqu Sawdill Palki* (32 págs. escaneadas, OCR
+Tesseract `que`/`que+spa`) entra con `source=hardman-textos`: 37 pares interlineales al
+corpus (`type=sentence`), 26 párrafos monolingües, y 53 lemas del glosario del cuento
+(121 confiables menos 68 duplicados exactos de Belleza; 29 filas dudosas quedan en
+`processed/hardman-textos/` hasta el pase humano). Curación con evidencia del
+vocabulario de referencia — el *Vocabulario Jaqaru-Español* de Neli Belleza (1993),
+base del proyecto (`scripts/curate_hardman.py`): `"`→`''` (aspirada), `najcx'i`
+'patear', `namp'a`, `tz'iq`, `ak''ama`; 19 filas marcadas `doubtful_ocr`.
 
 **Curación (2026-12-09):** el lado `jqr` de los datasets jaqaru no contiene las vocales
 `e`/`o` del sistema de 5 vocales (RD 0628‑2010‑ED: solo i/a/u). El separador de variantes
@@ -56,13 +65,13 @@ Alfabeto oficial del jaqaru: **39 grafemas** con su transcripción AFI, clase y 
 
 ## `jaqaru-vocabulary.csv`
 
-Léxico jaqaru→español con categoría gramatical. **7 482 lemas** (solo lemas; sin
+Léxico jaqaru→español con categoría gramatical. **7 535 lemas** (solo lemas; sin
 ejemplos).
 
 | Columna | Descripción |
 |---|---|
-| `id` | identificador del lema (`<prefijo>-<nnn>`; Belleza conserva sus ids, p. ej. `a-001`; las variantes divididas llevan sufijo `-v2`, `-v3`…; Payano `pt-###`; Farfán `fc-###`) |
-| `source` | `belleza-vocabulario` \| `payano-tesoro` \| `farfan-textos` |
+| `id` | identificador del lema (`<prefijo>-<nnn>`; Belleza conserva sus ids, p. ej. `a-001`; las variantes divididas llevan sufijo `-v2`, `-v3`…; Payano `pt-###`; Farfán `fc-###`; Hardman `hpNN-gNNN`) |
+| `source` | `belleza-vocabulario` \| `payano-tesoro` \| `farfan-textos` \| `hardman-textos` |
 | `jqr` | término en jaqaru |
 | `esp` | glosa en español |
 | `pos` | categoría gramatical (abreviaturas abajo; vacío en Payano y Farfán) |
@@ -76,6 +85,8 @@ ejemplos).
   decisión D7 los mueve aquí.
 - **64** lemas del glosario comparativo de Farfán (col. jaqaru, normalizada con
   `scripts/farfan_normalize.py`).
+- **53** lemas del glosario del cuento de Hardman (*Atqu Sawdill Palki*; 121 splits
+  confiables menos 68 duplicados exactos de Belleza; `pos` vacío).
 - **Categorías (`pos`):** `s.` sustantivo, `v.` verbo, `v. i.` intransitivo, `v. t.`
   transitivo, `adj.` adjetivo, `adv.` adverbio, `intj.` interjección, `pron.` pronombre,
   `pron. rel.` relativo, `suf.` sufijo, `pref.` prefijo, `conj.` conjunción, `p. e.`
@@ -84,13 +95,13 @@ ejemplos).
 
 ## `jaqaru-digital-corpus.csv`
 
-Corpus **paralelo jaqaru→español**, **2 133 pares** (solo ejemplos y oraciones).
+Corpus **paralelo jaqaru→español**, **2 170 pares** (solo ejemplos y oraciones).
 
 | Columna | Descripción |
 |---|---|
-| `id` | Belleza conserva sus ids (variantes divididas con sufijo `-v2`…); TikTok `tt-###`; cantos/adivinanzas `sr-###`; Farfán `unit_id` (`vN-tNN-uNNN`) |
-| `source` | `belleza-vocabulario` \| `belleza-tiktok` \| `songs-riddles` \| `farfan-textos` |
-| `jqr` | segmento en jaqaru (Farfán normalizado al alfabeto oficial) |
+| `id` | Belleza conserva sus ids (variantes divididas con sufijo `-v2`…); TikTok `tt-###`; cantos/adivinanzas `sr-###`; Farfán `unit_id` (`vN-tNN-uNNN`); Hardman `hpNN-uNNN` |
+| `source` | `belleza-vocabulario` \| `belleza-tiktok` \| `songs-riddles` \| `farfan-textos` \| `hardman-textos` |
+| `jqr` | segmento en jaqaru (Farfán normalizado al alfabeto oficial; Hardman curado con evidencia del vocabulario) |
 | `esp` | traducción en español |
 | `type` | `phrase` (ejemplos Belleza, TikTok) \| `sentence` (Farfán) \| `song` \| `riddle` |
 | `reviewed` | `false` en todas las filas (pendiente de revisión) |
@@ -105,6 +116,8 @@ Corpus **paralelo jaqaru→español**, **2 133 pares** (solo ejemplos y oracione
   fórmula «¿Que cosa es eso?» / «Adivina» → `riddle`).
 - **151** oraciones de los textos de Farfán (1945‑1948), `lang=jqr`, jaqaru normalizado
   con `scripts/farfan_normalize.py`.
+- **37** pares interlineales del cuento de Hardman (*Atqu Sawdill Palki*, versión
+  interlineal p15–p23), curados con `scripts/curate_hardman.py`.
 - Dedup exacto normalizado (clave NFKC+minúsculas); 67 duplicados eliminados.
 
 ## `jaqaru-gloss.csv`

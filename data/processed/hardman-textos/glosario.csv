@@ -1,151 +1,151 @@
-id,page,raw,jqr,esp,doubtful,reviewed
-hp06-g002,06,ak'ama así,ak'ama,así,no,false
-hp06-g003,06,"aka este, aquí",aka,"este, aquí",no,false
-hp06-g004,06,aki encontrar,aki,encontrar,no,false
-hp06-g005,06,ala comprar,ala,comprar,no,false
-hp06-g006,06,alishi vender,alishi,vender,no,false
-hp06-g007,06,animala animal,animala,animal,no,false
-hp06-g008,06,apsa mañana,apsa,mañana,no,false
-hp06-g009,06,"apsap apsap"" todos los días","apsap apsap""",todos los días,no,false
-hp06-g010,06,aru hablar,aru,hablar,no,false
-hp06-g011,06,aruma noche,aruma,noche,no,false
-hp06-g012,06,asinda hacienda,asinda,hacienda,no,false
-hp06-g013,06,atuqu zorro,atuqu,zorro,no,false
-hp06-g014,06,atxama avisar,atxama,avisar,no,false
-hp06-g015,06,atzt'a pegar,atzt'a,pegar,no,false
-hp06-g016,06,awanta primero,awanta,primero,no,false
-hp06-g018,06,"aykap""a cuando","aykap""a",cuando,no,false
-hp06-g019,06,briya brea,briya,brea,no,false
-hp06-g020,06,chuki golpear,chuki,golpear,no,false
-hp06-g021,06,inchi lo que sea,inchi,lo que sea,no,false
-hp06-g022,06,inhatza peon,inhatza,peon,no,false
-hp06-g023,06,isha no,isha,no,no,false
-hp06-g024,06,iskina esquina,iskina,esquina,no,false
-hp06-g025,06,jala correr,jala,correr,no,false
-hp06-g026,06,jaluru correr adentro,jaluru,correr adentro,no,false
-hp06-g027,06,jan no,jan,no,no,false
-hp06-g028,06,jaqi gente,jaqi,gente,no,false
-hp06-g029,06,jarawaga quedar,jarawaga,quedar,no,false
-hp06-g030,06,jaypta perder,jaypta,perder,no,false
-hp06-g031,06,"juma tu, usted",juma,"tu, usted",no,false
-hp07-g001,07,"k""uwa all Z, aquella","k""uwa","all Z, aquella",no,false
-hp07-g002,07,kayu pie,kayu,pie,no,false
-hp07-g003,07,kuniju conejo,kuniju,conejo,no,false
-hp07-g004,07,kupa derecha,kupa,derecha,no,false
-hp07-g005,07,kutxi vez,kutxi,vez,no,false
-hp07-g006,07,kuyda cuidar,kuyda,cuidar,no,false
-hp07-g007,07,ladrunu ladrón,ladrunu,ladrón,no,false
-hp07-g008,07,maja ir,maja,ir,no,false
-hp07-g009,07,"manha abajo, este",manha,"abajo, este",no,false
-hp07-g010,07,maya uno,maya,uno,no,false
-hp07-g011,07,na yo,na,yo,no,false
-hp07-g012,07,najex'i patear,najex'i,patear,no,false
-hp07-g013,07,namp' a cabeza,namp',a cabeza,no,false
-hp07-g014,07,ni no,ni,no,no,false
-hp07-g015,07,nura hacer,nura,hacer,no,false
-hp07-g016,07,paja dos,paja,dos,no,false
-hp07-g017,07,palu comer,palu,comer,no,false
-hp07-g018,07,patrunu patron,patrunu,patron,no,false
-hp07-g019,07,puñiti puñete,puñiti,puñete,no,false
-hp07-g020,07,punku puerta,punku,puerta,no,false
-hp07-g021,07,. puri llegar,.,puri llegar,no,false
-hp07-g022,07,putriru potrero,putriru,potrero,no,false
-hp07-g023,07,qachi quién,qachi,quién,no,false
-hp07-g024,07,qusi cosa,qusi,cosa,no,false
-hp07-g025,07,qusita porque,qusita,porque,no,false
-hp07-g026,07,quspsa nada,quspsa,nada,no,false
-hp07-g027,07,quwa que,quwa,que,no,false
-hp07-g028,07,ratu rato,ratu,rato,no,false
-hp08-g001,08,saja decir,saja,decir,no,false
-hp08-g002,08,sandilla sandfía,sandilla,sandfía,no,false
-hp08-g003,08,saynuqu parar,saynuqu,parar,no,false
-hp08-g004,08,siguru seguro,siguru,seguro,no,false
-hp08-g005,08,tz'iga izquierda,tz'iga,izquierda,no,false
-hp08-g006,08,"uk""ama así","uk""ama",así,no,false
-hp08-g007,08,"uka ese, al1Í",uka,"ese, al1Í",no,false
-hp08-g008,08,ukshacha entonces,ukshacha,entonces,no,false
-hp08-g009,08,"uwat""a entonces","uwat""a",entonces,no,false
-hp08-g010,08,watga entonces,watga,entonces,no,false
-hp08-g011,08,wijichi terminar,wijichi,terminar,no,false
-hp08-g012,08,yaka dar,yaka,dar,no,false
-hp12-g002,12,abajo manha,,,yes,false
-hp12-g003,12,"alla, k'""uwa","k'""uwa","alla,",no,false
-hp12-g004,12,alli uka,,,yes,false
-hp12-g005,12,animal animala,,,yes,false
-hp12-g006,12,"aquella k'""uwa","k'""uwa",aquella,no,false
-hp12-g007,12,aqui aka,,,yes,false
-hp12-g008,12,"así ak""ama, uk""ama","ak""ama, uk""ama",así,no,false
-hp12-g009,12,avisar atxama,atxama,avisar,no,false
-hp12-g010,12,brea briya,,,yes,false
-hp12-g011,12,cabeza namp' a,namp' a,cabeza,no,false
-hp12-g012,12,comer palu,,,yes,false
-hp12-g013,12,comprar ala,,,yes,false
-hp12-g014,12,conejo kuniju,,,yes,false
-hp12-g015,12,correr jala,,,yes,false
-hp12-g016,12,correr adentro jaluru,,,yes,false
-hp12-g017,12,cosa qusi,,,yes,false
-hp12-g018,12,"cuando aykap""a","aykap""a",cuando,no,false
-hp12-g019,12,cuidar kuy da,,,yes,false
-hp12-g020,12,dar yaka,,,yes,false
-hp12-g021,12,decir saja,,,yes,false
-hp12-g022,12,derecha kupa,,,yes,false
-hp12-g023,12,dos paja,,,yes,false
-hp12-g024,12,encontrar aki,,,yes,false
-hp12-g025,12,"entonces watqa, uwat""a, ukshacha","uwat""a, ukshacha","entonces watqa,",no,false
-hp12-g026,12,ese uka,,,yes,false
-hp12-g027,12,esquina iskina,,,yes,false
-hp12-g028,12,"este aka, manha",,,yes,false
-hp13-g001,13,gente,,,yes,false
-hp13-g002,13,jaqi,,,yes,false
-hp13-g003,13,golpear chuki,,,yes,false
-hp13-g004,13,hablar aru,,,yes,false
-hp13-g005,13,hacer nura,,,yes,false
-hp13-g006,13,hacienda asinda,,,yes,false
-hp13-g007,13,ir maja,,,yes,false
-hp13-g008,13,izquierda tz'iqa,tz'iqa,izquierda,no,false
-hp13-g009,13,ladron ladrunu,,,yes,false
-hp13-g010,13,llega puri,,,yes,false
-hp13-g011,13,lo que sea inchi,,,yes,false
-hp13-g012,13,mañana apsa,,,yes,false
-hp13-g013,13,nada quspsa,,,yes,false
-hp13-g014,13,"no isha, jan, ni",,,yes,false
-hp13-g015,13,noche aruma,,,yes,false
-hp13-g016,13,parar saynuqu,,,yes,false
-hp13-g017,13,patear najox'i,najox'i,patear,no,false
-hp13-g018,13,patron patrunu,,,yes,false
-hp13-g019,13,pegar atzt'a,atzt'a,pegar,no,false
-hp13-g020,13,peon inhatza,,,yes,false
-hp13-g021,13,perder jaypta,,,yes,false
-hp13-g022,13,pie kayu,,,yes,false
-hp13-g023,13,porque qusita,,,yes,false
-hp13-g024,13,potrero putriru,,,yes,false
-hp13-g025,13,primero awanta,,,yes,false
-hp13-g026,13,puerta punku,,,yes,false
-hp13-g027,13,puñete puñiti,,,yes,false
-hp14-g001,14,qué,,,yes,false
-hp14-g002,14,"quedar,",,,yes,false
-hp14-g003,14,quien,,,yes,false
-hp14-g004,14,rato,,,yes,false
-hp14-g005,14,sandía,,,yes,false
-hp14-g006,14,seguro,,,yes,false
-hp14-g007,14,terminar,,,yes,false
-hp14-g008,14,todos los dias,,,yes,false
-hp14-g010,14,uno,,,yes,false
-hp14-g011,14,usted,,,yes,false
-hp14-g012,14,vender,,,yes,false
-hp14-g013,14,vez,,,yes,false
-hp14-g015,14,Zorro,,,yes,false
-hp14-g016,14,quwa,,,yes,false
-hp14-g017,14,jarawaqa,,,yes,false
-hp14-g018,14,qachi,,,yes,false
-hp14-g019,14,ratu,,,yes,false
-hp14-g020,14,sandilla,,,yes,false
-hp14-g021,14,siguru,,,yes,false
-hp14-g022,14,wijichi,,,yes,false
-hp14-g023,14,"apsap apsap""","apsap""",apsap,no,false
-hp14-g024,14,juma,,,yes,false
-hp14-g025,14,maya,,,yes,false
-hp14-g026,14,juma,,,yes,false
-hp14-g027,14,alishi,,,yes,false
-hp14-g028,14,kut xi,,,yes,false
-hp14-g030,14,atuqu,,,yes,false
+"id","page","raw","jqr","esp","doubtful","reviewed"
+"hp06-g002","06","ak'ama así","ak''ama","así","no","false"
+"hp06-g003","06","aka este, aquí","aka","este, aquí","no","false"
+"hp06-g004","06","aki encontrar","aki","encontrar","no","false"
+"hp06-g005","06","ala comprar","ala","comprar","no","false"
+"hp06-g006","06","alishi vender","alishi","vender","no","false"
+"hp06-g007","06","animala animal","animala","animal","no","false"
+"hp06-g008","06","apsa mañana","apsa","mañana","no","false"
+"hp06-g009","06","apsap apsap"" todos los días","apsap apsap''","todos los días","no","false"
+"hp06-g010","06","aru hablar","aru","hablar","no","false"
+"hp06-g011","06","aruma noche","aruma","noche","no","false"
+"hp06-g012","06","asinda hacienda","asinda","hacienda","no","false"
+"hp06-g013","06","atuqu zorro","atuqu","zorro","no","false"
+"hp06-g014","06","atxama avisar","atxama","avisar","no","false"
+"hp06-g015","06","atzt'a pegar","atzt'a","pegar","no","false"
+"hp06-g016","06","awanta primero","awanta","primero","no","false"
+"hp06-g018","06","aykap""a cuando","aykap''a","cuando","no","false"
+"hp06-g019","06","briya brea","briya","brea","no","false"
+"hp06-g020","06","chuki golpear","chuki","golpear","no","false"
+"hp06-g021","06","inchi lo que sea","inchi","lo que sea","no","false"
+"hp06-g022","06","inhatza peon","inhatza","peon","no","false"
+"hp06-g023","06","isha no","isha","no","no","false"
+"hp06-g024","06","iskina esquina","iskina","esquina","no","false"
+"hp06-g025","06","jala correr","jala","correr","no","false"
+"hp06-g026","06","jaluru correr adentro","jaluru","correr adentro","no","false"
+"hp06-g027","06","jan no","jan","no","no","false"
+"hp06-g028","06","jaqi gente","jaqi","gente","no","false"
+"hp06-g029","06","jarawaga quedar","jarawaga","quedar","no","false"
+"hp06-g030","06","jaypta perder","jaypta","perder","no","false"
+"hp06-g031","06","juma tu, usted","juma","tu, usted","no","false"
+"hp07-g001","07","k""uwa all Z, aquella","k''uwa","all Z, aquella","no","false"
+"hp07-g002","07","kayu pie","kayu","pie","no","false"
+"hp07-g003","07","kuniju conejo","kuniju","conejo","no","false"
+"hp07-g004","07","kupa derecha","kupa","derecha","no","false"
+"hp07-g005","07","kutxi vez","kutxi","vez","no","false"
+"hp07-g006","07","kuyda cuidar","kuyda","cuidar","no","false"
+"hp07-g007","07","ladrunu ladrón","ladrunu","ladrón","no","false"
+"hp07-g008","07","maja ir","maja","ir","no","false"
+"hp07-g009","07","manha abajo, este","manha","abajo, este","no","false"
+"hp07-g010","07","maya uno","maya","uno","no","false"
+"hp07-g011","07","na yo","na","yo","no","false"
+"hp07-g012","07","najex'i patear","najcx'i","patear","no","false"
+"hp07-g013","07","namp' a cabeza","namp'","a cabeza","no","false"
+"hp07-g014","07","ni no","ni","no","no","false"
+"hp07-g015","07","nura hacer","nura","hacer","no","false"
+"hp07-g016","07","paja dos","paja","dos","no","false"
+"hp07-g017","07","palu comer","palu","comer","no","false"
+"hp07-g018","07","patrunu patron","patrunu","patron","no","false"
+"hp07-g019","07","puñiti puñete","puñiti","puñete","no","false"
+"hp07-g020","07","punku puerta","punku","puerta","no","false"
+"hp07-g021","07",". puri llegar",".","puri llegar","no","false"
+"hp07-g022","07","putriru potrero","putriru","potrero","no","false"
+"hp07-g023","07","qachi quién","qachi","quién","no","false"
+"hp07-g024","07","qusi cosa","qusi","cosa","no","false"
+"hp07-g025","07","qusita porque","qusita","porque","no","false"
+"hp07-g026","07","quspsa nada","quspsa","nada","no","false"
+"hp07-g027","07","quwa que","quwa","que","no","false"
+"hp07-g028","07","ratu rato","ratu","rato","no","false"
+"hp08-g001","08","saja decir","saja","decir","no","false"
+"hp08-g002","08","sandilla sandfía","sandilla","sandfía","no","false"
+"hp08-g003","08","saynuqu parar","saynuqu","parar","no","false"
+"hp08-g004","08","siguru seguro","siguru","seguro","no","false"
+"hp08-g005","08","tz'iga izquierda","tz'iga","izquierda","no","false"
+"hp08-g006","08","uk""ama así","uk''ama","así","no","false"
+"hp08-g007","08","uka ese, al1Í","uka","ese, al1Í","no","false"
+"hp08-g008","08","ukshacha entonces","ukshacha","entonces","no","false"
+"hp08-g009","08","uwat""a entonces","uwat''a","entonces","no","false"
+"hp08-g010","08","watga entonces","watga","entonces","no","false"
+"hp08-g011","08","wijichi terminar","wijichi","terminar","no","false"
+"hp08-g012","08","yaka dar","yaka","dar","no","false"
+"hp12-g002","12","abajo manha","manha","abajo","no","false"
+"hp12-g003","12","alla, k'""uwa","k''uwa","alla,","no","false"
+"hp12-g004","12","alli uka","uka","alli","no","false"
+"hp12-g005","12","animal animala","animala","animal","no","false"
+"hp12-g006","12","aquella k'""uwa","k''uwa","aquella","no","false"
+"hp12-g007","12","aqui aka","aka","aqui","no","false"
+"hp12-g008","12","así ak""ama, uk""ama","ak''ama, uk''ama","así","no","false"
+"hp12-g009","12","avisar atxama","atxama","avisar","no","false"
+"hp12-g010","12","brea briya","briya","brea","no","false"
+"hp12-g011","12","cabeza namp' a","namp'a","cabeza","no","false"
+"hp12-g012","12","comer palu","palu","comer","no","false"
+"hp12-g013","12","comprar ala","ala","comprar","no","false"
+"hp12-g014","12","conejo kuniju","kuniju","conejo","no","false"
+"hp12-g015","12","correr jala","jala","correr","no","false"
+"hp12-g016","12","correr adentro jaluru","jaluru","correr adentro","no","false"
+"hp12-g017","12","cosa qusi","qusi","cosa","no","false"
+"hp12-g018","12","cuando aykap""a","aykap''a","cuando","no","false"
+"hp12-g019","12","cuidar kuy da","","","yes","false"
+"hp12-g020","12","dar yaka","yaka","dar","no","false"
+"hp12-g021","12","decir saja","saja","decir","no","false"
+"hp12-g022","12","derecha kupa","kupa","derecha","no","false"
+"hp12-g023","12","dos paja","paja","dos","no","false"
+"hp12-g024","12","encontrar aki","aki","encontrar","no","false"
+"hp12-g025","12","entonces watqa, uwat""a, ukshacha","uwat''a, ukshacha","entonces watqa,","no","false"
+"hp12-g026","12","ese uka","uka","ese","no","false"
+"hp12-g027","12","esquina iskina","iskina","esquina","no","false"
+"hp12-g028","12","este aka, manha","manha","este aka,","no","false"
+"hp13-g001","13","gente","","","yes","false"
+"hp13-g002","13","jaqi","","","yes","false"
+"hp13-g003","13","golpear chuki","chuki","golpear","no","false"
+"hp13-g004","13","hablar aru","aru","hablar","no","false"
+"hp13-g005","13","hacer nura","nura","hacer","no","false"
+"hp13-g006","13","hacienda asinda","asinda","hacienda","no","false"
+"hp13-g007","13","ir maja","maja","ir","no","false"
+"hp13-g008","13","izquierda tz'iqa","tz'iqa","izquierda","no","false"
+"hp13-g009","13","ladron ladrunu","ladrunu","ladron","no","false"
+"hp13-g010","13","llega puri","puri","llega","no","false"
+"hp13-g011","13","lo que sea inchi","inchi","lo que sea","no","false"
+"hp13-g012","13","mañana apsa","apsa","mañana","no","false"
+"hp13-g013","13","nada quspsa","quspsa","nada","no","false"
+"hp13-g014","13","no isha, jan, ni","ni","no isha, jan,","no","false"
+"hp13-g015","13","noche aruma","aruma","noche","no","false"
+"hp13-g016","13","parar saynuqu","saynuqu","parar","no","false"
+"hp13-g017","13","patear najox'i","najcx'i","patear","no","false"
+"hp13-g018","13","patron patrunu","patrunu","patron","no","false"
+"hp13-g019","13","pegar atzt'a","atzt'a","pegar","no","false"
+"hp13-g020","13","peon inhatza","inhatza","peon","no","false"
+"hp13-g021","13","perder jaypta","jaypta","perder","no","false"
+"hp13-g022","13","pie kayu","kayu","pie","no","false"
+"hp13-g023","13","porque qusita","qusita","porque","no","false"
+"hp13-g024","13","potrero putriru","putriru","potrero","no","false"
+"hp13-g025","13","primero awanta","awanta","primero","no","false"
+"hp13-g026","13","puerta punku","punku","puerta","no","false"
+"hp13-g027","13","puñete puñiti","puñiti","puñete","no","false"
+"hp14-g001","14","qué","","","yes","false"
+"hp14-g002","14","quedar,","","","yes","false"
+"hp14-g003","14","quien","","","yes","false"
+"hp14-g004","14","rato","","","yes","false"
+"hp14-g005","14","sandía","","","yes","false"
+"hp14-g006","14","seguro","","","yes","false"
+"hp14-g007","14","terminar","","","yes","false"
+"hp14-g008","14","todos los dias","","","yes","false"
+"hp14-g010","14","uno","","","yes","false"
+"hp14-g011","14","usted","","","yes","false"
+"hp14-g012","14","vender","","","yes","false"
+"hp14-g013","14","vez","","","yes","false"
+"hp14-g015","14","Zorro","","","yes","false"
+"hp14-g016","14","quwa","","","yes","false"
+"hp14-g017","14","jarawaqa","","","yes","false"
+"hp14-g018","14","qachi","","","yes","false"
+"hp14-g019","14","ratu","","","yes","false"
+"hp14-g020","14","sandilla","","","yes","false"
+"hp14-g021","14","siguru","","","yes","false"
+"hp14-g022","14","wijichi","","","yes","false"
+"hp14-g023","14","apsap apsap""","apsap''","apsap","no","false"
+"hp14-g024","14","juma","","","yes","false"
+"hp14-g025","14","maya","","","yes","false"
+"hp14-g026","14","juma","","","yes","false"
+"hp14-g027","14","alishi","","","yes","false"
+"hp14-g028","14","kut xi","","","yes","false"
+"hp14-g030","14","atuqu","","","yes","false"

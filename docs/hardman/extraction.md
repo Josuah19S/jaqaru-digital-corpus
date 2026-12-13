@@ -39,9 +39,12 @@ Esquemas: `aligned = id,page,jqr_raw,jqr,esp_raw,esp,reviewed` ·
   con el original si es aspirada simple (`k'uwa`, ortografía Hardman).
 - p27–p29 (texto jaqaru duplicado) no se extraen: reservado para cross-check de OCR.
 
-## Normalización al alfabeto oficial: NO aquí
+## Normalización al alfabeto oficial: casi identidad
 
-`data/processed/hardman-textos/` preserva la **ortografía Hardman** (aspirada `'`,
-glotalizada `x`-dígrafo), igual que el kawki de Farfán queda RAW. La normalización
-(`kx`→`k'`, `'`→`''`, vocales) requiere especificación propia
-(`prompts/normalization-hardman.md`, pendiente) y se aplica en el ensamblador, no aquí.
+*(Corrección 13/12: el libro usa convención de apóstrofos cercana a la oficial —
+`atzt'a`, `tz'iq`, `apsap apsap"` — NO el sistema x-dígrafo `kx`/`chx` que se asumió
+primero; verificado contra el vocabulario de Belleza.)* `data/processed/hardman-textos/`
+preserva el texto tal cual (como el kawki de Farfán queda RAW). La normalización
+pendiente es mayormente **reparación de OCR** (apóstrofos caídos, `"` → ¿`''`?, e/o
+anómalas), no un mapeo de grafías como el de Farfán. Especificación propia
+(`prompts/normalization-hardman.md`, pendiente) y se aplica en el ensamblador.
